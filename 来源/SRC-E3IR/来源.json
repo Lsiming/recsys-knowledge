@@ -25,14 +25,14 @@
       "retrieved_on": "2026-11-26",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "f3085b1fd04ddee66613f29261823cbc14ce8da5132ac3df67e644aba1425960",
+        "notes_sha256": "53309595ac3a1b3c0ddc9e5ef1f6c93c04431a7455b394e29f34343184ab115f",
         "pages": [
           "combinatorial-policy-uplift",
           "continuous-coupon-dose-response"
         ],
         "reviewed_on": "2026-11-26",
         "review_method": "agent-self-review",
-        "review_note": "复核 v2 的价值、成本与预算反馈、整数邻点代理和实验口径。式 (2)–(3)、(14)、(19)–(20) 的目标与损失待实现澄清，表 2 和图 6 标度各按原版。技术证据和读者路径已自查，未运行模型。"
+        "review_note": "比较 v1/v2 同字节主文件、CombOptNet 与 Zhao 等 EOM。验证响应最大化、零档可选及最小化代理符号，穷举预算算例并核对均匀随机时动作交叉熵与策略价值的差异。求解器实际动作编码、分配训练损失和 Lipschitz 项仍待实现。保留原译本，未运行模型。"
       }
     }
   ]
