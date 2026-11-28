@@ -25,7 +25,7 @@
       "retrieved_on": "2026-11-27",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "1148c1417f526884adf5d57f2b3d44e409eb16c7379663e5ba4eff3257f799e2",
+        "notes_sha256": "997f1ee61f46d67014499f50554b16065ac6b6957b90ef0a98d802030ba55385",
         "pages": [
           "coupon-outcome-distribution",
           "observational-coupon-uplift",

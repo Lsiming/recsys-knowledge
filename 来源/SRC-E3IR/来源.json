@@ -25,7 +25,7 @@
       "retrieved_on": "2026-11-26",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "53309595ac3a1b3c0ddc9e5ef1f6c93c04431a7455b394e29f34343184ab115f",
+        "notes_sha256": "d15e68dc35ce6e8ae90b1c5b2f9f52290abb243da447503cb982cbfb084eec72",
         "pages": [
           "combinatorial-policy-uplift",
           "continuous-coupon-dose-response"

@@ -90,7 +90,7 @@
       "retrieved_on": "2026-10-30",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "6216519ad9675b8fc5a208218e27376795beab212b51daa4bbd60eb23bbe4f01",
+        "notes_sha256": "a17600eda0990a4cb602f38518d34eb164d566aa234191d162187fd013b1af6c",
         "pages": [
           "ann-candidate-coverage",
           "generation-decoding",

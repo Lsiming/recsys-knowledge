@@ -25,7 +25,7 @@
       "retrieved_on": "2026-10-30",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "f46ce3846fce251272a5988a16750a9b93e797fbbd63ac0b5aafc05278445705",
+        "notes_sha256": "ff28ae369fbebc5fd9307857385ac50c0129935309c02230da3ef74eb4a7f795",
         "pages": [
           "evaluation-bias",
           "federated-semantic-behavior-transfer",

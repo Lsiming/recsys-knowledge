@@ -25,7 +25,7 @@
       "retrieved_on": "2026-10-26",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "ab6daa9e21c362a9755a7f8245ab25a471ac6e25bd9f0f8a3ccbc682eed5a5e6",
+        "notes_sha256": "97c8600f51633e075d58cbb7c1c4f8b544ffc7a7f057317df8e714e2ade3d012",
         "pages": [
           "impression-ctr-calibration",
           "multidomain-parameter-sharing",

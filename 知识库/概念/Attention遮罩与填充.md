@@ -31,7 +31,9 @@ Attention Mask决定Query允许读取哪些Key；Loss Mask决定哪些目标位�
 
 把允许转成0、禁止转成$-\infty$后，得到加性mask $M$，放在Softmax之前：
 
-$$P_{bhij}=\operatorname{softmax}_{j}(S_{bhij}+M_{bij}),\quad S=QK^\top/\sqrt{d_k}.$$
+$$
+P_{bhij}=\operatorname{softmax}_{j}(S_{bhij}+M_{bij}),\quad S=QK^\top/\sqrt{d_k}.
+$$
 
 加性因果mask与加性padding mask可以相加，布尔“允许条件”则用逻辑与；这是表示方式的对应。直接把分数乘0不会屏蔽，因为$\exp(0)=1$仍参与分母。[Transformer §3.2.3](https://arxiv.org/pdf/1706.03762v7#page=5)报告禁止logit置$-\infty$；布尔逻辑和广播是该公式的实现展开。
 
@@ -73,7 +75,9 @@ Query PAD       1 1  0   0
 
 对于目标$y$，常用无平滑的Token交叉熵写成
 
-$$L=-\frac1{N_{valid}}\sum_{b,t}\mathbf1[y_{bt}\ne PAD]\log p_{bt}(y_{bt}),\quad N_{valid}=\sum_{b,t}\mathbf1[y_{bt}\ne PAD].$$
+$$
+L=-\frac1{N_{valid}}\sum_{b,t}\mathbf1[y_{bt}\ne PAD]\log p_{bt}(y_{bt}),\quad N_{valid}=\sum_{b,t}\mathbf1[y_{bt}\ne PAD].
+$$
 
 有效输入mask与标签mask还可能错开：右移输入的最后一个有效位置有时对应PAD标签，所以mask输入Key不能自动解决标签问题。实现可用`ignore_index`或显式loss权重；若使用标签平滑，目标分布与归一化约定另核。全批没有有效标签时分母为0，也需单独处理。以上loss是解释监督的标准形式，原Transformer另采用$\epsilon_{ls}=0.1$标签平滑；教学实现的`Batch.ntokens`与`LabelSmoothing`提供静态对照。
 

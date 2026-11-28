@@ -35,7 +35,7 @@
       "retrieved_on": "2026-11-24",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "73458737d6f4b2ed79e625a03eeefb61492899cf8236f0780eea03d449bd148c",
+        "notes_sha256": "941e8597dcaf92e38869a26c5139a9a6410d26015f40d8581d81d1dd5a0e1176",
         "pages": [
           "generative-recommendation",
           "multidomain-parameter-sharing",

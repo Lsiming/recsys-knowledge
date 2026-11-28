@@ -25,7 +25,7 @@
       "retrieved_on": "2026-11-28",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "cfb404e6a8bd623f5a1a2791c59a71fa225afb6e169e5f9bb56c795d6669ad03",
+        "notes_sha256": "337e548431feb1c038b550ee0ae1eb67b7f0269564844343127f902ba8449331",
         "pages": [
           "continuous-coupon-dose-response",
           "coupon-uplift-evaluation"

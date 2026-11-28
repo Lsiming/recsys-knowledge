@@ -25,7 +25,7 @@
       "retrieved_on": "2026-11-26",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "a435f4bc87b37f80100f77b2b6eb73906eead3475527e6ce4e06e193bd7a33e8",
+        "notes_sha256": "56cdc015f013601f3f8583839cbf6e9687152ee3c281858ca8f57e3ef490e1d7",
         "pages": [
           "coupon-outcome-distribution",
           "coupon-uplift-evaluation"

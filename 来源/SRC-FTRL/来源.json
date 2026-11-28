@@ -20,7 +20,7 @@
       "retrieved_on": "2026-11-21",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "6d84a1952489cd100cb97bd90a4f955ca288c667c4d5d4a8466f55349c8213d2",
+        "notes_sha256": "4320c8ec37fafcad2fc4ebca136a6befb127dcd3e9173ad517fcb8130380cbf5",
         "pages": [
           "impression-ctr-calibration",
           "online-ctr-sparse-weights",

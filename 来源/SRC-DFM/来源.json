@@ -20,7 +20,7 @@
       "retrieved_on": "2026-10-26",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "f697eac26dc84cf3a89fd761e90d8d1fcf272f3ed0523e03b2cac21ee41ab6aa",
+        "notes_sha256": "15717b5806592826ab006a19726e3ae14fce51827f950b4d471295d07b61fd87",
         "pages": [
           "data-labels",
           "delayed-conversion-censoring",

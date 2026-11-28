@@ -45,7 +45,7 @@
       "retrieved_on": "2026-11-15",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "b4230fcc21b687d089811d20eefde85eaf1c554f52ea566e668c8b905c976b46",
+        "notes_sha256": "09b31f1938baa3d748edd896b3064c30c9c5661df9072ce8dc7a359762d40a9a",
         "pages": [
           "attention-compute-memory",
           "next-item-sequence",

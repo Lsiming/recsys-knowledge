@@ -25,7 +25,7 @@
       "retrieved_on": "2026-10-26",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "85a9304a572b44d0ea97c28388e398d434f99ed0ca358c627faf99fad8be6201",
+        "notes_sha256": "62c428a31961b0eb54e5202aae1506cad16dac2b798f0d3c5bffd4e62ecf9d41",
         "pages": [
           "attention-mask-padding",
           "pretraining-task-transfer",

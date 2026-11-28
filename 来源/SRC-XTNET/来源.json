@@ -20,7 +20,7 @@
       "retrieved_on": "2026-11-25",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "fa889a2c8eea88645420994bb5e9d95091f4e174aa1f8c162c33ad4269a39455",
+        "notes_sha256": "4e8ec77c6267ee20e1de4f1359bb1527f912fd32523bd90ffde4de8f5af4a178",
         "pages": [
           "combinatorial-policy-uplift",
           "multitreatment-multioutcome-uplift"

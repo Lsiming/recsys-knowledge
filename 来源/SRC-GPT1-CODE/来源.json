@@ -30,7 +30,7 @@
       "retrieved_on": "2026-11-14",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "2a07444e26e790a0882df3304928fb38540d719b6527acefc6e4ba802d7aa18c",
+        "notes_sha256": "90f31ecfbe191904a425501c975b82812c1052a99e4ce6e7e35d672a98e7b1f5",
         "pages": [
           "attention-mask-padding",
           "language-model-loss-gradient",

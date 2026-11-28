@@ -20,7 +20,7 @@
       "retrieved_on": "2026-10-26",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "3a40a11d3eccc361a8c214ec33f92d38003908319ce963dcdc7540cc1f62b3d6",
+        "notes_sha256": "f8677b783e638ba9918f77871106f27ccdb71fde029d7557655d0ca79047a06a",
         "pages": [
           "language-model-loss-gradient",
           "pretraining-task-transfer",

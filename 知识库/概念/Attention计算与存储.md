@@ -25,7 +25,9 @@ related: ["self-attention-context", "transformer-position"]
 
 在固定因果可见性与位置规则下，历史Token的该层K/V不因新Token到来而改变，可逐层保存，仅计算新增输入。固定头维$d_k=d_v=d_h$、KV头数$H_{kv}$、层数$L$时，缓存$T$个位置的K/V元素数为
 
-$$2LBT H_{kv}d_h,$$
+$$
+2LBT H_{kv}d_h,
+$$
 
 再乘实际每元素字节数。MHA取$H_{kv}=H$；GQA/MQA的KV头更少，不能用Query头数代替KV头数估存储。代码可静态核对Llama的`n_kv_heads`与`cache_k/cache_v`形状；质量证据见下文的同规模 T5 对照。
 
@@ -66,8 +68,13 @@ FlashAttention在数学上仍计算$softmax(QK^\top/\sqrt{d_k}+M)V$。它把Q/K/
 
 以一行Query为例，对已处理块记录最大值$m$、归一化分母$\ell=\sum_j e^{s_j-m}$和未归一化输出$u=\sum_j e^{s_j-m}v_j$。新块的统计为$(m_b,\ell_b,u_b)$，合并为
 
-$$m'=\max(m,m_b),$$
-$$\ell'=e^{m-m'}\ell+e^{m_b-m'}\ell_b,\qquad u'=e^{m-m'}u+e^{m_b-m'}u_b.$$
+$$
+m'=\max(m,m_b),
+$$
+
+$$
+\ell'=e^{m-m'}\ell+e^{m_b-m'}\ell_b,\qquad u'=e^{m-m'}u+e^{m_b-m'}u_b.
+$$
 
 处理完所有Key块后取$o=u/\ell$。两个块的贡献先换到共同最大值再相加，所以等价于整行Softmax，而非“每块单独Softmax后再平均”。这个合并式是原文在线归一化的逐行展开；全mask行仍需安全语义。[§3.1；附录B.1](https://arxiv.org/html/2205.14135v2#A2.SS1)
 

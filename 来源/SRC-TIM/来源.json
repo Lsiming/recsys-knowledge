@@ -30,7 +30,7 @@
       "retrieved_on": "2026-11-09",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "c292ec70793d42171ff578877880aeea0c80150af84fba7ec8711c1fb4a80f30",
+        "notes_sha256": "50798dcf8ab3a7f0f341103441d03f958235f2606c2a0a6f572003ca24d8260d",
         "pages": [
           "exploration-longterm",
           "notification-quota-timing",

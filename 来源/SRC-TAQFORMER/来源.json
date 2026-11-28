@@ -20,7 +20,7 @@
       "retrieved_on": "2026-10-28",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "7297550fc15e1db1a858c698ecbeeabb9e0f81c6eb7989cc38af2de0ea5f4114",
+        "notes_sha256": "de4bac6cbcc90b35be56c05bf12d784ea5c7b44dfe376bda46aa557dacf250a0",
         "pages": [
           "causal-uplift",
           "combinatorial-policy-uplift",

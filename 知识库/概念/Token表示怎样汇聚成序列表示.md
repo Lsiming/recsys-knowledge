@@ -31,7 +31,9 @@ Transformer输出的是一组位置状态，而分类、匹配或检索通常需
 
 输入$h_i^{(0)}=E[x_i]+P_i$本来就包含自身Token。GPT的Post-LN子层为
 
-$$h_i'=LN(h_i+Attention_i(H)),\qquad h_i''=LN(h_i'+FFN(h_i')).$$
+$$
+h_i'=LN(h_i+Attention_i(H)),\qquad h_i''=LN(h_i'+FFN(h_i')).
+$$
 
 自身输入既参与残差，也参与Query以及可见的Key/Value，所以末状态可以依赖自身词和位置。“可以依赖”不等于一定被自身语义主导；变换、LN、参数学习和路径抵消都能改变甚至抹去某些信息。残差并不保证原词义在最终表示里原样可恢复，也不构成专用Token效果必优的证明。[LN与残差路径](LayerNorm与残差梯度.md#pre-ln的恒等梯度项从哪里来)。
 
@@ -54,7 +56,9 @@ BERT的词恢复与CLS关系分类分别从不同位置进入损失，但共享�
 
 令$m_i\in\{0,1\}$选择参与池化的位置，$n=\sum_im_i>0$，$t_*$是指定的有效末位置：
 
-$$z_{last}=h_{t_*},\qquad z_{mean}=\frac1n\sum_im_ih_i.$$
+$$
+z_{last}=h_{t_*},\qquad z_{mean}=\frac1n\sum_im_ih_i.
+$$
 
 Last把直接读出放在一个状态上，学习把任务需要的信息汇入该状态；Mean直接使用多个状态的各特征均值，让信息从多个位置进入读出。特征维度都仍是$d$，Mean不会因为用了更多状态就增加输出维度。
 
@@ -66,7 +70,9 @@ Mean在多个位置都承载相近任务信息、个别状态噪声较大时，�
 
 令$g=\partial\mathcal L/\partial z$，先把顶层各位置$h_i$作为独立中间变量，则
 
-$$\left.\frac{\partial\mathcal L}{\partial h_i}\right|_{last}=\mathbf1[i=t_*]g,\qquad\left.\frac{\partial\mathcal L}{\partial h_i}\right|_{mean}=\frac{m_i}{n}g.$$
+$$
+\left.\frac{\partial\mathcal L}{\partial h_i}\right|_{last}=\mathbf1[i=t_*]g,\qquad\left.\frac{\partial\mathcal L}{\partial h_i}\right|_{mean}=\frac{m_i}{n}g.
+$$
 
 这说的是池化算子对顶层输出的**直接梯度**。Last的直接梯度只进被读出的顶层行，但该状态依赖较低层的前文状态，继续经过Attention后，前文Token和共享参数仍能收到梯度。不能说“Last只训练最后Token”；辅助LM目标也会另外提供梯度。[LM头与骨干反传](语言模型的词表预测与交叉熵.md#梯度怎样穿过lm头和共享embedding)。
 
@@ -76,8 +82,13 @@ Mean给所选顶层行相同的直接权重，但每个位置回到参数的Jaco
 
 Attention Pooling先给各位置打分，再把分数归一化为权重，用这些权重汇总状态。一种独立于骨干注意力的读出定义是
 
-$$u_i=\tanh(Wh_i+b),\qquad s_i=v^\top u_i,$$
-$$\alpha_i=\frac{m_ie^{s_i}}{\sum_jm_je^{s_j}},\qquad z=\sum_i\alpha_ih_i.$$
+$$
+u_i=\tanh(Wh_i+b),\qquad s_i=v^\top u_i,
+$$
+
+$$
+\alpha_i=\frac{m_ie^{s_i}}{\sum_jm_je^{s_j}},\qquad z=\sum_i\alpha_ih_i.
+$$
 
 这里$h_i\in\mathbb R^d$是骨干输出的第i个位置状态；$W\in\mathbb R^{r\times d}$、$b\in\mathbb R^r$把它变成r维打分特征$u_i$；$v\in\mathbb R^r$是可学习的打分向量，通过内积把这些特征压成标量$s_i$。例如构造$u_i=(0.2,0.8)$、$v=(1,2)$，则$s_i=1\times0.2+2\times0.8=1.8$；1.8还是分数，要和其他有效位置一起归一化后才成为权重。小写$v$不是Transformer的Value矩阵V：这里被加权汇总的是原状态$h_i$，不是打分特征$u_i$或参数$v$。
 
@@ -85,7 +96,9 @@ $$\alpha_i=\frac{m_ie^{s_i}}{\sum_jm_je^{s_j}},\qquad z=\sum_i\alpha_ih_i.$$
 
 按两个可学习线性层计数，打分网络的维度是
 
-$$h_i\;(d)\xrightarrow{W,b}\;(r)\xrightarrow{\tanh}u_i\;(r)\xrightarrow{v^\top}s_i\;(1).$$
+$$
+h_i\;(d)\xrightarrow{W,b}\;(r)\xrightarrow{\tanh}u_i\;(r)\xrightarrow{v^\top}s_i\;(1).
+$$
 
 第一层为带偏置的仿射变换加tanh，第二层权重就是形状为$1\times r$的$v^\top$，上式没有第二层偏置。可以简写为$s_i=\operatorname{MLP}(h_i)$；只是把内部参数收进函数名，计算没有改变。同一个MLP独立处理各位置，所有位置、所有样本共享$W,b,v$，不同输入状态仍可得到不同分数。跨位置的权重竞争发生在随后的Softmax，信息汇总发生在加权求和；完整Attention Pooling还包括这两步，不能只等同于MLP。
 
@@ -103,7 +116,9 @@ $W,b,v$通常随下游任务损失一起反向传播学习；骨干是否更新�
 
 当$\alpha$依赖$h$，梯度除了直接值路径$\alpha_ig$，还经过权重路径；对于上式每个$s_i$只依赖$h_i$的情形，
 
-$$\frac{\partial\mathcal L}{\partial s_i}=\alpha_i g^\top(h_i-z),\quad\frac{\partial\mathcal L}{\partial h_i}=\alpha_i g+\alpha_i g^\top(h_i-z)\nabla_{h_i}s_i.$$
+$$
+\frac{\partial\mathcal L}{\partial s_i}=\alpha_i g^\top(h_i-z),\quad\frac{\partial\mathcal L}{\partial h_i}=\alpha_i g+\alpha_i g^\top(h_i-z)\nabla_{h_i}s_i.
+$$
 
 更多可学习参数提供了选择能力，也增加优化和过拟合的可能；有效性仍取决于训练目标与数据。对整段已知输入做句级池化可以使用全部有效状态；若输出用于某个中间时刻的预测，池化选择也必须限制到当时已知前缀，不能只给骨干加因果mask却池化未来行。
 

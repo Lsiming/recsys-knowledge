@@ -25,7 +25,7 @@
       "retrieved_on": "2026-11-27",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "f64ffa29be62dbdb2d0434ac04f8f06efbb7f7ccbd14926c0fb86baae4d02c05",
+        "notes_sha256": "9ee15f701ad907fe4c4438135fc36aa1a53e1e09a23c9a9f2259136fb234b7e5",
         "pages": [
           "interaction-vector-denoising"
         ],
