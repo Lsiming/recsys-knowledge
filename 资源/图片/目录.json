@@ -10863,6 +10863,30 @@
       "license": "保留原作版权与署名",
       "modification": "提取采用版作者 LaTeX 中原图字节，无改绘",
       "created_on": "2026-11-28"
+    },
+    {
+      "path": "资源/图片/SRC-MARKOV-CLV/按购买间隔转移.png",
+      "sha256": "4b081d01a06ec8ebeafbf1caee709442e56b1b13c0a3e2c4223a1d36753f3fe2",
+      "kind": "第三方原图",
+      "source_id": "SRC-MARKOV-CLV",
+      "source_version": "Journal of Interactive Marketing 14(2), Spring 2000, pp. 43–55",
+      "basis": "图 1，期刊第 45 页，PDF 第 3 页，SHA-256 217fab9349c4f3eca41fe847ca2e34ddb2a5d19d3a6beceffd2763fbbb09ecec",
+      "credit": "Phillip E. Pfeifer、Robert L. Carraway",
+      "license": "保留原作版权与署名",
+      "modification": "PyMuPDF 按 PDF 点坐标裁剪 [322.5, 73, 551.681, 158]，4 倍栅格化，无改绘",
+      "created_on": "2026-11-28"
+    },
+    {
+      "path": "资源/图片/SRC-MARKOV-CLV/RFM状态迁移.png",
+      "sha256": "94d4b568a720ab08fa742d8da3cdf2ae76c0c88e99c87efea1270eb435604494",
+      "kind": "第三方原图",
+      "source_id": "SRC-MARKOV-CLV",
+      "source_version": "Journal of Interactive Marketing 14(2), Spring 2000, pp. 43–55",
+      "basis": "图 2，期刊第 50 页，PDF 第 8 页，SHA-256 217fab9349c4f3eca41fe847ca2e34ddb2a5d19d3a6beceffd2763fbbb09ecec",
+      "credit": "Phillip E. Pfeifer、Robert L. Carraway",
+      "license": "保留原作版权与署名",
+      "modification": "PyMuPDF 按 PDF 点坐标裁剪 [322.5, 73, 550.716, 286]，4 倍栅格化，无改绘",
+      "created_on": "2026-11-28"
     }
   ]
 }
