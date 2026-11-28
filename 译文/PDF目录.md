@@ -2,7 +2,7 @@
 
 <!-- 由 python3 scripts/pdf_releases.py index 生成，请维护 PDF目录.json。 -->
 
-截至2026-11-28，盘点197篇中文PDF，197篇已私有备份，其余逐篇记录。公开仓库不再托管PDF；原有9篇公开附件已撤下，许可判断保留。
+截至2026-11-29，盘点198篇中文PDF，198篇已私有备份，其余逐篇记录。公开仓库不再托管PDF；原有9篇公开附件已撤下，许可判断保留。
 
 原文和中文PDF统一由独立私有附件仓库维护，需有权账号登录。公开克隆、Fork与PR不附带这些文件或访问权限。
 
@@ -209,3 +209,4 @@
 | [Out of the Box Thinking: Improving Customer Lifetime Value Modelling via Expert Routing and Game Whale Detection](https://arxiv.org/pdf/2308.12729v1) · `SRC-EXPLTV` | 私有，需登录 · 20261128.1 · 7页 | [unverified](https://arxiv.org/pdf/2308.12729v1) | 摘要、正文 §1–6、图表标题与作者脚注译为中文，保留公式、作者图内英文、参考文献和版权声明。；7 页经 PyMuPDF 逐页渲染核对，原译件均经认证下载验大小与完整 SHA-256。 |
 | [Billion-user Customer Lifetime Value Prediction: An Industrial-scale Solution from Kuaishou](https://arxiv.org/pdf/2208.13358v1) · `SRC-MDME` | 私有，需登录 · 20261128.1 · 6页 | [unverified](https://arxiv.org/pdf/2208.13358v1) | 摘要、正文 §1–6、图表标题与作者脚注译为中文，保留公式、作者图内英文、参考文献和版权声明。；6 页经 PyMuPDF 逐页渲染核对，原译件均经认证下载验大小与完整 SHA-256。 |
 | [Modeling Customer Relationships as Markov Chains](https://doi.org/10.1002/%28SICI%291520-6653%28200021%2914%3A2%3C43%3A%3AAID-DIR4%3E3.0.CO%3B2-H) · `SRC-MARKOV-CLV` | 私有，需登录 · 20261128.1 · 13页 | [unverified](https://doi.org/10.1002/%28SICI%291520-6653%28200021%2914%3A2%3C43%3A%3AAID-DIR4%3E3.0.CO%3B2-H) | 第 43–55 页的正文与图表标题，保留公式、两幅原图、三表数据、14 条英文参考文献及权利声明。；13 页经 PyMuPDF 逐页渲染核对，原译件均经认证下载验大小与完整 SHA-256。 |
+| [Counting Your Customers: Who-Are They and What Will They Do Next?](https://doi.org/10.1287/mnsc.33.1.1) · `SRC-PARETO-NBD` | 私有，需登录 · 20261129.1 · 21页 | [unverified](https://doi.org/10.1287/mnsc.33.1.1) | 摘要、§1–6、式 (1)–(31)、脚注与表 1–3 的 15 页中文正文，另附 6 页英文附录与参考文献。；21 页经 PyMuPDF 逐页渲染核对，原译件均经认证下载验大小与完整 SHA-256。 |

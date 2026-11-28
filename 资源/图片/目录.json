@@ -10887,6 +10887,30 @@
       "license": "保留原作版权与署名",
       "modification": "PyMuPDF 按 PDF 点坐标裁剪 [322.5, 73, 550.716, 286]，4 倍栅格化，无改绘",
       "created_on": "2026-11-28"
+    },
+    {
+      "path": "资源/图片/SRC-PARETO-NBD/交易历史与存续概率.png",
+      "sha256": "51a2a1dc5ef13195bf58e3fbf7f79a96bfe6680693e2978e963d0128d2725cc5",
+      "kind": "第三方原图",
+      "source_id": "SRC-PARETO-NBD",
+      "source_version": "Management Science 33(1), January 1987, pp. 1–24",
+      "basis": "表 1，期刊第 12 页，PDF 第 13 页，SHA-256 0a3da3349bcd91251fdf0b868008ed0acbd7695fb6d60bcd0f1c27eee11eaa73",
+      "credit": "David C. Schmittlein、Donald G. Morrison、Richard Colombo",
+      "license": "保留原作版权与署名",
+      "modification": "PyMuPDF 裁剪 PDF 点坐标 [194, 94, 449, 462]，3 倍灰度渲染，原表无改绘",
+      "created_on": "2026-11-29"
+    },
+    {
+      "path": "资源/图片/SRC-PARETO-NBD/存续与未来购买量.png",
+      "sha256": "783a1187d7d828da38d4a5688c9c93d1dc20de02fc701c75799e550c5e30a9db",
+      "kind": "第三方原图",
+      "source_id": "SRC-PARETO-NBD",
+      "source_version": "Management Science 33(1), January 1987, pp. 1–24",
+      "basis": "表 2，期刊第 13 页，PDF 第 14 页，SHA-256 0a3da3349bcd91251fdf0b868008ed0acbd7695fb6d60bcd0f1c27eee11eaa73",
+      "credit": "David C. Schmittlein、Donald G. Morrison、Richard Colombo",
+      "license": "保留原作版权与署名",
+      "modification": "PyMuPDF 裁剪 PDF 点坐标 [112, 577, 494, 720]，3 倍灰度渲染，原表无改绘",
+      "created_on": "2026-11-29"
     }
   ]
 }

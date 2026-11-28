@@ -3879,5 +3879,22 @@
     "evidence_sha256": "217fab9349c4f3eca41fe847ca2e34ddb2a5d19d3a6beceffd2763fbbb09ecec",
     "license_url": "https://doi.org/10.1002/%28SICI%291520-6653%28200021%2914%3A2%3C43%3A%3AAID-DIR4%3E3.0.CO%3B2-H",
     "reason": "正文中文 PDF 已私有备份。期刊版保留其版权声明。译本保留作者和权利声明，公开翻译分发许可未确认。"
+  },
+  {
+    "source_id": "SRC-PARETO-NBD",
+    "title": "Counting Your Customers: Who-Are They and What Will They Do Next?",
+    "original_url": "https://doi.org/10.1287/mnsc.33.1.1",
+    "revision": "Management Science 33(1), January 1987, pp. 1–24",
+    "authors": [
+      "David C. Schmittlein",
+      "Donald G. Morrison",
+      "Richard Colombo"
+    ],
+    "status": "local-only",
+    "checked_on": "2026-11-29",
+    "evidence_url": "https://doi.org/10.1287/mnsc.33.1.1",
+    "evidence_sha256": "0a3da3349bcd91251fdf0b868008ed0acbd7695fb6d60bcd0f1c27eee11eaa73",
+    "license_url": "https://doi.org/10.1287/mnsc.33.1.1",
+    "reason": "正文中文 PDF 已私有备份。期刊版保留其版权声明。译本保留作者和权利声明，公开翻译分发许可未确认。"
   }
 ]

@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "repository": "Lsiming/recsys-knowledge",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "inventory_note": "按来源 ID 登记中文 PDF 的范围、许可和备份状态。原文、旧构建和图表不计为独立中文 PDF。",
   "entries": [
     {
@@ -7548,6 +7548,43 @@
         "size_bytes": 467116,
         "pages": 13,
         "verified_download_sha256": "ddc2dc7b4e3df59fece9eb0d16d621590ef86f5bdf607ee1040e0a9b3a3be224"
+      }
+    },
+    {
+      "source_id": "SRC-PARETO-NBD",
+      "title": "Counting Your Customers: Who-Are They and What Will They Do Next?",
+      "original_url": "https://doi.org/10.1287/mnsc.33.1.1",
+      "revision": "Management Science 33(1), January 1987, pp. 1–24",
+      "input_sha256": "df608dc9e801fe34d6695c19c69189164ffb7bb39869de93cea15f0c47c6b019",
+      "input_pages": 21,
+      "duplicate_count": 0,
+      "scope": "摘要、§1–6、式 (1)–(31)、脚注与表 1–3 的 15 页中文正文，另附 6 页英文附录与参考文献。",
+      "status": "private",
+      "rights": {
+        "decision": "unverified",
+        "checked_on": "2026-11-29",
+        "authors": [
+          "David C. Schmittlein",
+          "Donald G. Morrison",
+          "Richard Colombo"
+        ],
+        "original_pdf_sha256": "0a3da3349bcd91251fdf0b868008ed0acbd7695fb6d60bcd0f1c27eee11eaa73",
+        "evidence_url": "https://doi.org/10.1287/mnsc.33.1.1",
+        "evidence_sha256": "0a3da3349bcd91251fdf0b868008ed0acbd7695fb6d60bcd0f1c27eee11eaa73",
+        "license_url": "https://doi.org/10.1287/mnsc.33.1.1",
+        "notes": "期刊版保留其版权声明。译本保留作者和权利声明，公开翻译分发许可未确认。"
+      },
+      "reason": "21 页经 PyMuPDF 逐页渲染核对，原译件均经认证下载验大小与完整 SHA-256。",
+      "private_copy": {
+        "repository": "Lsiming/recsys-knowledge-attachments",
+        "visibility": "private",
+        "tag": "private-zh-pdfs-20261128-batch-15-16",
+        "translation_version": "20261129.1",
+        "asset_name": "SRC-PARETO-NBD.zh-CN.private.20261129.1.pdf",
+        "sha256": "df608dc9e801fe34d6695c19c69189164ffb7bb39869de93cea15f0c47c6b019",
+        "size_bytes": 1485960,
+        "pages": 21,
+        "verified_download_sha256": "df608dc9e801fe34d6695c19c69189164ffb7bb39869de93cea15f0c47c6b019"
       }
     }
   ],
