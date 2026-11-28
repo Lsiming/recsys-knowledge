@@ -7586,6 +7586,47 @@
         "pages": 21,
         "verified_download_sha256": "df608dc9e801fe34d6695c19c69189164ffb7bb39869de93cea15f0c47c6b019"
       }
+    },
+    {
+      "source_id": "SRC-PERCLTV",
+      "title": "perCLTV: A General System for Personalized Customer Lifetime Value Prediction in Online Games",
+      "original_url": "https://doi.org/10.1145/3530012",
+      "revision": "ACM TOIS 41(1), Article 23, 2023-01, pp. 1–29",
+      "input_sha256": "c992301f74eb79633a070cec000119894b39797bcb9b6bc25a7786edceb37578",
+      "input_pages": 24,
+      "duplicate_count": 0,
+      "scope": "前 20 页翻译摘要、§1–8、脚注、表 1–8 及图 1–12 的图题。保留 12 张作者原图，末 4 页为原刊 65 条英文参考文献与收稿记录。",
+      "status": "private",
+      "rights": {
+        "decision": "unverified",
+        "checked_on": "2026-11-29",
+        "authors": [
+          "Shiwei Zhao",
+          "Runze Wu",
+          "Jianrong Tao",
+          "Manhu Qu",
+          "Minghao Zhao",
+          "Changjie Fan",
+          "Hongke Zhao"
+        ],
+        "original_pdf_sha256": "5a9e6946e55720a0e99d820ff77722118e8feede2c454c5c58dd780a638c5e4e",
+        "evidence_url": "https://doi.org/10.1145/3530012",
+        "evidence_sha256": "5a9e6946e55720a0e99d820ff77722118e8feede2c454c5c58dd780a638c5e4e",
+        "license_url": "https://doi.org/10.1145/3530012",
+        "notes": "ACM 刊版首页为个人或课堂复制声明。在线页面标记 Free Access，公开翻译分发许可未确认，译本保留作者署名、出处及版权声明。"
+      },
+      "reason": "24 页经 PyMuPDF 逐页渲染核对，原译件均经认证下载验大小与完整 SHA-256。",
+      "private_copy": {
+        "repository": "Lsiming/recsys-knowledge-attachments",
+        "visibility": "private",
+        "tag": "private-zh-pdfs-20261128-batch-15-16",
+        "translation_version": "20261129.1",
+        "asset_name": "SRC-PERCLTV.zh-CN.private.20261129.1.pdf",
+        "sha256": "c992301f74eb79633a070cec000119894b39797bcb9b6bc25a7786edceb37578",
+        "size_bytes": 2257723,
+        "pages": 24,
+        "verified_download_sha256": "c992301f74eb79633a070cec000119894b39797bcb9b6bc25a7786edceb37578"
+      }
     }
   ],
   "storage_policy": "private-only",

@@ -3896,5 +3896,26 @@
     "evidence_sha256": "0a3da3349bcd91251fdf0b868008ed0acbd7695fb6d60bcd0f1c27eee11eaa73",
     "license_url": "https://doi.org/10.1287/mnsc.33.1.1",
     "reason": "正文中文 PDF 已私有备份。期刊版保留其版权声明。译本保留作者和权利声明，公开翻译分发许可未确认。"
+  },
+  {
+    "source_id": "SRC-PERCLTV",
+    "title": "perCLTV: A General System for Personalized Customer Lifetime Value Prediction in Online Games",
+    "original_url": "https://doi.org/10.1145/3530012",
+    "revision": "ACM TOIS 41(1), Article 23, 2023-01, pp. 1–29",
+    "authors": [
+      "Shiwei Zhao",
+      "Runze Wu",
+      "Jianrong Tao",
+      "Manhu Qu",
+      "Minghao Zhao",
+      "Changjie Fan",
+      "Hongke Zhao"
+    ],
+    "status": "local-only",
+    "checked_on": "2026-11-29",
+    "evidence_url": "https://doi.org/10.1145/3530012",
+    "evidence_sha256": "5a9e6946e55720a0e99d820ff77722118e8feede2c454c5c58dd780a638c5e4e",
+    "license_url": "https://doi.org/10.1145/3530012",
+    "reason": "正文中文 PDF 已私有备份。ACM 刊版首页为个人或课堂复制声明。在线页面标记 Free Access，公开翻译分发许可未确认，译本保留作者署名、出处及版权声明。"
   }
 ]

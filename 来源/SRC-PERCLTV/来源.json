@@ -1,0 +1,33 @@
+{
+  "id": "SRC-PERCLTV",
+  "title": "perCLTV: A General System for Personalized Customer Lifetime Value Prediction in Online Games",
+  "kind": "paper",
+  "state": "active",
+  "current": "7acb075d617175cb986235be166731ee2c4ecef4ca5853dddcbfda2368b35da2",
+  "versions": [
+    {
+      "locator": "https://doi.org/10.1145/3530012",
+      "revision": "ACM TOIS 41(1), Article 23, 2023-01, pp. 1–29",
+      "read_scope": "采用 ACM 出版 PDF；核对首页、摘要、§1–8、图 1–12、表 1–8、式 (1)–(15)、脚注和参考文献。另静态对照原作者代码的合成数据示例。",
+      "artifacts": [
+        {
+          "name": "perCLTV.ACM-TOIS.3530012.pdf",
+          "sha256": "5a9e6946e55720a0e99d820ff77722118e8feede2c454c5c58dd780a638c5e4e",
+          "snapshot": ".local/sources/SRC-PERCLTV/5a9e6946e55720a0e99d820ff77722118e8feede2c454c5c58dd780a638c5e4e/perCLTV.ACM-TOIS.3530012.pdf"
+        }
+      ],
+      "fingerprint": "7acb075d617175cb986235be166731ee2c4ecef4ca5853dddcbfda2368b35da2",
+      "retrieved_on": "2026-11-29",
+      "integration": {
+        "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
+        "notes_sha256": "a3fdcc9277d9136b40914f9069de7bf631213fc5d54443cd6768f46e36c79319",
+        "pages": [
+          "new-customer-ltv-zero-and-tail"
+        ],
+        "reviewed_on": "2026-11-29",
+        "review_method": "agent-self-review",
+        "review_note": "核对七日标签、序列与图输入、流失逐维门、梯度路径、倒数估值读出、原式疑点、消融反例和线上策略比较。反查营销总览、Uplift 模块、候选书目、金额分布与增量评估页，沿样本流程完成两轮当前 Agent 自查。"
+      }
+    }
+  ]
+}
