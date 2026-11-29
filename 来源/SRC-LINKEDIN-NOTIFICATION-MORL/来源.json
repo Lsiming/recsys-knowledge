@@ -30,7 +30,7 @@
       "retrieved_on": "2026-11-24",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "5572265c0386060beae68b3231ca3cd7825ceb322a8a3d5c76e551bfffdb8fc2",
+        "notes_sha256": "708d5d974db0da626bdfc5c2781af283dc94f56e12f74589deda1f45f25ad752",
         "pages": [
           "multitask-objectives",
           "notification-send-or-wait",

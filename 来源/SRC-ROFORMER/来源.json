@@ -50,7 +50,7 @@
       "retrieved_on": "2026-11-21",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "a1223ca5064d6f8c8ee61b65f1f8c41aa25075b465615aa12864d8dd6111df63",
+        "notes_sha256": "6f6883f985ed1d5bed0a0725efa229ebf6c6bbc94e46cc70e4b5d0380078359a",
         "pages": [
           "self-attention-context",
           "transformer-position"

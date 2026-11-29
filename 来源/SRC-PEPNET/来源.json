@@ -25,7 +25,7 @@
       "retrieved_on": "2026-10-26",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "3eda53f475c17f750c672f1b2764577a9915d505f45a25573847038c842a25cb",
+        "notes_sha256": "4486e3557b7a1e52400f1467eec8186f4b322899ac9cf708a954cd97a7b811fb",
         "pages": [
           "multidomain-parameter-sharing",
           "multidomain-transfer"

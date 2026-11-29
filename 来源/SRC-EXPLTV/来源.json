@@ -25,13 +25,13 @@
       "retrieved_on": "2026-11-28",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "b70624b5b3d6ad1ecc1772122d647547aca3e7799fea51e8966840a148a61ae1",
+        "notes_sha256": "18552e402215c7c12f5c33b92645583a7c9003062a12c93d6c669baabf115ff9",
         "pages": [
           "new-customer-ltv-zero-and-tail"
         ],
-        "reviewed_on": "2026-11-28",
+        "reviewed_on": "2026-11-29",
         "review_method": "agent-self-review",
-        "review_note": "核对软标签、联合监督、参数门控算例、似然公式疑点、实验分母及图表口径。比较 ZILN 与 ExpLTV，当前 Agent 自查。"
+        "review_note": "核对软标签、联合监督、参数门控算例、似然公式疑点、实验分母及图表口径。比较 ZILN 与 ExpLTV，当前 Agent 自查。 按固定 v1 式 (1)–(4)、(10)–(15) 恢复公式排版，并复算金额例。"
       }
     }
   ]

@@ -25,7 +25,7 @@
       "retrieved_on": "2026-10-25",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "b1c7579cab2c87c83567f27f9cf9780a2e90c8e6aa966db84a8f30d568863bf2",
+        "notes_sha256": "d5a24b7bf1352749c46b79e647f91ae06a4d641bdc7a2759aedcf044352c0a3e",
         "pages": [
           "attention-compute-memory",
           "implicit-pairwise-ranking",

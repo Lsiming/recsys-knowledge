@@ -55,7 +55,7 @@
       "retrieved_on": "2026-10-30",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "a18a8a4d2ac73d2548ca37e37f263b0240860453a494a4a1742f703bc77fef97",
+        "notes_sha256": "0b5de1f1e6b2143df38ccf46f38481108e26cd5872cea7b1fa0ba9fe5edb2627",
         "pages": [
           "generative-output-evaluation",
           "generative-preference-alignment",

@@ -98,7 +98,7 @@
       "retrieved_on": "2026-10-29",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "bdf05dff1832132015e1100ab45c94a9bbcce6c4587603011331824c6cb7c0b1",
+        "notes_sha256": "de01adbb826f1282bacd79491f779d3964daddbc027021d2b25aac3cc0d83cc4",
         "pages": [
           "data-labels",
           "evaluation-bias",

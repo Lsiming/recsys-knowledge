@@ -20,7 +20,7 @@
       "retrieved_on": "2026-10-26",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "70f5faeffa0a3a921369bef91f8458c11db064e07060022319868bf0fdcac7de",
+        "notes_sha256": "23b2790c44b63d476658d9e1f5836b8664ccd94626b2e109a49cb37183832b7b",
         "pages": [
           "history-conditioned-pricing",
           "multitask-negative-transfer",

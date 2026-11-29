@@ -20,7 +20,7 @@
       "retrieved_on": "2026-10-26",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "540efbdf77e18c9f8026f6387604b700a356a274bc194966c0c3b3db28094bee",
+        "notes_sha256": "9220e27722a20e4e5d47173e60040af5d79aa6876aafc8f85e10bbea8c0034a9",
         "pages": [
           "evaluation-bias",
           "task-aligned-evaluation"

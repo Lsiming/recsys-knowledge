@@ -25,7 +25,7 @@
       "retrieved_on": "2026-11-22",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "f24de975855919fccb1e0af8af65f94f0bc4e9c4eee52c50eb94afadaabc4241",
+        "notes_sha256": "4f858c843c9ceea5eca32fd2c3d2eff5ecbb5757df77af45661ed2993c0276b3",
         "pages": [
           "cold-item-initialization-adaptation"
         ],

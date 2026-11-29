@@ -17,9 +17,13 @@ Transformer中的Layer Normalization（LN）对每个Token的特征向量重新�
 
 对$X\in\mathbb R^{B\times S\times D}$，常规Transformer设归一化轴为最后的$D$维。固定样本$b$和位置$t$：
 
-$$\mu_{bt}=\frac1D\sum_{r=1}^D X_{btr},\quad v_{bt}=\frac1D\sum_{r=1}^D(X_{btr}-\mu_{bt})^2,$$
+$$
+\mu_{bt}=\frac1D\sum_{r=1}^D X_{btr},\quad v_{bt}=\frac1D\sum_{r=1}^D(X_{btr}-\mu_{bt})^2,
+$$
 
-$$\hat X_{btr}=\frac{X_{btr}-\mu_{bt}}{\sqrt{v_{bt}+\epsilon}},\qquad Y_{btr}=\gamma_r\hat X_{btr}+\beta_r.$$
+$$
+\hat X_{btr}=\frac{X_{btr}-\mu_{bt}}{\sqrt{v_{bt}+\epsilon}},\qquad Y_{btr}=\gamma_r\hat X_{btr}+\beta_r.
+$$
 
 $\mu,v$可以保留形状$[B,S,1]$，经广播作用于$[B,S,D]$；$\gamma,\beta$各为$[D]$，也在样本和位置轴广播。每个Token有自己的统计量，同一LN层的所有Token共享一组按特征排列的参数，所以输入输出都是$[B,S,D]$，不会压缩掉特征轴。各子层的LN通常各有自己的参数，并非全模型共享。
 
@@ -39,13 +43,17 @@ $D=512$时，一个标准带仿射LN有1024个可训练参数。共享$\gamma,\b
 
 LN无需单独loss。设任务损失的上游梯度为$g_{btr}=\partial L/\partial Y_{btr}$，链式法则给出
 
-$$\frac{\partial L}{\partial\gamma_r}=\sum_{b,t}g_{btr}\hat X_{btr},\qquad \frac{\partial L}{\partial\beta_r}=\sum_{b,t}g_{btr}.$$
+$$
+\frac{\partial L}{\partial\gamma_r}=\sum_{b,t}g_{btr}\hat X_{btr},\qquad \frac{\partial L}{\partial\beta_r}=\sum_{b,t}g_{btr}.
+$$
 
 求和来自共享参数的所有使用位置；任务loss是否平均、排除PAD，已经体现在$g$中。优化器用这些梯度更新参数。若示意$\gamma\leftarrow\gamma-\eta\nabla_\gamma L$，这是普通SGD更新，不能称作Adam完整公式；Adam另有一阶/二阶矩与偏差校正。
 
 统计量不是参数，仍然依赖输入。对单个Token，令$a_r=g_r\gamma_r,s=\sqrt{v+\epsilon}$，用横线表示特征维平均，则
 
-$$\frac{\partial L}{\partial x_r}=\frac1s\left[a_r-\overline a-\hat x_r\,\overline{a\hat x}\right].$$
+$$
+\frac{\partial L}{\partial x_r}=\frac1s\left[a_r-\overline a-\hat x_r\,\overline{a\hat x}\right].
+$$
 
 这条推导把$\mu(x),v(x)$的依赖一起计入，展示了梯度如何传回Attention/FFN等前序模块；不把中间统计量误当作停止梯度的常数。它是对LN公式的链式法则展开，并非原论文额外实验。
 
@@ -63,15 +71,21 @@ BN通常按某个特征/通道汇总多个样本的统计。对$[B,S,D]$若按�
 
 忽略Dropout，把一个Attention或FFN子层记作$f$，采用列向量Jacobian：
 
-$$y_{pre}=x+f(\operatorname{LN}(x)),\quad J_{pre}=I+J_fJ_{LN};$$
+$$
+y_{pre}=x+f(\operatorname{LN}(x)),\quad J_{pre}=I+J_fJ_{LN};
+$$
 
-$$y_{post}=\operatorname{LN}(x+f(x)),\quad J_{post}=J_{LN}(I+J_f).$$
+$$
+y_{post}=\operatorname{LN}(x+f(x)),\quad J_{post}=J_{LN}(I+J_f).
+$$
 
 恒等映射是残差支路直接把$x$送到相加处，$\partial x_i/\partial x_j=\mathbf1_{i=j}$组成单位矩阵$I$。Pre-LN的直接支路绕开子层LN与$f$；Post-LN的相加结果还经过LN，所以直接支路梯度也要乘$J_{LN}$。反传给列梯度时使用这些Jacobian的转置，不能混淆乘法次序。[原版Post-LN结构](https://arxiv.org/pdf/1706.03762v7#page=3)；[后续Pre/Post-LN结构，§3.3、表1](https://arxiv.org/html/2002.04745v2#S3.SS3)
 
 多残差子层堆叠时，令$A_l=J_{f_l}J_{LN_l}$，内部堆叠的Jacobian为
 
-$$J= (I+A_{L-1})\cdots(I+A_0).$$
+$$
+J= (I+A_{L-1})\cdots(I+A_0).
+$$
 
 展开包含一直选取恒等支路的一项$I$，也包含大量其他项，整体可以放大、衰减或在某方向抵消，不能保证每个奇异值都有正下界。实际模型在最后预测前还可能有final LN和输出投影，它们也会作用于最终梯度。因此“有一条直接路径”不等于“全网络梯度恒为1”，更不等于“完全避免梯度消失”。
 
@@ -83,7 +97,9 @@ Xiong等人的初始化分析给出更专门的支持：在其单头、简化权
 
 常见不带bias的实现采用
 
-$$\operatorname{RMSNorm}(x)_r=\gamma_r\frac{x_r}{\sqrt{D^{-1}\sum_jx_j^2+\epsilon}}.$$
+$$
+\operatorname{RMSNorm}(x)_r=\gamma_r\frac{x_r}{\sqrt{D^{-1}\sum_jx_j^2+\epsilon}}.
+$$
 
 它不减均值，分母是均方根而非去均值后的标准差；输入均值非零时，两者不同，不能把RMSNorm说成省掉$\beta$的LN。原RMSNorm论文§4还给出带网络bias的一般式，所以“RMSNorm数学上绝不允许bias”也不对。上述常见无bias形式可直接核对Llama 2代码中的`RMSNorm`，不据此承诺任意硬件上的固定加速比例。[原文§4](https://arxiv.org/html/1910.07467v1#S4)；[固定实现](../../来源/SRC-LLAMA-CACHE-CODE/阅读笔记.md)。
 

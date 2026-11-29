@@ -25,7 +25,7 @@
       "retrieved_on": "2026-10-26",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "019fc1c357e01a7b0ed258b05fd88cb63f78f47dfb0cda8cfa628d29084ab9a8",
+        "notes_sha256": "22118237bbef73245f1b7248ac31e99267918c0b38e22ef2bcfaaae543f49c96",
         "pages": [
           "online-ctr-sparse-weights",
           "ranking-interaction",

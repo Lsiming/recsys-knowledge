@@ -30,7 +30,7 @@
       "retrieved_on": "2026-10-29",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "cf6fb6c5c8e1c7b9f18c1f7358dba88bf927fe9cf5a130a11cdbd4a5bd323170",
+        "notes_sha256": "15f9889593e0250d5fdc363d529463c03dca30c6e36c5687be119cb07a51c54a",
         "pages": [
           "generative-recommendation",
           "paper-candidates",

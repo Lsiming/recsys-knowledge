@@ -54,7 +54,7 @@
       "retrieved_on": "2026-11-22",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "51afa0b4e52f8988f43a6a92b7fa315064593fefc328737bbcc69d267d31a636",
+        "notes_sha256": "a62deaedc1db9c96b04ab9f6800487892e0152b24df7d64d8e77b479adb9c1ab",
         "pages": [
           "sparse-feature-interactions"
         ],

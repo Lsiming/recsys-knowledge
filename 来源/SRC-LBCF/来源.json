@@ -25,7 +25,7 @@
       "retrieved_on": "2026-11-26",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "1326a102eb4278be21553bf9afe21e2718b34837544397a1471e21338ccee461",
+        "notes_sha256": "3ebaa73b7c8e2a6e9e12de3c299205d94373c3eb7885d3c2f8109ce82fc555c2",
         "pages": [
           "combinatorial-policy-uplift",
           "coupon-uplift-evaluation"

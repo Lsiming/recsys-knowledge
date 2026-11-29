@@ -65,7 +65,7 @@
       "retrieved_on": "2026-10-29",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "0fc7121b6f5bd54cdc4b0dfc12e8f5728ff17c35d24c065225ef71b179c95f2a",
+        "notes_sha256": "3daf755244482365d92b21dbfade3349e6bd22f29ee2746b7e3f497f20743863",
         "pages": [
           "ann-candidate-coverage",
           "generation-decoding",

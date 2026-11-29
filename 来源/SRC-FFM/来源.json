@@ -20,7 +20,7 @@
       "retrieved_on": "2026-11-21",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "2394a5be91e82af6ebcca595df569be39816a91588528ed418a7a5f228b9888c",
+        "notes_sha256": "f29247ba6c74139467fb7a6f2de7bb92fd6d3aad33cfb007ba481ddad5d657d9",
         "pages": [
           "online-ctr-sparse-weights",
           "sparse-feature-interactions"

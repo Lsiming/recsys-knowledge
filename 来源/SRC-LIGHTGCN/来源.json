@@ -25,7 +25,7 @@
       "retrieved_on": "2026-10-26",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "a62b41dc20027d931e4d7cb65862a55a9008e4ff89dc42ecae118150df877baf",
+        "notes_sha256": "6c947cec51d9089eb11f93f7860b3aa11ee4b15e593fe697ed13f16d2e143b1f",
         "pages": [
           "collaborative-graph-representation",
           "interaction-vector-denoising",

@@ -20,7 +20,7 @@
       "retrieved_on": "2026-10-26",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "1ddf109d4e7fb0d426c4684e0bf0ce979b942db150cef9bee88020c706bc2aa8",
+        "notes_sha256": "ff12de32a0b54d1d0c5ed71ed1c0c5744e5386288240bfb42a310d1a9a8064f1",
         "pages": [
           "retrieval",
           "two-stage-watch-value"

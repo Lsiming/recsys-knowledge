@@ -19,9 +19,11 @@ solutions: [{"name": "FTRL-Proximal", "idea": "保存累计平方梯度和修正
 ## 权重由两个状态读出
 
 记 $n_i=\sum g_{s,i}^2$，$z_i=\sum(g_{s,i}-\sigma_{s,i}w_{s,i})$，其中 $g_{s,i}$ 是第 $s$ 次点击损失在坐标 $i$ 上的梯度，$\sigma_{s,i}$ 为相邻逆学习率之差。每个活动坐标求解
+
 $$
 \min_{w_i} z_iw_i+\frac12\left(\frac{\beta+\sqrt{n_i}}{\alpha}+\lambda_2\right)w_i^2+\lambda_1|w_i|.
 $$
+
 若 $|z_i|\le\lambda_1$，零点处绝对值项的次梯度能抵消线性项，故最优点为 0。超过阈值则用软阈值 $z_i-\operatorname{sgn}(z_i)\lambda_1$ 除以负的二次曲率。平方梯度和较大的坐标随数据积累更快减小步长。阈值会改变活动坐标，L2 会改变越过阈值后的收缩比例。只有零权重可在部署表示中省略，训练期统计量持续记录已纳入特征。原论文还通过概率纳入特征、定点数和多模型共享统计来降低训练内存。[FTRL-Proximal 逐曝光算例及算法 1](../../来源/SRC-FTRL/阅读笔记.md#一次曝光怎样更新两个状态)
 
 ![逐坐标先读模型，再观察标签写回状态](../../资源/图片/SRC-FTRL/逐坐标FTRL更新.png)

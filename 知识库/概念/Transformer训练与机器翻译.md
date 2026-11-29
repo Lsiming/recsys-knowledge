@@ -38,7 +38,9 @@ Teacher Forcing指训练时输入真实历史Token，优化$\prod_t p_\theta(y_t
 
 Decoder输出$H\in\mathbb R^{B\times T\times d}$，线性层得到$Z\in\mathbb R^{B\times T\times V_t}$，Softmax沿词表轴产生$p_{btv}$。这与Attention沿Key位置Softmax是两处不同归一化。无标签平滑时，一种按有效Token平均的交叉熵为
 
-$$L=-\frac1N\sum_{b,t}m_{bt}\log p_{bt,y_{bt}},\qquad m_{bt}=\mathbf1[y_{bt}\ne PAD],\quad N=\sum_{b,t}m_{bt}.$$
+$$
+L=-\frac1N\sum_{b,t}m_{bt}\log p_{bt,y_{bt}},\qquad m_{bt}=\mathbf1[y_{bt}\ne PAD],\quad N=\sum_{b,t}m_{bt}.
+$$
 
 把$[B,T,V_t]$变成$[BT,V_t]$、标签变$[BT]$只是常见接口组织，不改变监督含义；数值稳定的交叉熵通常直接接收logits。原Transformer §5.4实际采用0.1标签平滑，因此上述one-hot目标是解释基式，具体训练loss还需把one-hot换为平滑分布，不能说原文只用这个未平滑公式。[原论文训练说明](../../来源/SRC-TRANSFORMER/阅读笔记.md#原论文怎样训练与评估)；[教学代码Batch.ntokens与LabelSmoothing](../../来源/SRC-ANNOTATED-TRANSFORMER/阅读笔记.md#遮罩与标签平滑要连着看)。原文§5.1讲分批Token数，并未给出这套PAD loss归一化公式。
 
@@ -46,7 +48,9 @@ $$L=-\frac1N\sum_{b,t}m_{bt}\log p_{bt,y_{bt}},\qquad m_{bt}=\mathbf1[y_{bt}\ne 
 
 把一层交叉注意力简写为$C=A V$，$A=softmax(QK^\top/\sqrt{d_k})$，$K=H_{enc}W_K,V=H_{enc}W_V$。若$G=\partial L/\partial C$，仅看Value通路已有
 
-$$\frac{\partial L}{\partial V}=A^\top G,\qquad \left.\frac{\partial L}{\partial H_{enc}}\right|_V=(A^\top G)W_V^\top.$$
+$$
+\frac{\partial L}{\partial V}=A^\top G,\qquad \left.\frac{\partial L}{\partial H_{enc}}\right|_V=(A^\top G)W_V^\top.
+$$
 
 另外还有经过$A$、$K$回到编码器的Key通路；各Decoder交叉注意力层的贡献会累加，再通过编码器反传。Query通路则更新解码器前序状态与参数。只要计算图连通而未人为`detach`/冻结，编码器便能从目标预测loss训练，不需要额外生成源语言的loss。这里是对Transformer §3.2.3结构的链式法则展开，不是新实验。
 

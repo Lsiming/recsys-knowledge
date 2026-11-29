@@ -25,7 +25,7 @@
       "retrieved_on": "2026-11-27",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "441b1c8917f20961c51eca658f792f5adde4f14056f2fdb8bf09a173aad2a8e0",
+        "notes_sha256": "e8c8f87b615daebe8d43f6d73da526228f8cbea5dfb73167460d7c7c8025de9a",
         "pages": [
           "observational-coupon-uplift"
         ],

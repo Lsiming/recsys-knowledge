@@ -20,13 +20,14 @@
       "retrieved_on": "2026-11-28",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "c68d5c40f6c47048f294c56ee852289cd28f55baf77b85499b66dad8275fed22",
+        "notes_sha256": "d1375ec5c98cfed6da9a44d8ffa57b7269bccdcb7d6c5e550d2fd76f136fe781",
         "pages": [
-          "continuous-time-coupon-uplift"
+          "continuous-time-coupon-uplift",
+          "cross-seller-subsidy-uplift"
         ],
-        "reviewed_on": "2026-11-28",
+        "reviewed_on": "2026-11-29",
         "review_method": "agent-self-review",
-        "review_note": "以 ACM 正式版核对三路训练、离线删加处理、线上窗口和两个交易场景，逐项查图 1–5、表 1–2 与式 (1)–(9)。复算共享例中的窗口金额和事件均值，沿总览、模块、多期干预页和 CNTPP 反查。摘要和引言的提升值、表 2 的 RMSE 改善与实现未明事项登记审核台。已完成技术证据与读者路径自查。"
+        "review_note": "以 ACM 正式版核对三路训练、离线删加处理、线上窗口和两个交易场景，逐项查图 1–5、表 1–2 与式 (1)–(9)。复算共享例中的窗口金额和事件均值，沿总览、模块、多期干预页和 CNTPP 反查。摘要和引言的提升值、表 2 的 RMSE 改善与实现未明事项登记审核台。已完成技术证据与读者路径自查。 核对正式版 §6 图 5 对相同观察窗内两个交易渠道及其合计的比较，补平台增量入口。"
       }
     }
   ]

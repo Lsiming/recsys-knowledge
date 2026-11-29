@@ -30,7 +30,7 @@
       "retrieved_on": "2026-10-30",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "741b1bcaf95d420b216dbc47c161abbdd78e87e590cd351844646a4bb063ae21",
+        "notes_sha256": "2a9631fb56bb37d32542d9569f8acfd48ec2eb202a85c0fa62eb1b9545fe130d",
         "pages": [
           "generative-output-evaluation",
           "generative-preference-alignment",

@@ -25,7 +25,7 @@
       "retrieved_on": "2026-10-29",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "8d546a4c6da4350745444a3a5700062d85facb67f5a9c1138ef45295c2a8dd5b",
+        "notes_sha256": "6a14ee70329edd7d2571cc8627261dc686ae364b27e089540a1516f34133dada",
         "pages": [
           "data-labels",
           "generative-recommendation",

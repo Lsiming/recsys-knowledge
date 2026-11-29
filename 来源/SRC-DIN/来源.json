@@ -25,15 +25,16 @@
       "retrieved_on": "2026-10-26",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "132755ea6791a6ab5430112b93b13def7d099110a5ae619fad02e923ede08904",
+        "notes_sha256": "2efbd36fe77e30e00f974727d0d126919d797a8c5870847403a91891831f33b0",
         "pages": [
           "target-conditioned-interest-evolution",
+          "task-aligned-evaluation",
           "two-stage-watch-value",
           "user-sequence"
         ],
-        "reviewed_on": "2026-11-22",
+        "reviewed_on": "2026-11-29",
         "review_method": "agent-self-review",
-        "review_note": "本轮知识正文与读者路径自查。复核局部激活、候选聚合与辅助组件，检查点击和观看目标的区分。"
+        "review_note": "本轮知识正文与读者路径自查。复核局部激活、候选聚合与辅助组件，检查点击和观看目标的区分。 补核 v4 §6.3 式 (10) 的曝光数加权及指标页分母，并接通指标页与精读。"
       }
     }
   ]

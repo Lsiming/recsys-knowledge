@@ -25,7 +25,7 @@
       "retrieved_on": "2026-11-21",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "73f8963acf07bd49c07fe366256402e03cce6bf080e584df417c40f3c436c581",
+        "notes_sha256": "d3f1a44689d7b68fc44a132798354d4ed51fd8e59a16e9a93fa4d408c15c80a4",
         "pages": [
           "cold-item-initialization-adaptation",
           "item-neighborhood-from-interactions"

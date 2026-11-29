@@ -30,7 +30,7 @@
       "retrieved_on": "2026-11-24",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "23008bae21e11c327aa3e082e6eba91927b0a6a4bb48ef3c31550317c3926cbb",
+        "notes_sha256": "015574894b3e0c758462afc2b771cfc5359e5494dd37f296c1f6baf3973e4e1d",
         "pages": [
           "notification-send-or-wait",
           "push-timing-reading-path"
