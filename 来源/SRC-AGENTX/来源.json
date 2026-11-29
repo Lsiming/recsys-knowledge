@@ -1,0 +1,33 @@
+{
+  "id": "SRC-AGENTX",
+  "title": "AgentX: Towards Agent-Driven Self-Iteration of Industrial Recommender Systems",
+  "kind": "paper",
+  "state": "active",
+  "current": "06cba777bba3621eef24752ba776a098c32dac418382c9d99f2ba769b1b50970",
+  "versions": [
+    {
+      "locator": "https://arxiv.org/abs/2606.26859v2",
+      "revision": "arXiv:2606.26859v2 (2026-06-26)",
+      "read_scope": "正文 §§1–9；附录 A–C 作机制、实验及提示词核对；以原 PDF 为准",
+      "artifacts": [
+        {
+          "name": "2606.26859v2.pdf",
+          "sha256": "637fd4c1c9737acc05db71095cb15f9ef05d9402b0f97601194b8dbb0abba97f",
+          "snapshot": ".local/sources/SRC-AGENTX/637fd4c1c9737acc05db71095cb15f9ef05d9402b0f97601194b8dbb0abba97f/2606.26859v2.pdf"
+        }
+      ],
+      "fingerprint": "06cba777bba3621eef24752ba776a098c32dac418382c9d99f2ba769b1b50970",
+      "retrieved_on": "2026-11-29",
+      "integration": {
+        "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
+        "notes_sha256": "d5cddb08a62fdc2657b4aaed13ce8cffc99e65d8552c7cb661080495c1fac834",
+        "pages": [
+          "agent-driven-rd-iteration"
+        ],
+        "reviewed_on": "2026-11-29",
+        "review_method": "agent-self-review",
+        "review_note": "核对正文 §§1–9、附录 A–C、图表及公式；区分策略 A/B、单独模型漏斗和 SGPO 回放，记录漏斗的百分比与计数差及吞吐与时延口径。反查线上分流和统一离线协议并补导航。"
+      }
+    }
+  ]
+}

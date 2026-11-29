@@ -7812,6 +7812,39 @@
         "pages": 13,
         "verified_download_sha256": "3067d7a544dc60a30f1bce18ea03391aa51221bd0195e8bc87d75d41abd42136"
       }
+    },
+    {
+      "source_id": "SRC-AGENTX",
+      "title": "AgentX: Towards Agent-Driven Self-Iteration of Industrial Recommender Systems",
+      "original_url": "https://arxiv.org/abs/2606.26859v2",
+      "revision": "arXiv:2606.26859v2 (2026-06-26)",
+      "input_sha256": "68534376e8b7743ea628745509685d8a557a3d8c2e044dc1ffaa051ce76084ef",
+      "input_pages": 39,
+      "duplicate_count": 0,
+      "scope": "摘要、目录、正文 §§1–9、公式说明、图表标题及正文表格为中文，保留 12 个编号公式、11 幅作者原图、12 张正文表、署名与权利声明，参考文献及附录 A–C 保留英文。",
+      "status": "private",
+      "reason": "39 页中文正文重排逐页核验，原译件均经认证下载并核对大小和完整 SHA-256。",
+      "rights": {
+        "decision": "unverified",
+        "checked_on": "2026-11-29",
+        "authors": [
+          "AgentX Team（Kuaishou）"
+        ],
+        "original_pdf_sha256": "637fd4c1c9737acc05db71095cb15f9ef05d9402b0f97601194b8dbb0abba97f",
+        "evidence_url": "https://arxiv.org/abs/2606.26859v2",
+        "notes": "v2 首页载有 © 2026 Kuaishou. All rights reserved。版本页注明 arXiv 非独占分发许可，未确认公开全文译文授权。"
+      },
+      "private_copy": {
+        "repository": "Lsiming/recsys-knowledge-attachments",
+        "visibility": "private",
+        "tag": "private-zh-pdfs-20261129",
+        "translation_version": "20261129.1",
+        "asset_name": "SRC-AGENTX.zh-CN.private.20261129.1.pdf",
+        "sha256": "68534376e8b7743ea628745509685d8a557a3d8c2e044dc1ffaa051ce76084ef",
+        "size_bytes": 5890413,
+        "pages": 39,
+        "verified_download_sha256": "68534376e8b7743ea628745509685d8a557a3d8c2e044dc1ffaa051ce76084ef"
+      }
     }
   ],
   "storage_policy": "private-only",

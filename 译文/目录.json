@@ -4002,5 +4002,18 @@
     "evidence_url": "https://doi.org/10.1145/3485447.3512058",
     "evidence_sha256": "1aab00d07702ce06ff2bbad6319d6d1fd7f01d92eda8af91b43b30c11bac9558",
     "reason": "正文中文 PDF 已私有备份。ACM 出版 PDF 首页载个人或课堂复制条款与署名要求，公开分发全文译文的许可未确认。"
+  },
+  {
+    "source_id": "SRC-AGENTX",
+    "title": "AgentX: Towards Agent-Driven Self-Iteration of Industrial Recommender Systems",
+    "original_url": "https://arxiv.org/abs/2606.26859v2",
+    "revision": "arXiv:2606.26859v2 (2026-06-26)",
+    "authors": [
+      "AgentX Team（Kuaishou）"
+    ],
+    "status": "local-only",
+    "checked_on": "2026-11-29",
+    "evidence_url": "https://arxiv.org/abs/2606.26859v2",
+    "reason": "arXiv v2 非独占分发许可，未确认公开全文翻译权。中文正文以 PDF 私有备份。"
   }
 ]

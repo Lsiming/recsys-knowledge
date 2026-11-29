@@ -11175,6 +11175,54 @@
       "license": "保留原作版权与署名",
       "modification": "PyMuPDF 按坐标 [319, 81, 562, 233] 裁切页边，3.2 倍渲染，原图未改绘",
       "created_on": "2026-11-29"
+    },
+    {
+      "path": "资源/图片/SRC-AGENTX/系统闭环.png",
+      "sha256": "71254172983a27c1217b1f0d961e4862e22985c162eb260ef7565e37ca3e909d",
+      "kind": "第三方原图",
+      "source_id": "SRC-AGENTX",
+      "source_version": "arXiv:2606.26859v2 (2026-06-26)",
+      "basis": "图 2，正式 PDF 第 8 页，作者源码 figures/AgentX-Workflow.png",
+      "credit": "AgentX Team（Kuaishou）",
+      "license": "保留 © 2026 Kuaishou. All rights reserved.",
+      "modification": "从作者 LaTeX 图件等比缩放至最长边不超过 1650 像素，未改绘",
+      "created_on": "2026-11-29"
+    },
+    {
+      "path": "资源/图片/SRC-AGENTX/线上策略开发.png",
+      "sha256": "f4f702826b91da7f6891a7a6549c49b44821523653483010b63a15bfe70a57f3",
+      "kind": "第三方原图",
+      "source_id": "SRC-AGENTX",
+      "source_version": "arXiv:2606.26859v2 (2026-06-26)",
+      "basis": "图 4，正式 PDF 第 15 页，作者源码 figures/CODE.png",
+      "credit": "AgentX Team（Kuaishou）",
+      "license": "保留 © 2026 Kuaishou. All rights reserved.",
+      "modification": "从作者 LaTeX 图件等比缩放至最长边不超过 1650 像素，未改绘",
+      "created_on": "2026-11-29"
+    },
+    {
+      "path": "资源/图片/SRC-AGENTX/轨迹回放与规范更新.png",
+      "sha256": "2bc781e249e176b551887b01c06f6dc20bbe10e5871a9c83e4338f370c2e6ceb",
+      "kind": "第三方原图",
+      "source_id": "SRC-AGENTX",
+      "source_version": "arXiv:2606.26859v2 (2026-06-26)",
+      "basis": "图 7，正式 PDF 第 23 页，作者源码 figures/AgentX-Harness.png",
+      "credit": "AgentX Team（Kuaishou）",
+      "license": "保留 © 2026 Kuaishou. All rights reserved.",
+      "modification": "从作者 LaTeX 图件等比缩放至最长边不超过 1650 像素，未改绘",
+      "created_on": "2026-11-29"
+    },
+    {
+      "path": "资源/图片/SRC-AGENTX/三周生产漏斗变化.png",
+      "sha256": "a71db23f48d56d258a751e72fbcda4cd1fc9bd4c817922e8ecebe32102cd1a4d",
+      "kind": "第三方原图",
+      "source_id": "SRC-AGENTX",
+      "source_version": "arXiv:2606.26859v2 (2026-06-26)",
+      "basis": "图 10，正式 PDF 第 32 页，作者源码 figures/agentx_weekly_ramp.png",
+      "credit": "AgentX Team（Kuaishou）",
+      "license": "保留 © 2026 Kuaishou. All rights reserved.",
+      "modification": "从作者 LaTeX 图件等比缩放至最长边不超过 1650 像素，未改绘",
+      "created_on": "2026-11-29"
     }
   ]
 }
