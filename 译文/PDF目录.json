@@ -7704,6 +7704,44 @@
         "pages": 13,
         "verified_download_sha256": "f3c0b4db209369a2739a5494173e04749b478bd5d41cf4087460e51a1e16115e"
       }
+    },
+    {
+      "source_id": "SRC-FREEMIUM-CLV",
+      "title": "Customer Lifetime Value Prediction in Non-Contractual Freemium Settings: Chasing High-Value Users Using Deep Neural Networks and SMOTE",
+      "original_url": "https://hdl.handle.net/10125/50002",
+      "revision": "HICSS 2018, pp. 923–932, proceedings PDF",
+      "input_sha256": "3c21ef6f204fc8362f860e44dd66c90aefeebdbe210fa290e937c65f77bd60d2",
+      "input_pages": 10,
+      "duplicate_count": 0,
+      "scope": "译摘要、§1–5、式 (1)–(6)、算法 1、图表题、表格、脚注与致谢。保留图内英文、44 条英文参考文献及权利声明。",
+      "status": "private",
+      "rights": {
+        "decision": "not-permitted",
+        "checked_on": "2026-11-29",
+        "authors": [
+          "Rafet Sifa",
+          "Julian Runge",
+          "Christian Bauckhage",
+          "Daniel Klapper"
+        ],
+        "original_pdf_sha256": "d9a089adb8627fb72e6d1923316b2f494df70d73e8ec0310d44c98a0b8ef0b21",
+        "evidence_url": "https://hdl.handle.net/10125/50002",
+        "evidence_sha256": "d9a089adb8627fb72e6d1923316b2f494df70d73e8ec0310d44c98a0b8ef0b21",
+        "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "notes": "ScholarSpace 馆藏记录标注 CC BY-NC-ND 4.0，未经另行授权不分发全文译文。"
+      },
+      "reason": "10 页经 PyMuPDF 逐页渲染核对，原译件均经认证下载验大小与完整 SHA-256。",
+      "private_copy": {
+        "repository": "Lsiming/recsys-knowledge-attachments",
+        "visibility": "private",
+        "tag": "private-zh-pdfs-20261129-batch-17-17",
+        "translation_version": "20261129.1",
+        "asset_name": "SRC-FREEMIUM-CLV.zh-CN.private.20261129.1.pdf",
+        "sha256": "3c21ef6f204fc8362f860e44dd66c90aefeebdbe210fa290e937c65f77bd60d2",
+        "size_bytes": 710222,
+        "pages": 10,
+        "verified_download_sha256": "3c21ef6f204fc8362f860e44dd66c90aefeebdbe210fa290e937c65f77bd60d2"
+      }
     }
   ],
   "storage_policy": "private-only",

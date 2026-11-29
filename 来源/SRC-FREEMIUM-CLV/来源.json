@@ -1,0 +1,33 @@
+{
+  "id": "SRC-FREEMIUM-CLV",
+  "title": "Customer Lifetime Value Prediction in Non-Contractual Freemium Settings: Chasing High-Value Users Using Deep Neural Networks and SMOTE",
+  "kind": "paper",
+  "state": "active",
+  "current": "d597ab2888fed71576604c6ff74e19dbd3f56995dd147c4e110475a82c116ddb",
+  "versions": [
+    {
+      "locator": "https://hdl.handle.net/10125/50002",
+      "revision": "HICSS 2018, pp. 923–932, proceedings PDF",
+      "read_scope": "核对馆藏 10 页出版 PDF、摘要、§1–5、式 (1)–(6)、算法 1、图 1–3、表 1–4、致谢和参考文献。",
+      "artifacts": [
+        {
+          "name": "paper0115.pdf",
+          "sha256": "d9a089adb8627fb72e6d1923316b2f494df70d73e8ec0310d44c98a0b8ef0b21",
+          "snapshot": ".local/sources/SRC-FREEMIUM-CLV/d9a089adb8627fb72e6d1923316b2f494df70d73e8ec0310d44c98a0b8ef0b21/paper0115.pdf"
+        }
+      ],
+      "fingerprint": "d597ab2888fed71576604c6ff74e19dbd3f56995dd147c4e110475a82c116ddb",
+      "retrieved_on": "2026-11-29",
+      "integration": {
+        "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
+        "notes_sha256": "d228e38de7e575cb962d45cd7a52b672cd56fcfada0b3934ff8bc3166352504c",
+        "pages": [
+          "new-customer-ltv-zero-and-tail"
+        ],
+        "reviewed_on": "2026-11-29",
+        "review_method": "agent-self-review",
+        "review_note": "核对 HICSS 2018 式 (3)–(6)、算法 1、表 2–4。说明训练折内正金额插值，比较 ZILN 与 ExpLTV，区分付费排序召回、高价值组误差和全体误差。反查待读清单、营销总览、因果模块、分布建模及补贴策略价值页。原文选模方向和图 3 特征口径保留疑点，未重跑模型。"
+      }
+    }
+  ]
+}

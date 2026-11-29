@@ -11055,6 +11055,42 @@
       "license": "保留原作版权与署名",
       "modification": "PyMuPDF 按 PDF 点坐标 [331, 175, 542, 342] 裁剪并 3 倍渲染，原图未改绘",
       "created_on": "2026-11-29"
+    },
+    {
+      "path": "资源/图片/SRC-FREEMIUM-CLV/付费分布与收入集中度.png",
+      "sha256": "e499202d47213d0ca9ab10a97e9ce25fa9a302cf51003a199f9021b5d9765c85",
+      "kind": "第三方原图",
+      "source_id": "SRC-FREEMIUM-CLV",
+      "source_version": "HICSS 2018 馆藏版",
+      "basis": "图 1，PDF 第 2 页，SHA-256 d9a089adb8627fb72e6d1923316b2f494df70d73e8ec0310d44c98a0b8ef0b21",
+      "credit": "Rafet Sifa、Julian Runge、Christian Bauckhage、Daniel Klapper",
+      "license": "原作 CC BY-NC-ND 4.0 声明",
+      "modification": "PyMuPDF 按坐标 [87, 72, 526, 208] 裁切页边，3 倍渲染，原图未改绘",
+      "created_on": "2026-11-29"
+    },
+    {
+      "path": "资源/图片/SRC-FREEMIUM-CLV/少数类过采样算法.png",
+      "sha256": "35e9ff882ea86c97a461256316cf2e81a42cb38515dfe6535d2727ba2d88cbb1",
+      "kind": "第三方原图",
+      "source_id": "SRC-FREEMIUM-CLV",
+      "source_version": "HICSS 2018 馆藏版",
+      "basis": "算法 1，PDF 第 6 页，SHA-256 d9a089adb8627fb72e6d1923316b2f494df70d73e8ec0310d44c98a0b8ef0b21",
+      "credit": "Rafet Sifa、Julian Runge、Christian Bauckhage、Daniel Klapper",
+      "license": "原作 CC BY-NC-ND 4.0 声明",
+      "modification": "PyMuPDF 按坐标 [312, 56, 545, 498] 裁切页边，3 倍渲染，原图未改绘",
+      "created_on": "2026-11-29"
+    },
+    {
+      "path": "资源/图片/SRC-FREEMIUM-CLV/购买与游戏行为特征.png",
+      "sha256": "98ac71cf8e53f21e62413bcf415d35ac33db7dccc09c8572c25355086b74ccdd",
+      "kind": "第三方原图",
+      "source_id": "SRC-FREEMIUM-CLV",
+      "source_version": "HICSS 2018 馆藏版",
+      "basis": "图 3，PDF 第 7 页，SHA-256 d9a089adb8627fb72e6d1923316b2f494df70d73e8ec0310d44c98a0b8ef0b21",
+      "credit": "Rafet Sifa、Julian Runge、Christian Bauckhage、Daniel Klapper",
+      "license": "原作 CC BY-NC-ND 4.0 声明",
+      "modification": "PyMuPDF 按坐标 [330, 59, 532, 252] 裁切页边，3 倍渲染，原图未改绘",
+      "created_on": "2026-11-29"
     }
   ]
 }

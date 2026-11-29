@@ -3954,5 +3954,23 @@
     "evidence_sha256": "7b817649560d9c655f0d663756a59ea7054a6b5b56e03a94c2da48c9f7cdf296",
     "license_url": "https://www.kdd.org/kdd2016/papers/files/adf0755-vanderveldAbr.pdf",
     "reason": "正文中文 PDF 已私有备份。原文首页保留 ACM 个人或课堂复制声明。公开全文译文分发许可未确认。"
+  },
+  {
+    "source_id": "SRC-FREEMIUM-CLV",
+    "title": "Customer Lifetime Value Prediction in Non-Contractual Freemium Settings: Chasing High-Value Users Using Deep Neural Networks and SMOTE",
+    "original_url": "https://hdl.handle.net/10125/50002",
+    "revision": "HICSS 2018, pp. 923–932, proceedings PDF",
+    "authors": [
+      "Rafet Sifa",
+      "Julian Runge",
+      "Christian Bauckhage",
+      "Daniel Klapper"
+    ],
+    "status": "local-only",
+    "checked_on": "2026-11-29",
+    "evidence_url": "https://hdl.handle.net/10125/50002",
+    "evidence_sha256": "d9a089adb8627fb72e6d1923316b2f494df70d73e8ec0310d44c98a0b8ef0b21",
+    "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "reason": "正文中文 PDF 已私有备份。ScholarSpace 馆藏记录标注 CC BY-NC-ND 4.0，未经另行授权不分发全文译文。"
   }
 ]
