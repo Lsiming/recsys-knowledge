@@ -11019,6 +11019,42 @@
       "license": "保留原作版权与署名",
       "modification": "PyMuPDF 将作者源码 embedding_auc_uplift.pdf 渲染为 PNG，未改绘",
       "created_on": "2026-11-29"
+    },
+    {
+      "path": "资源/图片/SRC-ENGAGEMENT-CLV/沉默时长与价值衰减.png",
+      "sha256": "1078efcfc1b1b935c1b250dc4982a5817c0142e4e1884796cea5afb1ce498828",
+      "kind": "第三方原图",
+      "source_id": "SRC-ENGAGEMENT-CLV",
+      "source_version": "KDD 2016 官网上传版",
+      "basis": "图 1，会议版 PDF 第 5 页，SHA-256 7b817649560d9c655f0d663756a59ea7054a6b5b56e03a94c2da48c9f7cdf296",
+      "credit": "Ali Vanderveld、Addhyan Pandey、Angela Han、Rajesh Parekh",
+      "license": "保留原作版权与署名",
+      "modification": "PyMuPDF 按 PDF 点坐标 [51, 72, 280, 240] 裁剪并 3 倍渲染，原图未改绘",
+      "created_on": "2026-11-29"
+    },
+    {
+      "path": "资源/图片/SRC-ENGAGEMENT-CLV/价值监控系统.png",
+      "sha256": "c46d6659f5bfe63000396e76267e118c6af9ca50970dad3f49eb9354d5f736e8",
+      "kind": "第三方原图",
+      "source_id": "SRC-ENGAGEMENT-CLV",
+      "source_version": "KDD 2016 官网上传版",
+      "basis": "图 2，会议版 PDF 第 5 页，SHA-256 7b817649560d9c655f0d663756a59ea7054a6b5b56e03a94c2da48c9f7cdf296",
+      "credit": "Ali Vanderveld、Addhyan Pandey、Angela Han、Rajesh Parekh",
+      "license": "保留原作版权与署名",
+      "modification": "PyMuPDF 按 PDF 点坐标 [81, 369, 261, 590] 裁剪并 3 倍渲染，原图未改绘",
+      "created_on": "2026-11-29"
+    },
+    {
+      "path": "资源/图片/SRC-ENGAGEMENT-CLV/购买价值分布.png",
+      "sha256": "309eeed6510b0d4bac07e9573e8d1b98455bf41b8d50b13a988f10edd5af2f6e",
+      "kind": "第三方原图",
+      "source_id": "SRC-ENGAGEMENT-CLV",
+      "source_version": "KDD 2016 官网上传版",
+      "basis": "图 4，会议版 PDF 第 7 页，SHA-256 7b817649560d9c655f0d663756a59ea7054a6b5b56e03a94c2da48c9f7cdf296",
+      "credit": "Ali Vanderveld、Addhyan Pandey、Angela Han、Rajesh Parekh",
+      "license": "保留原作版权与署名",
+      "modification": "PyMuPDF 按 PDF 点坐标 [331, 175, 542, 342] 裁剪并 3 倍渲染，原图未改绘",
+      "created_on": "2026-11-29"
     }
   ]
 }

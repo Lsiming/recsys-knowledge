@@ -7666,6 +7666,44 @@
         "pages": 8,
         "verified_download_sha256": "10d2065aa516b32fe32cda510cd149803f5e112365a1c10223ac78006536a761"
       }
+    },
+    {
+      "source_id": "SRC-ENGAGEMENT-CLV",
+      "title": "An Engagement-Based Customer Lifetime Value System for E-commerce",
+      "original_url": "https://doi.org/10.1145/2939672.2939693",
+      "revision": "KDD 2016, pp. 293–302, conference-hosted 10-page PDF",
+      "input_sha256": "f3c0b4db209369a2739a5494173e04749b478bd5d41cf4087460e51a1e16115e",
+      "input_pages": 13,
+      "duplicate_count": 0,
+      "scope": "译摘要、§1–7、脚注、6 图图题、3 张表。保留图内原文、权利声明和 19 条英文参考文献。",
+      "status": "private",
+      "rights": {
+        "decision": "unverified",
+        "checked_on": "2026-11-29",
+        "authors": [
+          "Ali Vanderveld",
+          "Addhyan Pandey",
+          "Angela Han",
+          "Rajesh Parekh"
+        ],
+        "original_pdf_sha256": "7b817649560d9c655f0d663756a59ea7054a6b5b56e03a94c2da48c9f7cdf296",
+        "evidence_url": "https://doi.org/10.1145/2939672.2939693",
+        "evidence_sha256": "7b817649560d9c655f0d663756a59ea7054a6b5b56e03a94c2da48c9f7cdf296",
+        "license_url": "https://www.kdd.org/kdd2016/papers/files/adf0755-vanderveldAbr.pdf",
+        "notes": "原文首页保留 ACM 个人或课堂复制声明。公开全文译文分发许可未确认。"
+      },
+      "reason": "13 页经 PyMuPDF 逐页渲染核对，原译件均经认证下载验大小与完整 SHA-256。",
+      "private_copy": {
+        "repository": "Lsiming/recsys-knowledge-attachments",
+        "visibility": "private",
+        "tag": "private-zh-pdfs-20261129-batch-17-17",
+        "translation_version": "20261129.1",
+        "asset_name": "SRC-ENGAGEMENT-CLV.zh-CN.private.20261129.1.pdf",
+        "sha256": "f3c0b4db209369a2739a5494173e04749b478bd5d41cf4087460e51a1e16115e",
+        "size_bytes": 917428,
+        "pages": 13,
+        "verified_download_sha256": "f3c0b4db209369a2739a5494173e04749b478bd5d41cf4087460e51a1e16115e"
+      }
     }
   ],
   "storage_policy": "private-only",

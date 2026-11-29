@@ -1,0 +1,33 @@
+{
+  "id": "SRC-ENGAGEMENT-CLV",
+  "title": "An Engagement-Based Customer Lifetime Value System for E-commerce",
+  "kind": "paper",
+  "state": "active",
+  "current": "9b92dd4460ab32e39f16ee04bbe25fd15dfe5ed04a75b9deb0446f9f44e39097",
+  "versions": [
+    {
+      "locator": "https://doi.org/10.1145/2939672.2939693",
+      "revision": "KDD 2016, pp. 293–302, conference-hosted 10-page PDF",
+      "read_scope": "核对会议官网的 10 页全文，覆盖摘要、§1–8、参与度公式、图 1–6、表 1–3、脚注与参考文献。",
+      "artifacts": [
+        {
+          "name": "engagement-clv.KDD2016.pdf",
+          "sha256": "7b817649560d9c655f0d663756a59ea7054a6b5b56e03a94c2da48c9f7cdf296",
+          "snapshot": ".local/sources/SRC-ENGAGEMENT-CLV/7b817649560d9c655f0d663756a59ea7054a6b5b56e03a94c2da48c9f7cdf296/engagement-clv.KDD2016.pdf"
+        }
+      ],
+      "fingerprint": "9b92dd4460ab32e39f16ee04bbe25fd15dfe5ed04a75b9deb0446f9f44e39097",
+      "retrieved_on": "2026-11-29",
+      "integration": {
+        "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
+        "notes_sha256": "facd9d01802db5302dae5e85825f9917ff5e90a48577e1464027f988ebe8c6b2",
+        "pages": [
+          "new-customer-ltv-zero-and-tail"
+        ],
+        "reviewed_on": "2026-11-29",
+        "review_method": "agent-self-review",
+        "review_note": "以购买群组和同一客户样本核对参与公式、分类阈值、滚动窗、重算与衰减；核对表 1–3 样本范围和增量边界。反查 ASOS 精读、LTV、营销总览、补贴评估和论文清单，两轮当前 Agent 自查。"
+      }
+    }
+  ]
+}
