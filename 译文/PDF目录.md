@@ -2,7 +2,7 @@
 
 <!-- 由 python3 scripts/pdf_releases.py index 生成，请维护 PDF目录.json。 -->
 
-截至2026-11-29，盘点202篇中文PDF，202篇已私有备份，其余逐篇记录。公开仓库不再托管PDF；原有9篇公开附件已撤下，许可判断保留。
+截至2026-11-29，盘点204篇中文PDF，204篇已私有备份，其余逐篇记录。公开仓库不再托管PDF；原有9篇公开附件已撤下，许可判断保留。
 
 原文和中文PDF统一由独立私有附件仓库维护，需有权账号登录。公开克隆、Fork与PR不附带这些文件或访问权限。
 
@@ -214,3 +214,5 @@
 | [Customer Lifetime Value Prediction Using Embeddings](https://arxiv.org/abs/1703.02596v3) · `SRC-EMBEDDING-CLV` | 私有，需登录 · 20261129.1 · 8页 | [unverified](https://arxiv.org/abs/1703.02596v3) | 译摘要、§1–5、正文脚注、11 图图题、2 表及致谢。保留作者原图内文字、权利声明和 25 条英文参考文献。；8 页经 PyMuPDF 逐页渲染核对，原译件均经认证下载验大小与完整 SHA-256。 |
 | [An Engagement-Based Customer Lifetime Value System for E-commerce](https://doi.org/10.1145/2939672.2939693) · `SRC-ENGAGEMENT-CLV` | 私有，需登录 · 20261129.1 · 13页 | [unverified](https://doi.org/10.1145/2939672.2939693) | 译摘要、§1–7、脚注、6 图图题、3 张表。保留图内原文、权利声明和 19 条英文参考文献。；13 页经 PyMuPDF 逐页渲染核对，原译件均经认证下载验大小与完整 SHA-256。 |
 | [Customer Lifetime Value Prediction in Non-Contractual Freemium Settings: Chasing High-Value Users Using Deep Neural Networks and SMOTE](https://hdl.handle.net/10125/50002) · `SRC-FREEMIUM-CLV` | 私有，需登录 · 20261129.1 · 10页 | [not-permitted](https://hdl.handle.net/10125/50002) | 译摘要、§1–5、式 (1)–(6)、算法 1、图表题、表格、脚注与致谢。保留图内英文、44 条英文参考文献及权利声明。；10 页经 PyMuPDF 逐页渲染核对，原译件均经认证下载验大小与完整 SHA-256。 |
+| [Improved Customer Lifetime Value Prediction With Sequence-To-Sequence Learning and Feature-Based Models](https://doi.org/10.1145/3441444) · `SRC-SEQ2SEQ-CLV` | 私有，需登录 · 20261129.1 · 25页 | [unverified](https://doi.org/10.1145/3441444) | 译摘要、§1–6、正文公式、脚注、算法 1、9 图图题与 10 张表。保留图内英文、英文附录 A、权利声明与 41 条英文文献。；25 页经 PyMuPDF 逐页渲染核对，原译件均经认证下载验大小与完整 SHA-256。 |
+| [Beyond Customer Lifetime Valuation: Measuring the Value of Acquisition and Retention for Subscription Services](https://doi.org/10.1145/3485447.3512058) · `SRC-SUBSCRIPTION-CLV` | 私有，需登录 · 20261129.1 · 13页 | [unverified](https://doi.org/10.1145/3485447.3512058) | 译摘要、§1–4、17 个编号公式、9 条编号脚注、5 图图题。保留图内原文、权利声明与 23 条英文文献。；13 页经 PyMuPDF 逐页渲染核对，原译件均经认证下载验大小与完整 SHA-256。 |

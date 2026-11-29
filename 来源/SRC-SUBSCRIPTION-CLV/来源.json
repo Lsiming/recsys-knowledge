@@ -1,0 +1,33 @@
+{
+  "id": "SRC-SUBSCRIPTION-CLV",
+  "title": "Beyond Customer Lifetime Valuation: Measuring the Value of Acquisition and Retention for Subscription Services",
+  "kind": "paper",
+  "state": "active",
+  "current": "46abc9899d2a261b2f9fc42a02906b4b6a82a1b7bc8ba340b2916750e092ab29",
+  "versions": [
+    {
+      "locator": "https://doi.org/10.1145/3485447.3512058",
+      "revision": "ACM WWW 2022 proceedings, pp. 132–140, Version of Record",
+      "read_scope": "阅读完整出版 PDF 9 页、摘要、正文 §1–4、脚注、图 1–5、式 (2.1)–(3.17) 及参考文献表。",
+      "artifacts": [
+        {
+          "name": "3485447.3512058.pdf",
+          "sha256": "1aab00d07702ce06ff2bbad6319d6d1fd7f01d92eda8af91b43b30c11bac9558",
+          "snapshot": ".local/sources/SRC-SUBSCRIPTION-CLV/1aab00d07702ce06ff2bbad6319d6d1fd7f01d92eda8af91b43b30c11bac9558/3485447.3512058.pdf"
+        }
+      ],
+      "fingerprint": "46abc9899d2a261b2f9fc42a02906b4b6a82a1b7bc8ba340b2916750e092ab29",
+      "retrieved_on": "2026-11-29",
+      "integration": {
+        "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
+        "notes_sha256": "9227ddd831c981bc326f4aa302ba6ad81e008253c79c3d421f591abb11d746b1",
+        "pages": [
+          "new-customer-ltv-zero-and-tail"
+        ],
+        "reviewed_on": "2026-11-29",
+        "review_method": "agent-self-review",
+        "review_note": "核对固定 ACM 版图 1、2、5、式 (2.7)–(2.9)、§2.3 与 §3.3。复核 LTV 问题、补贴策略评估、营销清单、营销总图、因果模块和 Markov CLV。对齐自然回流、活动增量与政策转移，未复现模拟或定价实验。"
+      }
+    }
+  ]
+}

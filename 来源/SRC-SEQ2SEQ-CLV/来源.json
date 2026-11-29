@@ -1,0 +1,33 @@
+{
+  "id": "SRC-SEQ2SEQ-CLV",
+  "title": "Improved Customer Lifetime Value Prediction With Sequence-To-Sequence Learning and Feature-Based Models",
+  "kind": "paper",
+  "state": "active",
+  "current": "137b0e12b9beb250d98329551287508c25c684e672681492c3fe4e3fce06435c",
+  "versions": [
+    {
+      "locator": "https://doi.org/10.1145/3441444",
+      "revision": "ACM TKDD 15(5), Article 80, April 2021, Version of Record",
+      "read_scope": "阅读出版版摘要与正文 §1–6、图 1–9、表 1–10、算法 1、附录 A 式 (5)–(27) 及文献表。静态定向检查作者 Bitbucket 7ed461826c01ddb9e4062d9cd313c7626195fe71 的序列构造、训练与调用脚本。",
+      "artifacts": [
+        {
+          "name": "3441444.pdf",
+          "sha256": "7808b87609a533d44091b6cf1f8007f281511cf86a8fc2788b90831090a166e3",
+          "snapshot": ".local/sources/SRC-SEQ2SEQ-CLV/7808b87609a533d44091b6cf1f8007f281511cf86a8fc2788b90831090a166e3/3441444.pdf"
+        }
+      ],
+      "fingerprint": "137b0e12b9beb250d98329551287508c25c684e672681492c3fe4e3fce06435c",
+      "retrieved_on": "2026-11-29",
+      "integration": {
+        "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
+        "notes_sha256": "39c2958de1d7831a6504824e331d9a9eca57e7742e9c468f07d6c612bd7ac8c8",
+        "pages": [
+          "new-customer-ltv-zero-and-tail"
+        ],
+        "reviewed_on": "2026-11-29",
+        "review_method": "agent-self-review",
+        "review_note": "核对固定 ACM 版图 1、3、5、8、表 5–6、§5.4.1 与附录式 (23)，静态对照作者代码。复核 LTV 问题、补贴策略评估、营销待读清单、营销总图、因果模块及 MDME 和 ZILN 的预测目标。已合并逐期监督和时序留出，未重跑实验。"
+      }
+    }
+  ]
+}
