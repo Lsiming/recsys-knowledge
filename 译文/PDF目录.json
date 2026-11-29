@@ -7627,6 +7627,45 @@
         "pages": 24,
         "verified_download_sha256": "c992301f74eb79633a070cec000119894b39797bcb9b6bc25a7786edceb37578"
       }
+    },
+    {
+      "source_id": "SRC-EMBEDDING-CLV",
+      "title": "Customer Lifetime Value Prediction Using Embeddings",
+      "original_url": "https://arxiv.org/abs/1703.02596v3",
+      "revision": "arXiv:1703.02596v3, 2017-07-06, KDD 2017 作者版",
+      "input_sha256": "10d2065aa516b32fe32cda510cd149803f5e112365a1c10223ac78006536a761",
+      "input_pages": 8,
+      "duplicate_count": 0,
+      "scope": "译摘要、§1–5、正文脚注、11 图图题、2 表及致谢。保留作者原图内文字、权利声明和 25 条英文参考文献。",
+      "status": "private",
+      "rights": {
+        "decision": "unverified",
+        "checked_on": "2026-11-29",
+        "authors": [
+          "Benjamin Paul Chamberlain",
+          "Ângelo Cardoso",
+          "C.H. Bryan Liu",
+          "Roberto Pagliari",
+          "Marc Peter Deisenroth"
+        ],
+        "original_pdf_sha256": "e73cdfd707fcf3ea0bbff169b089d197022b2fef00e8800daa8cb350c0697455",
+        "evidence_url": "https://arxiv.org/abs/1703.02596v3",
+        "evidence_sha256": "e73cdfd707fcf3ea0bbff169b089d197022b2fef00e8800daa8cb350c0697455",
+        "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+        "notes": "作者版首页保留个人或课堂复制声明，arXiv 标为非独占分发许可。公开全文译文分发许可未确认。"
+      },
+      "reason": "8 页经 PyMuPDF 逐页渲染核对，原译件均经认证下载验大小与完整 SHA-256。",
+      "private_copy": {
+        "repository": "Lsiming/recsys-knowledge-attachments",
+        "visibility": "private",
+        "tag": "private-zh-pdfs-20261129-batch-17-17",
+        "translation_version": "20261129.1",
+        "asset_name": "SRC-EMBEDDING-CLV.zh-CN.private.20261129.1.pdf",
+        "sha256": "10d2065aa516b32fe32cda510cd149803f5e112365a1c10223ac78006536a761",
+        "size_bytes": 1277679,
+        "pages": 8,
+        "verified_download_sha256": "10d2065aa516b32fe32cda510cd149803f5e112365a1c10223ac78006536a761"
+      }
     }
   ],
   "storage_policy": "private-only",

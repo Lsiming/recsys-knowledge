@@ -3917,5 +3917,24 @@
     "evidence_sha256": "5a9e6946e55720a0e99d820ff77722118e8feede2c454c5c58dd780a638c5e4e",
     "license_url": "https://doi.org/10.1145/3530012",
     "reason": "正文中文 PDF 已私有备份。ACM 刊版首页为个人或课堂复制声明。在线页面标记 Free Access，公开翻译分发许可未确认，译本保留作者署名、出处及版权声明。"
+  },
+  {
+    "source_id": "SRC-EMBEDDING-CLV",
+    "title": "Customer Lifetime Value Prediction Using Embeddings",
+    "original_url": "https://arxiv.org/abs/1703.02596v3",
+    "revision": "arXiv:1703.02596v3, 2017-07-06, KDD 2017 作者版",
+    "authors": [
+      "Benjamin Paul Chamberlain",
+      "Ângelo Cardoso",
+      "C.H. Bryan Liu",
+      "Roberto Pagliari",
+      "Marc Peter Deisenroth"
+    ],
+    "status": "local-only",
+    "checked_on": "2026-11-29",
+    "evidence_url": "https://arxiv.org/abs/1703.02596v3",
+    "evidence_sha256": "e73cdfd707fcf3ea0bbff169b089d197022b2fef00e8800daa8cb350c0697455",
+    "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "reason": "正文中文 PDF 已私有备份。作者版首页保留个人或课堂复制声明，arXiv 标为非独占分发许可。公开全文译文分发许可未确认。"
   }
 ]

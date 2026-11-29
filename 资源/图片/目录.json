@@ -10947,6 +10947,78 @@
       "license": "保留原作版权与署名",
       "modification": "PyMuPDF 按 PDF 点坐标 [45, 80, 443, 206] 裁剪并 3 倍渲染，原图未改绘",
       "created_on": "2026-11-29"
+    },
+    {
+      "path": "资源/图片/SRC-EMBEDDING-CLV/训练与线上预测窗口.png",
+      "sha256": "43419b9331d4c491cddbcb786123191a141c341c1d92adf418f4f7b54aca51c1",
+      "kind": "第三方原图",
+      "source_id": "SRC-EMBEDDING-CLV",
+      "source_version": "arXiv:1703.02596v3",
+      "basis": "图 1，作者版 PDF 第 2 页，v3 作者源码 cltv_training.pdf",
+      "credit": "Benjamin Paul Chamberlain、Ângelo Cardoso、C.H. Bryan Liu、Roberto Pagliari、Marc Peter Deisenroth",
+      "license": "保留原作版权与署名",
+      "modification": "PyMuPDF 将作者源码 cltv_training.pdf 渲染为 PNG，未改绘",
+      "created_on": "2026-11-29"
+    },
+    {
+      "path": "资源/图片/SRC-EMBEDDING-CLV/向量坐标置换.png",
+      "sha256": "2b9a6de47f078563389b6dcbb0bd3e846d48112064eeabaabf1f0ea21e1c6b9a",
+      "kind": "第三方原图",
+      "source_id": "SRC-EMBEDDING-CLV",
+      "source_version": "arXiv:1703.02596v3",
+      "basis": "图 2，作者版 PDF 第 2 页，v3 作者源码 embedding_feature_permutation.pdf",
+      "credit": "Benjamin Paul Chamberlain、Ângelo Cardoso、C.H. Bryan Liu、Roberto Pagliari、Marc Peter Deisenroth",
+      "license": "保留原作版权与署名",
+      "modification": "PyMuPDF 将作者源码 embedding_feature_permutation.pdf 渲染为 PNG，未改绘",
+      "created_on": "2026-11-29"
+    },
+    {
+      "path": "资源/图片/SRC-EMBEDDING-CLV/价值打分系统.png",
+      "sha256": "0d8092ec83b5641ffc87a0c552132db7cb6f80e8d3aa5cc340071a1f15171063",
+      "kind": "第三方原图",
+      "source_id": "SRC-EMBEDDING-CLV",
+      "source_version": "arXiv:1703.02596v3",
+      "basis": "图 3，作者版 PDF 第 4 页，v3 作者源码 architecture.pdf",
+      "credit": "Benjamin Paul Chamberlain、Ângelo Cardoso、C.H. Bryan Liu、Roberto Pagliari、Marc Peter Deisenroth",
+      "license": "保留原作版权与署名",
+      "modification": "PyMuPDF 将作者源码 architecture.pdf 渲染为 PNG，未改绘",
+      "created_on": "2026-11-29"
+    },
+    {
+      "path": "资源/图片/SRC-EMBEDDING-CLV/客户对的嵌入网络.png",
+      "sha256": "b3ac0d3c0e651d507c82a15f81d4e3aa504d1eafa375c6fa99edeee56a77dd26",
+      "kind": "第三方原图",
+      "source_id": "SRC-EMBEDDING-CLV",
+      "source_version": "arXiv:1703.02596v3",
+      "basis": "图 6，作者版 PDF 第 6 页，v3 作者源码 customer_skipgram_model.pdf",
+      "credit": "Benjamin Paul Chamberlain、Ângelo Cardoso、C.H. Bryan Liu、Roberto Pagliari、Marc Peter Deisenroth",
+      "license": "保留原作版权与署名",
+      "modification": "PyMuPDF 将作者源码 customer_skipgram_model.pdf 渲染为 PNG，未改绘",
+      "created_on": "2026-11-29"
+    },
+    {
+      "path": "资源/图片/SRC-EMBEDDING-CLV/同商品的客户浏览序列.png",
+      "sha256": "214d054f238a4b1cf160f639b87124c25563879a6e2e6109c2672d5d4b7f3855",
+      "kind": "第三方原图",
+      "source_id": "SRC-EMBEDDING-CLV",
+      "source_version": "arXiv:1703.02596v3",
+      "basis": "图 7，作者版 PDF 第 7 页，v3 作者源码 customer_embedding_context_window.pdf",
+      "credit": "Benjamin Paul Chamberlain、Ângelo Cardoso、C.H. Bryan Liu、Roberto Pagliari、Marc Peter Deisenroth",
+      "license": "保留原作版权与署名",
+      "modification": "PyMuPDF 将作者源码 customer_embedding_context_window.pdf 渲染为 PNG，未改绘",
+      "created_on": "2026-11-29"
+    },
+    {
+      "path": "资源/图片/SRC-EMBEDDING-CLV/流失排序的嵌入增益.png",
+      "sha256": "a319a52a87afd8dfaedcf1a2ce3ad4632cdff169e61e11b0d8372feb81098356",
+      "kind": "第三方原图",
+      "source_id": "SRC-EMBEDDING-CLV",
+      "source_version": "arXiv:1703.02596v3",
+      "basis": "图 8，作者版 PDF 第 7 页，v3 作者源码 embedding_auc_uplift.pdf",
+      "credit": "Benjamin Paul Chamberlain、Ângelo Cardoso、C.H. Bryan Liu、Roberto Pagliari、Marc Peter Deisenroth",
+      "license": "保留原作版权与署名",
+      "modification": "PyMuPDF 将作者源码 embedding_auc_uplift.pdf 渲染为 PNG，未改绘",
+      "created_on": "2026-11-29"
     }
   ]
 }
