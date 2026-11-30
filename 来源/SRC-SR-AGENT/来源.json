@@ -1,0 +1,33 @@
+{
+  "id": "SRC-SR-AGENT",
+  "title": "SR-Agent: An Experience-Driven Agentic Framework for Post-Ranking Strategy Refinement in E-Commerce Recommendation",
+  "kind": "paper",
+  "state": "active",
+  "current": "d3b19839c2b41b7e616195da23af8e77a98d86c0fefac931a0f0001a0b59fd7b",
+  "versions": [
+    {
+      "locator": "https://arxiv.org/abs/2607.17719v2",
+      "revision": "arXiv:2607.17719v2 (2026-07-21)",
+      "read_scope": "摘要、正文 §1–5、算法 1、4 图 4 表、生成式 AI 声明及参考文献",
+      "artifacts": [
+        {
+          "name": "2607.17719v2.pdf",
+          "sha256": "fae3bc685fa220063142ef6449de60f565a319b91d115fbe40bfa901210b50fa",
+          "snapshot": ".local/sources/SRC-SR-AGENT/fae3bc685fa220063142ef6449de60f565a319b91d115fbe40bfa901210b50fa/2607.17719v2.pdf"
+        }
+      ],
+      "fingerprint": "d3b19839c2b41b7e616195da23af8e77a98d86c0fefac931a0f0001a0b59fd7b",
+      "retrieved_on": "2026-11-30",
+      "integration": {
+        "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
+        "notes_sha256": "65a732b34d7e4692e2d0d5cb0d3b25a42adfec7ccd5aa3791f8933deec8d6ab0",
+        "pages": [
+          "agent-driven-rd-iteration"
+        ],
+        "reviewed_on": "2026-11-30",
+        "review_method": "agent-self-review",
+        "review_note": "复核式 (1)–(6)、四类授权动作、上线四关、复测分母、A/B 与十轮过程口径；比较 AgentX 的代码探索范围和 SR-Agent 的策略脚本。"
+      }
+    }
+  ]
+}

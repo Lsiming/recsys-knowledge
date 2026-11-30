@@ -4015,5 +4015,77 @@
     "checked_on": "2026-11-29",
     "evidence_url": "https://arxiv.org/abs/2606.26859v2",
     "reason": "arXiv v2 非独占分发许可，未确认公开全文翻译权。中文正文以 PDF 私有备份。"
+  },
+  {
+    "source_id": "SRC-SR-AGENT",
+    "title": "SR-Agent: An Experience-Driven Agentic Framework for Post-Ranking Strategy Refinement in E-Commerce Recommendation",
+    "original_url": "https://arxiv.org/abs/2607.17719v2",
+    "revision": "arXiv:2607.17719v2 (2026-07-21)",
+    "authors": [
+      "Hanchen Yang",
+      "Kaiwen Yang",
+      "Junpeng Zhuang",
+      "Yang He",
+      "Keting Cen",
+      "Bochao Liu",
+      "Zhongbo Sun",
+      "An Liu",
+      "Zhongteng Han",
+      "Chenyi Lei"
+    ],
+    "status": "local-only",
+    "checked_on": "2026-11-30",
+    "evidence_url": "https://arxiv.org/abs/2607.17719v2",
+    "reason": "采用 PDF 首页明确采用 CC BY 4.0。 中文正文 LaTeX 及私有 PDF 已验收。",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "source_id": "SRC-TRAJECTORIES-TO-EVIDENCE",
+    "title": "From Trajectories to Evidence: Auditable Experimental Records for Industrial Research Agents",
+    "original_url": "https://arxiv.org/abs/2608.05235v1",
+    "revision": "arXiv:2608.05235v1 (2026-08-05)",
+    "authors": [
+      "Zijie Zhuang",
+      "Changxin Lao",
+      "Pengbo Xu",
+      "Hanwen Xu",
+      "Ruochen Yang",
+      "Yingzhi He",
+      "Peng Zhang",
+      "Jiangxia Cao",
+      "Yusheng Huang",
+      "Guohong Mu",
+      "Jian Liang",
+      "Ruiming Tang",
+      "Shuang Yang",
+      "Zhaojie Liu",
+      "Wenwu Ou",
+      "Kun Gai"
+    ],
+    "status": "local-only",
+    "checked_on": "2026-11-30",
+    "evidence_url": "https://arxiv.org/abs/2608.05235v1",
+    "reason": "arXiv 版本页标 CC BY 4.0，采用 PDF 另带 AAAI 2027 保留权利声明，公开翻译授权仍待确认。 中文正文 LaTeX 及私有 PDF 已验收。"
+  },
+  {
+    "source_id": "SRC-RECEVOLVE",
+    "title": "RecEvolve: A Knowledge-Driven Autonomous Agent System for Recommender Systems",
+    "original_url": "https://arxiv.org/abs/2609.01622v1",
+    "revision": "arXiv:2609.01622v1 (2026-07-20)，RecSys 2026，DOI 10.1145/3773078.3831898",
+    "authors": [
+      "Weidi Pan",
+      "He Ma",
+      "Shuhao Ye",
+      "Palaksh Rungta",
+      "David McPeek",
+      "Junyi Jiao",
+      "Arnab Bhadury",
+      "Mingyan Gao",
+      "Onkar Dalal"
+    ],
+    "status": "local-only",
+    "checked_on": "2026-11-30",
+    "evidence_url": "https://arxiv.org/abs/2609.01622v1",
+    "reason": "arXiv 非独占分发，采用 PDF 有出版授权给 ACM 及再分发限制。公开全文翻译许可未确认。 中文正文 LaTeX 及私有 PDF 已验收。"
   }
 ]

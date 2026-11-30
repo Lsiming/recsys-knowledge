@@ -1,0 +1,33 @@
+{
+  "id": "SRC-TRAJECTORIES-TO-EVIDENCE",
+  "title": "From Trajectories to Evidence: Auditable Experimental Records for Industrial Research Agents",
+  "kind": "paper",
+  "state": "active",
+  "current": "619970735b296505596708758d83e06967b2c2294c260543f9078d7d259274cb",
+  "versions": [
+    {
+      "locator": "https://arxiv.org/abs/2608.05235v1",
+      "revision": "arXiv:2608.05235v1 (2026-08-05)",
+      "read_scope": "摘要、正文、4 个编号公式、2 图 8 表及参考文献",
+      "artifacts": [
+        {
+          "name": "2608.05235v1.pdf",
+          "sha256": "fecf3b561064284d829b93a06a0a3ee7a4ed085154abcb269600f76929201571",
+          "snapshot": ".local/sources/SRC-TRAJECTORIES-TO-EVIDENCE/fecf3b561064284d829b93a06a0a3ee7a4ed085154abcb269600f76929201571/2608.05235v1.pdf"
+        }
+      ],
+      "fingerprint": "619970735b296505596708758d83e06967b2c2294c260543f9078d7d259274cb",
+      "retrieved_on": "2026-11-30",
+      "integration": {
+        "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
+        "notes_sha256": "a3e2cdb0c535ada1bd0f0f7af78b4f134638ff879834f900d0d80df84258ff50",
+        "pages": [
+          "agent-driven-rd-iteration"
+        ],
+        "reviewed_on": "2026-11-30",
+        "review_method": "agent-self-review",
+        "review_note": "复核式 (1)–(4)、上下文隔离、双核验输入与输出，沿 EST、MixFormer 回查有效性、归因、适用和效果；核对表 1–8、图 1–2，反查候选论文、统一离线协议和线上实验问题。"
+      }
+    }
+  ]
+}

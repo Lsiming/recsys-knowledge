@@ -976,3 +976,7 @@ P83 中文正文 13 页逐页验收，原译件认证下载验 SHA-256。从 Jan
 ## [2026-11-30] scan | AutoResearch 与搜推策略 Agent
 
 核对 RecSys 2026、NeurIPS 2025 出版信息及近期工业技术报告，记录 18 条有固定原文的候选线索和证据口径，并从研发 Agent 问题页补入口。[候选表](知识库/阅读/候选论文.md#autoresearch-与搜推策略-agent)
+
+## [2026-11-30] ingest | 搜推策略 Agent 与 AutoResearch 首批精读
+
+新增三篇的固定来源、可编辑中文译稿和逐页核验的 30 页中文 PDF。SR-Agent 解释坏例诊断、预注册重排动作及上线验证。From Trajectories to Evidence 拆解双核验、跨轮归因与目标任务的适用性诊断。RecEvolve 用双塔搜索说明候选训练、评估协议和线上效果的边界。六份原译附件均完成私有认证下载并核对完整 SHA-256。[研发 Agent 的方法比较](知识库/问题/怎样让研发Agent用实验与轨迹持续改进.md)

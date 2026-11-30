@@ -2,7 +2,7 @@
 
 <!-- 由 python3 scripts/pdf_releases.py index 生成，请维护 PDF目录.json。 -->
 
-截至2026-11-29，盘点205篇中文PDF，205篇已私有备份，其余逐篇记录。公开仓库不再托管PDF；原有9篇公开附件已撤下，许可判断保留。
+截至2026-11-30，盘点208篇中文PDF，208篇已私有备份，其余逐篇记录。公开仓库不再托管PDF；原有9篇公开附件已撤下，许可判断保留。
 
 原文和中文PDF统一由独立私有附件仓库维护，需有权账号登录。公开克隆、Fork与PR不附带这些文件或访问权限。
 
@@ -217,3 +217,6 @@
 | [Improved Customer Lifetime Value Prediction With Sequence-To-Sequence Learning and Feature-Based Models](https://doi.org/10.1145/3441444) · `SRC-SEQ2SEQ-CLV` | 私有，需登录 · 20261129.1 · 25页 | [unverified](https://doi.org/10.1145/3441444) | 译摘要、§1–6、正文公式、脚注、算法 1、9 图图题与 10 张表。保留图内英文、英文附录 A、权利声明与 41 条英文文献。；25 页经 PyMuPDF 逐页渲染核对，原译件均经认证下载验大小与完整 SHA-256。 |
 | [Beyond Customer Lifetime Valuation: Measuring the Value of Acquisition and Retention for Subscription Services](https://doi.org/10.1145/3485447.3512058) · `SRC-SUBSCRIPTION-CLV` | 私有，需登录 · 20261129.1 · 13页 | [unverified](https://doi.org/10.1145/3485447.3512058) | 译摘要、§1–4、17 个编号公式、9 条编号脚注、5 图图题。保留图内原文、权利声明与 23 条英文文献。；13 页经 PyMuPDF 逐页渲染核对，原译件均经认证下载验大小与完整 SHA-256。 |
 | [AgentX: Towards Agent-Driven Self-Iteration of Industrial Recommender Systems](https://arxiv.org/abs/2606.26859v2) · `SRC-AGENTX` | 私有，需登录 · 20261129.1 · 39页 | [unverified](https://arxiv.org/abs/2606.26859v2) | 摘要、目录、正文 §§1–9、公式说明、图表标题及正文表格为中文，保留 12 个编号公式、11 幅作者原图、12 张正文表、署名与权利声明，参考文献及附录 A–C 保留英文。；39 页中文正文重排逐页核验，原译件均经认证下载并核对大小和完整 SHA-256。 |
+| [SR-Agent: An Experience-Driven Agentic Framework for Post-Ranking Strategy Refinement in E-Commerce Recommendation](https://arxiv.org/abs/2607.17719v2) · `SRC-SR-AGENT` | 私有，需登录 · 20261130.1 · 13页 | [CC-BY-4.0](https://arxiv.org/abs/2607.17719v2) | 摘要、正文 §1–5、图表说明、算法 1、生成式 AI 声明为中文，保留英文图内标签和参考文献。；13 页逐页目视，核对 6 个编号公式、4 图 4 表、算法 1 和引文。原译件均实际认证下载并核对完整 SHA-256。 |
+| [From Trajectories to Evidence: Auditable Experimental Records for Industrial Research Agents](https://arxiv.org/abs/2608.05235v1) · `SRC-TRAJECTORIES-TO-EVIDENCE` | 私有，需登录 · 20261130.1 · 9页 | [unverified](https://arxiv.org/abs/2608.05235v1) | 摘要、正文六节与图表说明为中文，保留英文图内标签、参考文献与权利声明。；9 页逐页目视，核对 4 个编号公式、2 图 8 表与英文参考文献。原译件均实际认证下载并核对完整 SHA-256。 |
+| [RecEvolve: A Knowledge-Driven Autonomous Agent System for Recommender Systems](https://arxiv.org/abs/2609.01622v1) · `SRC-RECEVOLVE` | 私有，需登录 · 20261130.1 · 8页 | [unverified](https://arxiv.org/abs/2609.01622v1) | 摘要、正文 §1–7、图表说明和算法 1 为中文，保留图内英文、权利声明和引文。；8 页逐页目视，核对 2 个编号公式、4 图 2 表、算法 1 和 14 条引文。原译件均实际认证下载并核对完整 SHA-256。 |

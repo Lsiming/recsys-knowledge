@@ -11223,6 +11223,90 @@
       "license": "保留 © 2026 Kuaishou. All rights reserved.",
       "modification": "从作者 LaTeX 图件等比缩放至最长边不超过 1650 像素，未改绘",
       "created_on": "2026-11-29"
+    },
+    {
+      "path": "资源/图片/SRC-SR-AGENT/重排策略改进流程.png",
+      "sha256": "95190570cec7abee3e037b9218d3dfbea9cf7f249bace51ca312513d38f47ad9",
+      "kind": "第三方原图",
+      "source_id": "SRC-SR-AGENT",
+      "source_version": "arXiv:2607.17719v2 (2026-07-21)",
+      "basis": "图 2，采用版第 5 页；LaTeX 原图 figures/method8.pdf",
+      "credit": "Hanchen Yang 等，快手科技",
+      "license": "CC BY 4.0，保留作者署名",
+      "modification": "从源图 PDF 以 2.8 倍渲染生成 PNG，内容未改绘",
+      "created_on": "2026-11-30"
+    },
+    {
+      "path": "资源/图片/SRC-SR-AGENT/十轮坏例与线上走势.png",
+      "sha256": "df7ecbcd4c6fdc3ff083c3c7cca3ae53e3be94ee38ab4d52d97e4ece5e7f73ab",
+      "kind": "第三方原图",
+      "source_id": "SRC-SR-AGENT",
+      "source_version": "arXiv:2607.17719v2 (2026-07-21)",
+      "basis": "图 3，采用版第 11 页；LaTeX 原图 figures/rq4_combined_results.pdf",
+      "credit": "Hanchen Yang 等，快手科技",
+      "license": "CC BY 4.0，保留作者署名",
+      "modification": "从源图 PDF 以 2.8 倍渲染生成 PNG，内容未改绘",
+      "created_on": "2026-11-30"
+    },
+    {
+      "path": "资源/图片/SRC-SR-AGENT/跨类目与会话重复.png",
+      "sha256": "2800226a59f56c5a3276db408a422079d924abbbe06595c274ab791b83631246",
+      "kind": "第三方原图",
+      "source_id": "SRC-SR-AGENT",
+      "source_version": "arXiv:2607.17719v2 (2026-07-21)",
+      "basis": "图 4，采用版第 11 页；LaTeX 原图 figures/case3.pdf",
+      "credit": "Hanchen Yang 等，快手科技",
+      "license": "CC BY 4.0，保留作者署名",
+      "modification": "从源图 PDF 以 2.8 倍渲染生成 PNG，内容未改绘",
+      "created_on": "2026-11-30"
+    },
+    {
+      "path": "资源/图片/SRC-TRAJECTORIES-TO-EVIDENCE/轨迹证据与复用.png",
+      "sha256": "65b404115d4a66a66f5a318ed083daae9809bd217ed6fc5000bb53a1f95f81ef",
+      "kind": "第三方原图",
+      "source_id": "SRC-TRAJECTORIES-TO-EVIDENCE",
+      "source_version": "arXiv:2608.05235v1 (2026-08-05)",
+      "basis": "图 1，采用版第 3 页；LaTeX 源图 overview.pdf",
+      "credit": "Zijie Zhuang 等，快手科技",
+      "license": "arXiv 版本页标 CC BY 4.0，采用 PDF 保留 AAAI 2027 权利声明",
+      "modification": "从作者原图 PDF 等比渲染为 1700 像素宽 PNG，未改绘",
+      "created_on": "2026-11-30"
+    },
+    {
+      "path": "资源/图片/SRC-TRAJECTORIES-TO-EVIDENCE/有效轮次的非单调演进.png",
+      "sha256": "b2b17da0ca2156cd56300de07c79be78b1c7a5f53e44156873cf0805a2be17e8",
+      "kind": "第三方原图",
+      "source_id": "SRC-TRAJECTORIES-TO-EVIDENCE",
+      "source_version": "arXiv:2608.05235v1 (2026-08-05)",
+      "basis": "图 2，采用版第 6 页；LaTeX 源图 evolution.pdf",
+      "credit": "Zijie Zhuang 等，快手科技",
+      "license": "arXiv 版本页标 CC BY 4.0，采用 PDF 保留 AAAI 2027 权利声明",
+      "modification": "从作者原图 PDF 等比渲染为 1700 像素宽 PNG，未改绘",
+      "created_on": "2026-11-30"
+    },
+    {
+      "path": "资源/图片/SRC-RECEVOLVE/中央编排与专业角色.png",
+      "sha256": "9d1c10b9a9172ebd9579a9b8cadbdc0309c01fe2fc3b36791a4c3789b8838d1e",
+      "kind": "第三方原图",
+      "source_id": "SRC-RECEVOLVE",
+      "source_version": "arXiv:2609.01622v1 (2026-07-20)，RecSys 2026，DOI 10.1145/3773078.3831898",
+      "basis": "图 2，采用版第 2 页；LaTeX 源图 architecture.png",
+      "credit": "Weidi Pan 等，Google",
+      "license": "保留采用稿的 ACM 权利声明",
+      "modification": "从作者源图等比缩放至宽度不超过 1650 像素，未改绘",
+      "created_on": "2026-11-30"
+    },
+    {
+      "path": "资源/图片/SRC-RECEVOLVE/双塔候选演进.png",
+      "sha256": "ed35d0301b34a360fe01f597e2c9e4dc31f110ebdcd9b28bf8f118523ed56f46",
+      "kind": "第三方原图",
+      "source_id": "SRC-RECEVOLVE",
+      "source_version": "arXiv:2609.01622v1 (2026-07-20)，RecSys 2026，DOI 10.1145/3773078.3831898",
+      "basis": "图 3，采用版第 4 页；LaTeX 源图 evolution_trajectory.png",
+      "credit": "Weidi Pan 等，Google",
+      "license": "保留采用稿的 ACM 权利声明",
+      "modification": "从作者源图等比缩放至宽度不超过 1650 像素，未改绘",
+      "created_on": "2026-11-30"
     }
   ]
 }
