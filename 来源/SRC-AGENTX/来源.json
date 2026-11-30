@@ -20,13 +20,13 @@
       "retrieved_on": "2026-11-29",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "d5cddb08a62fdc2657b4aaed13ce8cffc99e65d8552c7cb661080495c1fac834",
+        "notes_sha256": "1a207c9a683f4d2636ee041892cc62487b894561a4a57522a55df042d4964b9d",
         "pages": [
           "agent-driven-rd-iteration"
         ],
-        "reviewed_on": "2026-11-29",
+        "reviewed_on": "2026-11-30",
         "review_method": "agent-self-review",
-        "review_note": "核对正文 §§1–9、附录 A–C、图表及公式；区分策略 A/B、单独模型漏斗和 SGPO 回放，记录漏斗的百分比与计数差及吞吐与时延口径。反查线上分流和统一离线协议并补导航。"
+        "review_note": "核对正文 §§1–9、附录 A–C、图表及公式；区分策略 A/B、单独模型漏斗和 SGPO 回放，记录漏斗的百分比与计数差及吞吐与时延口径。反查线上分流和统一离线协议并补导航。 2026-11-30 按两篇续作固定原文补充实验谱系及干预证据回链。"
       }
     }
   ]

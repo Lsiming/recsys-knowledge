@@ -1,0 +1,33 @@
+{
+  "id": "SRC-MLE-AGENTS",
+  "title": "MLE Agents: Autonomous ML Engineering in Large-scale Recommendation Systems",
+  "kind": "paper",
+  "state": "active",
+  "current": "58f73b7e59f9446d30dc7efb34ce70d209c089f4858380842735555d962bf735",
+  "versions": [
+    {
+      "locator": "https://arxiv.org/abs/2611.23910v2",
+      "revision": "arXiv:2611.23910v2 (2026-11-19)，NeurIPS 2026 AutoMLR Workshop oral",
+      "read_scope": "摘要、正文 §1–4、1 个编号公式、4 图 2 表、附录 A–C 与研究自查清单",
+      "artifacts": [
+        {
+          "name": "2611.23910v2.pdf",
+          "sha256": "4bf82fe9cc1fa2c90240018990c04e4afca5ada23d5fced127f1209d7afc9942",
+          "snapshot": ".local/sources/SRC-MLE-AGENTS/4bf82fe9cc1fa2c90240018990c04e4afca5ada23d5fced127f1209d7afc9942/2611.23910v2.pdf"
+        }
+      ],
+      "fingerprint": "58f73b7e59f9446d30dc7efb34ce70d209c089f4858380842735555d962bf735",
+      "retrieved_on": "2026-11-30",
+      "integration": {
+        "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
+        "notes_sha256": "5112a8c3ab6a66d4145ee280b89e886ff6b0d7aeecdac00042e33859a40aeb6e",
+        "pages": [
+          "agent-driven-rd-iteration"
+        ],
+        "reviewed_on": "2026-11-30",
+        "review_method": "agent-self-review",
+        "review_note": "核对方差探针阈值、评估样本、计算口径、表 1 数字连写和图 3 图题与图例；区分两代搜索框架、离线接受和最终线上 A/B，反查评估协议和上线护栏。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "SRC-AGENTX-MODEL",
+  "title": "Advancing Model Research in AgentX: Long-Horizon Autonomy for Industrial Recommender Systems",
+  "kind": "paper",
+  "state": "active",
+  "current": "7c42dd4d33a007c29711dfece7434e52250fcfd3232b7b07968358ed7653403e",
+  "versions": [
+    {
+      "locator": "https://arxiv.org/abs/2609.30001v1",
+      "revision": "arXiv:2609.30001v1 (2026-09-24)",
+      "read_scope": "摘要、正文 §1–7、6 个编号公式、正文 5 图 12 表、附录 A–C 与参考文献",
+      "artifacts": [
+        {
+          "name": "2609.30001v1.pdf",
+          "sha256": "b33847c8514b320facc409480887aa017fb4e1771eea06b1221f206438a7f889",
+          "snapshot": ".local/sources/SRC-AGENTX-MODEL/b33847c8514b320facc409480887aa017fb4e1771eea06b1221f206438a7f889/2609.30001v1.pdf"
+        }
+      ],
+      "fingerprint": "7c42dd4d33a007c29711dfece7434e52250fcfd3232b7b07968358ed7653403e",
+      "retrieved_on": "2026-11-30",
+      "integration": {
+        "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
+        "notes_sha256": "0e3dc125d123568738c790bcf3d48a69904b5edc49ac5cbdf6c8b8ea4368e817",
+        "pages": [
+          "agent-driven-rd-iteration"
+        ],
+        "reviewed_on": "2026-11-30",
+        "review_method": "agent-self-review",
+        "review_note": "检查双 Agent 交接、六式与边界、生产与回放口径、四种动作、校准修复和依赖回放，复核附录的固定输入回归与关键原图；反查前稿、干预证据、概率校准、离线协议和候选入口。"
+      }
+    }
+  ]
+}

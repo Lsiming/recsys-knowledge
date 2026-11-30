@@ -11307,6 +11307,66 @@
       "license": "保留采用稿的 ACM 权利声明",
       "modification": "从作者源图等比缩放至宽度不超过 1650 像素，未改绘",
       "created_on": "2026-11-30"
+    },
+    {
+      "path": "资源/图片/SRC-MLE-AGENTS/千次候选与最佳值.png",
+      "sha256": "56566647e74c7659e43f1d586fab7781968566dd364800fe6d6f76c5bdd5e73b",
+      "kind": "第三方原图",
+      "source_id": "SRC-MLE-AGENTS",
+      "source_version": "arXiv:2611.23910v2 (2026-11-19)，NeurIPS 2026 AutoMLR Workshop oral",
+      "basis": "图 1，采用版第 2 页；LaTeX 源图 mle_agent_2_0.png",
+      "credit": "Matthew Li、Albert Jiongqian Liang 与 Dilip Raj，Meta Platforms",
+      "license": "保留作者署名，arXiv 非独占分发",
+      "modification": "从作者源图等比缩放至宽度不超过 1750 像素，未改绘",
+      "created_on": "2026-11-30"
+    },
+    {
+      "path": "资源/图片/SRC-MLE-AGENTS/完成候选与接受类别.png",
+      "sha256": "5443018bd687b8d41ea5ddcb4e8af602472998f45186d00c5b50014c93a12fe7",
+      "kind": "第三方原图",
+      "source_id": "SRC-MLE-AGENTS",
+      "source_version": "arXiv:2611.23910v2 (2026-11-19)，NeurIPS 2026 AutoMLR Workshop oral",
+      "basis": "图 3，采用版第 7 页；LaTeX 源图 accepted_by_category.png",
+      "credit": "Matthew Li、Albert Jiongqian Liang 与 Dilip Raj，Meta Platforms",
+      "license": "保留作者署名，arXiv 非独占分发",
+      "modification": "从作者源图等比缩放至宽度不超过 1750 像素，未改绘",
+      "created_on": "2026-11-30"
+    },
+    {
+      "path": "资源/图片/SRC-AGENTX-MODEL/人机协作与研究闭环.png",
+      "sha256": "af47d92770e5aeab61f6830e9a2cec387164b2d41c2c16e3a5ec24357b20d8a5",
+      "kind": "第三方原图",
+      "source_id": "SRC-AGENTX-MODEL",
+      "source_version": "arXiv:2609.30001v1 (2026-09-24)",
+      "basis": "图 1，采用版第 5 页；LaTeX 源图 assets/research-cycle.pdf",
+      "credit": "Shuang Yang 等，快手",
+      "license": "© 2026 Kuaishou. All rights reserved.",
+      "modification": "作者 LaTeX 源图等比渲染为 1800 像素宽 PNG，未改绘",
+      "created_on": "2026-11-30"
+    },
+    {
+      "path": "资源/图片/SRC-AGENTX-MODEL/场景A实验谱系.png",
+      "sha256": "ea40e26afb79f07121b96b70afb21309773372ccf32b154768a1b5c57d53e39b",
+      "kind": "第三方原图",
+      "source_id": "SRC-AGENTX-MODEL",
+      "source_version": "arXiv:2609.30001v1 (2026-09-24)",
+      "basis": "图 4，采用版第 15 页；LaTeX 源图 assets/scenario-a-lineage.pdf",
+      "credit": "Shuang Yang 等，快手",
+      "license": "© 2026 Kuaishou. All rights reserved.",
+      "modification": "作者 LaTeX 源图等比渲染为 1800 像素宽 PNG，未改绘",
+      "created_on": "2026-11-30"
+    },
+    {
+      "path": "资源/图片/SRC-AGENTX-MODEL/组合的第一轮与修复.png",
+      "sha256": "1bcc316c30ee71a9b2427dcac355b1c0a11c919d49fef511e5f15a780b3adc11",
+      "kind": "第三方原图",
+      "source_id": "SRC-AGENTX-MODEL",
+      "source_version": "arXiv:2609.30001v1 (2026-09-24)",
+      "basis": "图 5，采用版第 16 页；LaTeX 源图 assets/composition-case.pdf",
+      "credit": "Shuang Yang 等，快手",
+      "license": "© 2026 Kuaishou. All rights reserved.",
+      "modification": "作者 LaTeX 源图等比渲染为 1800 像素宽 PNG，未改绘",
+      "created_on": "2026-11-30"
     }
   ]
 }

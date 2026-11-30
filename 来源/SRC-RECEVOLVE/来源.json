@@ -20,13 +20,13 @@
       "retrieved_on": "2026-11-30",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "7f8c257f1d62d452475242c55b4e9faf6d0c1d70f2f85e0c43868aea25dc791d",
+        "notes_sha256": "f2dffa09275464b501647df3d96ed3cf2f74034fcd5e9a4e1edd1952ca22f012",
         "pages": [
           "agent-driven-rd-iteration"
         ],
         "reviewed_on": "2026-11-30",
         "review_method": "agent-self-review",
-        "review_note": "用采用版页边元数据校正预印本提交日期，核对架构、算法、指标捷径及线上候选证据，反查离线协议和线上实验。"
+        "review_note": "固定原文页边元数据校正预印本提交日期。核对架构、算法、指标捷径、线上候选证据和跨页双向回链。"
       }
     }
   ]

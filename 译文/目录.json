@@ -4087,5 +4087,55 @@
     "checked_on": "2026-11-30",
     "evidence_url": "https://arxiv.org/abs/2609.01622v1",
     "reason": "arXiv 非独占分发，采用 PDF 有出版授权给 ACM 及再分发限制。公开全文翻译许可未确认。 中文正文 LaTeX 及私有 PDF 已验收。"
+  },
+  {
+    "source_id": "SRC-MLE-AGENTS",
+    "title": "MLE Agents: Autonomous ML Engineering in Large-scale Recommendation Systems",
+    "original_url": "https://arxiv.org/abs/2611.23910v2",
+    "revision": "arXiv:2611.23910v2 (2026-11-19)，NeurIPS 2026 AutoMLR Workshop oral",
+    "authors": [
+      "Matthew Li",
+      "Albert Jiongqian Liang",
+      "Dilip Raj"
+    ],
+    "status": "local-only",
+    "checked_on": "2026-11-30",
+    "evidence_url": "https://arxiv.org/abs/2611.23910v2",
+    "reason": "采用版 arXiv 非独占分发，公开全文翻译许可未确认。 中文正文 LaTeX 及私有 PDF 已验收。"
+  },
+  {
+    "source_id": "SRC-AGENTX-MODEL",
+    "title": "Advancing Model Research in AgentX: Long-Horizon Autonomy for Industrial Recommender Systems",
+    "original_url": "https://arxiv.org/abs/2609.30001v1",
+    "revision": "arXiv:2609.30001v1 (2026-09-24)",
+    "authors": [
+      "Shuang Yang",
+      "Zijie Zhuang",
+      "Changxin Lao",
+      "Pengbo Xu",
+      "Hanwen Xu",
+      "Yusheng Huang",
+      "Han Gao",
+      "Guanchen Wang",
+      "Tianbao Ma",
+      "Linxun Chen",
+      "Peilin Song",
+      "Xuming Wang",
+      "Chen Li",
+      "Fan Wu",
+      "Tao Wang",
+      "Zibo Zhao",
+      "Xiangyu Wu",
+      "An Liu",
+      "Fei Pan",
+      "Peng Jiang",
+      "Chen Yang",
+      "Zhaojie Liu",
+      "Wenwu Ou"
+    ],
+    "status": "local-only",
+    "checked_on": "2026-11-30",
+    "evidence_url": "https://arxiv.org/abs/2609.30001v1",
+    "reason": "arXiv 非独占分发，采用 PDF 保留 © 2026 Kuaishou. All rights reserved. 公开全文翻译许可未确认。 中文正文 LaTeX 及私有 PDF 已验收。"
   }
 ]

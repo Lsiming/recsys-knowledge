@@ -7979,6 +7979,96 @@
         "pages": 8,
         "verified_download_sha256": "4dcf9efae0c58400725ca24f45a87d16954e403c8c6049f5821e8796c3767318"
       }
+    },
+    {
+      "source_id": "SRC-MLE-AGENTS",
+      "title": "MLE Agents: Autonomous ML Engineering in Large-scale Recommendation Systems",
+      "original_url": "https://arxiv.org/abs/2611.23910v2",
+      "revision": "arXiv:2611.23910v2 (2026-11-19)，NeurIPS 2026 AutoMLR Workshop oral",
+      "input_sha256": "2bfc7abbcf6aedceaef56a996b74c4d833de0956988d2c90fc2a89839bf03ccb",
+      "input_pages": 17,
+      "duplicate_count": 0,
+      "scope": "摘要、正文 §1–4、图表说明及可复现性与披露声明为中文，保留图内英文、文献和 NeurIPS 自查清单。",
+      "status": "private",
+      "reason": "17 页逐页目视，核对式 (1)、4 图 2 表和 12 条参考文献，保留表 1 数字连写译注。原译件均实际认证下载并核对完整 SHA-256。",
+      "rights": {
+        "decision": "unverified",
+        "authors": [
+          "Matthew Li",
+          "Albert Jiongqian Liang",
+          "Dilip Raj"
+        ],
+        "checked_on": "2026-11-30",
+        "evidence_url": "https://arxiv.org/abs/2611.23910v2",
+        "original_pdf_sha256": "4bf82fe9cc1fa2c90240018990c04e4afca5ada23d5fced127f1209d7afc9942",
+        "notes": "采用版 arXiv 非独占分发，公开全文翻译许可未确认。"
+      },
+      "private_copy": {
+        "repository": "Lsiming/recsys-knowledge-attachments",
+        "visibility": "private",
+        "tag": "private-zh-pdfs-20261130-batch-04-04",
+        "translation_version": "20261130.1",
+        "asset_name": "SRC-MLE-AGENTS.zh-CN.private.20261130.1.pdf",
+        "sha256": "2bfc7abbcf6aedceaef56a996b74c4d833de0956988d2c90fc2a89839bf03ccb",
+        "size_bytes": 7561044,
+        "pages": 17,
+        "verified_download_sha256": "2bfc7abbcf6aedceaef56a996b74c4d833de0956988d2c90fc2a89839bf03ccb"
+      }
+    },
+    {
+      "source_id": "SRC-AGENTX-MODEL",
+      "title": "Advancing Model Research in AgentX: Long-Horizon Autonomy for Industrial Recommender Systems",
+      "original_url": "https://arxiv.org/abs/2609.30001v1",
+      "revision": "arXiv:2609.30001v1 (2026-09-24)",
+      "input_sha256": "af51f0e4c31eaccbeb6c946f2910342cbcf620da101e380c102538429cba1372",
+      "input_pages": 32,
+      "duplicate_count": 0,
+      "scope": "摘要、正文 §1–7、图表标题和表格正文为中文，保留英文图内标签、参考文献及附录 A–C 原文。",
+      "status": "private",
+      "reason": "32 页逐页目视，核对 6 个正文编号公式、正文 5 图 12 表、35 条引文及 10 页附录原文。原译件均实际认证下载并核对完整 SHA-256。",
+      "rights": {
+        "decision": "unverified",
+        "authors": [
+          "Shuang Yang",
+          "Zijie Zhuang",
+          "Changxin Lao",
+          "Pengbo Xu",
+          "Hanwen Xu",
+          "Yusheng Huang",
+          "Han Gao",
+          "Guanchen Wang",
+          "Tianbao Ma",
+          "Linxun Chen",
+          "Peilin Song",
+          "Xuming Wang",
+          "Chen Li",
+          "Fan Wu",
+          "Tao Wang",
+          "Zibo Zhao",
+          "Xiangyu Wu",
+          "An Liu",
+          "Fei Pan",
+          "Peng Jiang",
+          "Chen Yang",
+          "Zhaojie Liu",
+          "Wenwu Ou"
+        ],
+        "checked_on": "2026-11-30",
+        "evidence_url": "https://arxiv.org/abs/2609.30001v1",
+        "original_pdf_sha256": "b33847c8514b320facc409480887aa017fb4e1771eea06b1221f206438a7f889",
+        "notes": "arXiv 非独占分发，采用 PDF 保留 © 2026 Kuaishou. All rights reserved. 公开全文翻译许可未确认。"
+      },
+      "private_copy": {
+        "repository": "Lsiming/recsys-knowledge-attachments",
+        "visibility": "private",
+        "tag": "private-zh-pdfs-20261130-batch-05-05",
+        "translation_version": "20261130.1",
+        "asset_name": "SRC-AGENTX-MODEL.zh-CN.private.20261130.1.pdf",
+        "sha256": "af51f0e4c31eaccbeb6c946f2910342cbcf620da101e380c102538429cba1372",
+        "size_bytes": 1360614,
+        "pages": 32,
+        "verified_download_sha256": "af51f0e4c31eaccbeb6c946f2910342cbcf620da101e380c102538429cba1372"
+      }
     }
   ],
   "storage_policy": "private-only",
