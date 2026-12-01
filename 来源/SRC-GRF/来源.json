@@ -27,13 +27,14 @@
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
         "notes_sha256": "997f1ee61f46d67014499f50554b16065ac6b6957b90ef0a98d802030ba55385",
         "pages": [
+          "continuous-coupon-dose-response",
           "coupon-outcome-distribution",
           "observational-coupon-uplift",
           "residualized-treatment-effects"
         ],
-        "reviewed_on": "2026-11-27",
+        "reviewed_on": "2026-12-01",
         "review_method": "agent-self-review",
-        "review_note": "核对 v4 的森林权重、梯度分裂、局部中心化、分位数与小袋区间。回填历史发券、残差化和结果分布，保留覆盖率印式与分裂归一化说明。"
+        "review_note": "保留 v4 对森林权重、梯度分裂、局部中心化、分位数与小袋区间的核对。回填历史发券、残差化和结果分布，保留覆盖率印式与分裂归一化说明。此次复查 §6.1 与 grf::causal_forest 的连续处理文档，补入投影斜率与森林加权条件概率曲线的区别。"
       }
     }
   ]

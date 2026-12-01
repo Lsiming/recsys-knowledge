@@ -25,15 +25,16 @@
       "retrieved_on": "2026-11-25",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "3f29ed65667c4540f2acf843cb45f480aed505c7e4fc1a62164c8e3635e360ac",
+        "notes_sha256": "e58821b086984a01166b62992036501db63f69448e1ee7f2848a8f18f6bfd942",
         "pages": [
           "combinatorial-policy-uplift",
+          "continuous-coupon-dose-response",
           "coupon-outcome-distribution",
           "multitreatment-multioutcome-uplift"
         ],
-        "reviewed_on": "2026-11-26",
+        "reviewed_on": "2026-12-01",
         "review_method": "agent-self-review",
-        "review_note": "保留对有序档位勒让德基、表示平衡及分位次序的既有核对；复核新问题页，区分有序券档共同监督用户侧系数与互斥处理专属头。"
+        "review_note": "复核采用版 §2.4–2.5 与既有分档和分位正文。增补 LightGBM 4.6.0 的单标签三系数适配、勒让德归一化、稀疏档曲率、森林和单调约束比较。合成模型验证逐树累加和多档读出，数值核对正则导数和单调条件。实际用信率效果待业务数据检验。"
       }
     }
   ]
