@@ -25,13 +25,13 @@
       "retrieved_on": "2026-11-22",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "40601142e41937bce4ebe4412b80bce657e0ddd7a820104faad2be7bec8cbebb",
+        "notes_sha256": "d0e8fe8bc01895b59e730f14b299f7c99af2a5117bba3ac0bf539a84920ff8e1",
         "pages": [
           "sparse-feature-interactions"
         ],
-        "reviewed_on": "2026-11-22",
+        "reviewed_on": "2026-12-01",
         "review_method": "agent-self-review",
-        "review_note": "复核论文诱导侧与馈入侧、聚合顺序和多阶读出。固定官方公开序列代码覆盖候选供参和行为掩码聚合，工业实现范围保留。原译均核对并认证下载。"
+        "review_note": "复核固定 v3 图 3、§4.1–4.3 及公开 gen_coaction 和 CAN-DIEN 拼接。补齐逐行为与年龄两条交叉、DIEN 并行和 CTR 预测过程。说明固定馈入向量时行为求和的顺序边界。原有原译核验沿用。"
       }
     }
   ]
