@@ -25,7 +25,7 @@
       "retrieved_on": "2026-10-26",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "7ef13680f5e2562b723c2cd6ea3199ea901fbbfb63062e6ddb76ac8e06ad2eff",
+        "notes_sha256": "af85c54c71d320d0aa1c6a11f70469189576ea182e028980a3d9c8ed6aa9dfbb",
         "pages": [
           "candidate-conditioned-history-search",
           "next-item-sequence",
@@ -36,9 +36,9 @@
           "target-conditioned-interest-evolution",
           "user-sequence"
         ],
-        "reviewed_on": "2026-11-22",
+        "reviewed_on": "2026-12-02",
         "review_method": "agent-self-review",
-        "review_note": "本轮知识正文与读者路径自查。复核两层 GRU、辅助目标、候选条件递推与历史状态复用边界。"
+        "review_note": "核对图 1、式 (2)–(12) 与服务段，补充两层状态、tanh、双线性打分和门控的贯穿样本。复核八个引用页的监督与复用边界，按 BST 原图、正文和表 4 校正跨模型比较。"
       }
     }
   ]
