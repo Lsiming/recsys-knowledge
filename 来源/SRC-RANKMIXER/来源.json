@@ -30,14 +30,14 @@
       "retrieved_on": "2026-11-18",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "496c5bba3caf0b347511cf345f2f384ce773351983cdf0aab8bdb77cf28cf0b6",
+        "notes_sha256": "3d1469ff51f420b14e89bdf7208bb97a24a03bd36030738c8e502c8db8777468",
         "pages": [
           "ranking-interaction",
           "sparse-feature-interactions"
         ],
-        "reviewed_on": "2026-11-18",
+        "reviewed_on": "2026-12-04",
         "review_method": "agent-self-review",
-        "review_note": "固定v3正文与原图/公式/表数逐项回查；技术证据和读者路径两轮当前Agent自查，教学数值脚本核验，保留DTSI细节缺口、表6倍率与资源/协议条件。marked+Chromium整篇预览两图显示通过，数学按原式另核。9页原文和7页中文PDF全部逐页目视，清理副本逐页像素一致，原译均首次真实认证下载完整SHA256通过；直接引用的模块/问题页已比对机制、接口和成本边界。未运行模型、未独立审查。"
+        "review_note": "复核 v3 §3.3.2 与 §4.4 表 3，补充同预算拼接 MLP 比较及固定总隐藏宽度推导，精排模块入口与来源证据保持一致。"
       }
     }
   ]
