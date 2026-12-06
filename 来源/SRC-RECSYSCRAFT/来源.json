@@ -20,7 +20,7 @@
       "retrieved_on": "2026-12-06",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "8a9495e8380634c5f68dca2be32b0b6c5d6171b4ecd19ca366333395c4ea768f",
+        "notes_sha256": "7afa2eca05490751a9e7a16063ba90d6b01df17609fdd487a1c196e4f150ecc7",
         "pages": [
           "data-labels",
           "learning-resources",
@@ -36,7 +36,7 @@
         ],
         "reviewed_on": "2026-12-06",
         "review_method": "agent-self-review",
-        "review_note": "核对固定提交树与解包字节，20 篇中文原文及 38 张正文引用图片可在原目录解析。逐篇确认机制定位，定向复核回填小节，浏览对照现有主题。知识页保留上游实践的适用条件。未运行服务或复测作者指标。"
+        "review_note": "核对固定提交树与解包字节，20 篇中文原文及 38 张正文引用图片可在原目录解析。逐篇确认机制定位，定向复核回填小节，浏览对照现有主题。知识页保留上游实践的适用条件。未运行服务或复测作者指标。将本地原文入口提前，并核对原目录的逐篇相对引用。"
       }
     }
   ]
