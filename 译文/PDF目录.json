@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "repository": "Lsiming/recsys-knowledge",
-  "updated": "2026-11-30",
+  "updated": "2026-12-06",
   "inventory_note": "按来源 ID 登记中文 PDF 的范围、许可和备份状态。原文、旧构建和图表不计为独立中文 PDF。",
   "entries": [
     {
@@ -8068,6 +8068,50 @@
         "size_bytes": 1360614,
         "pages": 32,
         "verified_download_sha256": "af51f0e4c31eaccbeb6c946f2910342cbcf620da101e380c102538429cba1372"
+      }
+    },
+    {
+      "source_id": "SRC-PEARL",
+      "title": "PEARL: Unbiased Percentile Estimation via Contrastive Learning for Industrial-Scale Livestream Recommendation",
+      "original_url": "https://arxiv.org/pdf/2605.21752v2",
+      "revision": "arXiv 2605.21752v2 (2026-11-17)；会议、年份与 DOI 为 ACM 模板字段；源码为下载后未修改文件的本地重新打包",
+      "input_sha256": "9ebcf0daa38c68479912af1ef1acedc2b05484c1cbc61d5603a282e731d8ad68",
+      "input_pages": 6,
+      "duplicate_count": 0,
+      "scope": "题名、摘要、正文 §1–5、图表说明和作者脚注译为中文，公式、图内文字、参考文献及原作者署名与权利栏保留。采用版无实质附录。",
+      "status": "private",
+      "rights": {
+        "decision": "not-permitted",
+        "checked_on": "2026-12-06",
+        "authors": [
+          "Blake Gella",
+          "Wei Wu",
+          "Yuhao Yin",
+          "Zexi Huang",
+          "Zikai Wang",
+          "Emily Liu",
+          "Junlin Zhang",
+          "Wentao Guo",
+          "Qinglei Wang"
+        ],
+        "original_pdf_sha256": "eecd881eac2949992baa33ad12c766a9f5c31c705d58277e9eba7656ae4547c1",
+        "evidence_url": "https://arxiv.org/abs/2605.21752v2",
+        "evidence_sha256": "21a17970d64aae2549d55809acabfb1f73490d67378e71a0f6b5128272325dd5",
+        "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "license_id": "CC-BY-NC-ND-4.0",
+        "notes": "固定 v2 版本页标示 CC BY-NC-ND 4.0，未获得公开分发正文译本的单独授权。中文 PDF 仅作私有学习备份。原稿 ACM 权利栏保留，出版占位字段以固定 arXiv 版本标识。"
+      },
+      "reason": "译本 6 页已逐页渲染目视，公式和表图与固定原文核对。原译均登录下载并核对完整 SHA-256。",
+      "private_copy": {
+        "repository": "Lsiming/recsys-knowledge-attachments",
+        "visibility": "private",
+        "tag": "private-zh-pdfs-20261206",
+        "translation_version": "20261206.1",
+        "asset_name": "SRC-PEARL.zh-CN.private.20261206.1.pdf",
+        "sha256": "9ebcf0daa38c68479912af1ef1acedc2b05484c1cbc61d5603a282e731d8ad68",
+        "size_bytes": 607287,
+        "pages": 6,
+        "verified_download_sha256": "9ebcf0daa38c68479912af1ef1acedc2b05484c1cbc61d5603a282e731d8ad68"
       }
     }
   ],

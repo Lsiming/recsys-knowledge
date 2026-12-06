@@ -4137,5 +4137,15 @@
     "checked_on": "2026-11-30",
     "evidence_url": "https://arxiv.org/abs/2609.30001v1",
     "reason": "arXiv 非独占分发，采用 PDF 保留 © 2026 Kuaishou. All rights reserved. 公开全文翻译许可未确认。 中文正文 LaTeX 及私有 PDF 已验收。"
+  },
+  {
+    "source_id": "SRC-PEARL",
+    "title": "PEARL: Unbiased Percentile Estimation via Contrastive Learning for Industrial-Scale Livestream Recommendation",
+    "original_url": "https://arxiv.org/pdf/2605.21752v2",
+    "revision": "arXiv 2605.21752v2 (2026-11-17)；会议、年份与 DOI 为 ACM 模板字段；源码为下载后未修改文件的本地重新打包",
+    "status": "local-only",
+    "reason": "固定 v2 标示 CC BY-NC-ND 4.0。正文中文 PDF 在本地与私有附件库保存。",
+    "checked_on": "2026-12-06",
+    "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
   }
 ]

@@ -1,0 +1,38 @@
+{
+  "id": "SRC-PEARL",
+  "title": "PEARL: Unbiased Percentile Estimation via Contrastive Learning for Industrial-Scale Livestream Recommendation",
+  "kind": "paper",
+  "state": "active",
+  "current": "dc8da6d0a2bf77e2fac713509e95c092837a0240a77405a58270eae4ba197733",
+  "versions": [
+    {
+      "locator": "https://arxiv.org/pdf/2605.21752v2",
+      "revision": "arXiv 2605.21752v2 (2026-11-17)；会议、年份与 DOI 为 ACM 模板字段；源码为下载后未修改文件的本地重新打包",
+      "read_scope": "采用版 9 页。通读摘要、正文 §1–5、式 (1)–(17)、图 1–2、表 1–4，核对作者 LaTeX。采用版无实质附录。未运行模型。",
+      "artifacts": [
+        {
+          "name": "pearl.pdf",
+          "sha256": "eecd881eac2949992baa33ad12c766a9f5c31c705d58277e9eba7656ae4547c1",
+          "snapshot": ".local/sources/SRC-PEARL/eecd881eac2949992baa33ad12c766a9f5c31c705d58277e9eba7656ae4547c1/pearl.pdf"
+        },
+        {
+          "name": "2605.21752v2-source-repacked.tar.gz",
+          "sha256": "558546317ce372ea1d3121bc052307b6153b44b54600935a12e337408e755412",
+          "snapshot": ".local/sources/SRC-PEARL/558546317ce372ea1d3121bc052307b6153b44b54600935a12e337408e755412/2605.21752v2-source-repacked.tar.gz"
+        }
+      ],
+      "fingerprint": "dc8da6d0a2bf77e2fac713509e95c092837a0240a77405a58270eae4ba197733",
+      "retrieved_on": "2026-12-06",
+      "integration": {
+        "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
+        "notes_sha256": "d2dc2f616b2120e62f72e526611ccc24321febf0a8ec6a36a55816dd8760234c",
+        "pages": [
+          "user-relative-watch-time"
+        ],
+        "reviewed_on": "2026-12-06",
+        "review_method": "agent-self-review",
+        "review_note": "固定 v2 技术和阅读路径自查。核对式 (1)–(17)、图 1–2、表 1–4；区分严格百分位、条件期望、有限池权重与绝对值校准。两图嵌入，6 页正文译本逐页目视，原译登录下载完整校验。表 2–4 与摘要口径待作者澄清，未运行模型。"
+      }
+    }
+  ]
+}

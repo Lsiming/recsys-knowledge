@@ -11367,6 +11367,34 @@
       "license": "© 2026 Kuaishou. All rights reserved.",
       "modification": "作者 LaTeX 源图等比渲染为 1800 像素宽 PNG，未改绘",
       "created_on": "2026-11-30"
+    },
+    {
+      "path": "资源/图片/SRC-PEARL/训练参照池与多样本监督.png",
+      "sha256": "356fd7887b6e1bc3afb0f7bb67dce9b3ce3b9852cb8498aa902b1313dea29737",
+      "kind": "第三方原图",
+      "source_id": "SRC-PEARL",
+      "source_version": "arXiv 2605.21752v2",
+      "basis": "图 1，固定 PDF 第 4 页 https://arxiv.org/pdf/2605.21752v2#page=4",
+      "credit": "Blake Gella、Wei Wu、Yuhao Yin、Zexi Huang、Zikai Wang、Emily Liu、Junlin Zhang、Wentao Guo、Qinglei Wang",
+      "license": "固定 arXiv 版本页标示 CC BY-NC-ND 4.0，原图署名和科学内容保留。",
+      "modification": "将作者 LaTeX 原图 figs/model/PEARL_Framework_Architecture.pdf 完整转换为 PNG，图内内容保持原样。",
+      "upstream_figure_sha256": "622af045070155bdddbd00d1e5194a79ce9f250280f24a038ef2fe01c433bc0d",
+      "page": 4,
+      "created_on": "2026-12-06"
+    },
+    {
+      "path": "资源/图片/SRC-PEARL/按活跃度比较用户内排序.png",
+      "sha256": "97c8cbee894620209ed87cc408b9680be76079a6255415a3853a15841793236f",
+      "kind": "第三方原图",
+      "source_id": "SRC-PEARL",
+      "source_version": "arXiv 2605.21752v2",
+      "basis": "图 2，固定 PDF 第 8 页 https://arxiv.org/pdf/2605.21752v2#page=8",
+      "credit": "Blake Gella、Wei Wu、Yuhao Yin、Zexi Huang、Zikai Wang、Emily Liu、Junlin Zhang、Wentao Guo、Qinglei Wang",
+      "license": "固定 arXiv 版本页标示 CC BY-NC-ND 4.0，原图署名和科学内容保留。",
+      "modification": "将作者 LaTeX 原图 figs/exp/uregauc_by_activity.pdf 完整转换为 PNG，图内内容保持原样。",
+      "upstream_figure_sha256": "a095164507f21498cedc8c7f9de54493ebb3227c9637b550927b781be69dbd5f",
+      "page": 8,
+      "created_on": "2026-12-06"
     }
   ]
 }

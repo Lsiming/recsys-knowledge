@@ -23,11 +23,12 @@
         "notes_sha256": "ff12de32a0b54d1d0c5ed71ed1c0c5744e5386288240bfb42a310d1a9a8064f1",
         "pages": [
           "retrieval",
-          "two-stage-watch-value"
+          "two-stage-watch-value",
+          "user-relative-watch-time"
         ],
-        "reviewed_on": "2026-11-21",
+        "reviewed_on": "2026-12-06",
         "review_method": "agent-self-review",
-        "review_note": "核对下一观看训练切分、候选检索与按时长加权排序，复核引用页的odds近似条件。 已复核图注与读者路径，未运行模型。"
+        "review_note": "回核 §4.2 的时长加权曝光标签和低观看率近似，补齐与用户内百分位监督的比较及入口。保留既有召回与精排论述。"
       }
     }
   ]
