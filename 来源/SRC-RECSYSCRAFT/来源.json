@@ -3,7 +3,7 @@
   "title": "Huang Hui · 推荐系统架构与工程实践",
   "kind": "tutorial",
   "state": "active",
-  "current": "3c71c241498e2d1c7058f336a96252aca3df29a07a131f353a52efae0031afb3",
+  "current": "2012d16585e573be1622d59539ed9630192850abab457fa5c344448414622a6c",
   "versions": [
     {
       "locator": "https://github.com/recsyscraft/recommender-articles",
@@ -11,16 +11,306 @@
       "read_scope": "保存 18 篇中文架构文和 2 篇中文工程实践文及配图原件。逐篇核对目录、标题与归属，定向复核相关正文机制和案例，重点为 01、06、07、11–17 及工程实践 01–02；未执行服务或复现性能。",
       "artifacts": [
         {
-          "name": "recommender-articles-233a9ba.tar.gz",
-          "sha256": "87f28f56c9e1252281a58a49c9d7e3c4dc739e58649c683993d5ce4d52656b70",
-          "snapshot": ".local/sources/SRC-RECSYSCRAFT/87f28f56c9e1252281a58a49c9d7e3c4dc739e58649c683993d5ce4d52656b70/recommender-articles-233a9ba.tar.gz"
+          "name": "01-推荐系统架构全景/原文.md",
+          "sha256": "e5511e393b13e8afa1222cc8a2fe0a1259f4105a9cb1c91d3935b3e7f242d934",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/01-推荐系统架构全景/原文.md"
+        },
+        {
+          "name": "02-推荐算法的工程演进/原文.md",
+          "sha256": "80b59996fbddd5a3ae60c883345968547cf225871aeb3b1091b6425ade9e4f60",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/02-推荐算法的工程演进/原文.md"
+        },
+        {
+          "name": "03-特征工程/原文.md",
+          "sha256": "5bf946723cfe03c2a992a2128867b181bc96d0ae0e33464fa0c99e5c673ea393",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/03-特征工程/原文.md"
+        },
+        {
+          "name": "04-离线系统总览/原文.md",
+          "sha256": "cb12fbb3dcb9017a3e180e479142224a344b75edf37ab4041dd4de75865d6075",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/04-离线系统总览/原文.md"
+        },
+        {
+          "name": "05-内容资产体系/原文.md",
+          "sha256": "8534b30c2ab95523f1ea4a863cf71642452bc743e697b42acc053b85db2f5d07",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/05-内容资产体系/原文.md"
+        },
+        {
+          "name": "06-用户反馈闭环/原文.md",
+          "sha256": "e8ee164dc83b40d7ce45f71fbf421f234a11b18a3e60879febb893105cefb0b0",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/06-用户反馈闭环/原文.md"
+        },
+        {
+          "name": "07-特征-Pipeline-和-Feature-Store/原文.md",
+          "sha256": "cf4bf6edb0af95fd1be797bc3e16f8b2818c7c598cb65a64a88c5250c3938ffa",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/07-特征-Pipeline-和-Feature-Store/原文.md"
+        },
+        {
+          "name": "08-用户画像系统/原文.md",
+          "sha256": "1ec270ef96004717ba3e5f53b910f5b50bf1b5096e2ff84f95b6ab2b6cba2760",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/08-用户画像系统/原文.md"
+        },
+        {
+          "name": "09-模型训练流程/原文.md",
+          "sha256": "42b34db52cbc84d7aa6e6917c566d5175dbb50326be2596bb97048ea59105ef4",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/09-模型训练流程/原文.md"
+        },
+        {
+          "name": "10-在线系统总览/原文.md",
+          "sha256": "ef90a8d654114cb7383fc3c2bb6a556f50373039afb6bf68f074253ec2935162",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/10-在线系统总览/原文.md"
+        },
+        {
+          "name": "11-Traffic-Splitter/原文.md",
+          "sha256": "87a0f4a354f8ad8515b0c2f0d7e9501a99d76b1fbb062ddcfc3d4256e5bbf712",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/11-Traffic-Splitter/原文.md"
+        },
+        {
+          "name": "12-实时推荐引擎/原文.md",
+          "sha256": "3cd6a33e352c726c0b24d8b15086a74b9163aab552eceebb8ca5442906159224",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/12-实时推荐引擎/原文.md"
+        },
+        {
+          "name": "13-多路召回/原文.md",
+          "sha256": "66318df41df73f02546bf35b7cc2ebb33f29adc61f112b3249f1fab841fff8c0",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/13-多路召回/原文.md"
+        },
+        {
+          "name": "14-精排与-Prediction-Server/原文.md",
+          "sha256": "cee29cb72dcecdbbfc31f146c38adb8de4be66e656e55a2c53389aec2e4d7fda",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/14-精排与-Prediction-Server/原文.md"
+        },
+        {
+          "name": "15-重排-多重约束下的列表级优化/原文.md",
+          "sha256": "39f24b9b271cd9d77973d9d76fedeaf791144742d0ed631695041eef90d015d8",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/15-重排-多重约束下的列表级优化/原文.md"
+        },
+        {
+          "name": "16-多层实验框架/原文.md",
+          "sha256": "27954f3f70f5d877d06cce7266259b5bede38f913fe929d83b805b63061be95f",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/16-多层实验框架/原文.md"
+        },
+        {
+          "name": "17-Feeder-离线和在线系统的桥梁/原文.md",
+          "sha256": "ca9297a09454824001831aec1ba9144bec53228d5a67b6ca8b9f0cc3745ff621",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/17-Feeder-离线和在线系统的桥梁/原文.md"
+        },
+        {
+          "name": "18-推荐系统十年的工程演进/原文.md",
+          "sha256": "86890d058afee924c5a4a38eefeb5a2a343fc1f6cb01e60668690e6cb4f4edf9",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/18-推荐系统十年的工程演进/原文.md"
+        },
+        {
+          "name": "19-Cache-设计/原文.md",
+          "sha256": "46ef7f3c8dc0f074007ed0363b05a6153a8a8481a61fa5b5455b76101a0fd628",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/19-Cache-设计/原文.md"
+        },
+        {
+          "name": "20-链式调度模型设计和实现/原文.md",
+          "sha256": "263540998723b90b00dd717722cb49bb1c8606d21efb8ccd8b6cee6dba94174c",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/20-链式调度模型设计和实现/原文.md"
+        },
+        {
+          "name": "LICENSE-CC-BY-4.0",
+          "sha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/LICENSE-CC-BY-4.0"
+        },
+        {
+          "name": "assets/architecture/01_recomm_arch.jpg",
+          "sha256": "1ca80f0acc04dcc3239ecb2ad5fee35020412d815b7e368e9e44d38ece2fbde2",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/assets/architecture/01_recomm_arch.jpg"
+        },
+        {
+          "name": "assets/architecture/01_recomm_flow.png",
+          "sha256": "ca186a55c8694945655cfbd2064f65814b9e31ebb57baea5934725614980ca58",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/assets/architecture/01_recomm_flow.png"
+        },
+        {
+          "name": "assets/architecture/02_algo_pos.png",
+          "sha256": "e04711f04fbf2611fd3b142c4088510566283a7d63d60fefac6275b9555f2d7c",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/assets/architecture/02_algo_pos.png"
+        },
+        {
+          "name": "assets/architecture/03_feature_evolution.png",
+          "sha256": "3dd4a5e6b78d2493d9de8c3c63d4eb93544129393b46e5f3136d09bbfdf4c3e5",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/assets/architecture/03_feature_evolution.png"
+        },
+        {
+          "name": "assets/architecture/04_offline_arch.png",
+          "sha256": "d7fb8e1e20b150513f47417c7baabd2ac1bb0e2a53c47bc3b59e3c74ae45ba81",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/assets/architecture/04_offline_arch.png"
+        },
+        {
+          "name": "assets/architecture/04_offline_model_training.png",
+          "sha256": "48c44e353f984bda7bd157253a214f95460bd5f482bc19d03a8b66057ceb38af",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/assets/architecture/04_offline_model_training.png"
+        },
+        {
+          "name": "assets/architecture/05_content_pipelines.png",
+          "sha256": "ac2af60358bfccd14b9fad2838507cb6b2f8e6ce08e1cccaddbbc30ec7a6108f",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/assets/architecture/05_content_pipelines.png"
+        },
+        {
+          "name": "assets/architecture/06_event_dw.png",
+          "sha256": "222ee338267bf73274f88465c506060a55932e4420804f4cff532b474405f225",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/assets/architecture/06_event_dw.png"
+        },
+        {
+          "name": "assets/architecture/06_feedback_loop.png",
+          "sha256": "49b6a9f5e022c0a10ba768dc944a4f24f261fb52d0110a5ccfafbe9612d6906f",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/assets/architecture/06_feedback_loop.png"
+        },
+        {
+          "name": "assets/architecture/07_feature_fetch.png",
+          "sha256": "a306571c87d0fd5c06c19a58000cb89754135ab6efb1a1d9f2bbee3413f27ec0",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/assets/architecture/07_feature_fetch.png"
+        },
+        {
+          "name": "assets/architecture/07_feature_server.png",
+          "sha256": "e9767d3cd9cb3ebf1761f2466c603cfe35433d81bff5aac24ed83d3ce168fc13",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/assets/architecture/07_feature_server.png"
+        },
+        {
+          "name": "assets/architecture/07_feature_storage.png",
+          "sha256": "37b105645a526cb512017e9e568b6a278d36fb50093628e4dc706fa9a41dba97",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/assets/architecture/07_feature_storage.png"
+        },
+        {
+          "name": "assets/architecture/07_feature_store.png",
+          "sha256": "9df2368d3ed69185e95fcd72835ad4ce11bc10149fe39df955717065fe3611f0",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/assets/architecture/07_feature_store.png"
+        },
+        {
+          "name": "assets/architecture/07_pipe_arch.png",
+          "sha256": "b00d3f1fdfbfcba4af1b4d93b070d58f2188ba0434bdd741d7afd775ca94210c",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/assets/architecture/07_pipe_arch.png"
+        },
+        {
+          "name": "assets/architecture/08_feature_profile.png",
+          "sha256": "d43021a59f07004406dbadb1a3afb5408b633fef87c7b0de6b6094dd78313a1d",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/assets/architecture/08_feature_profile.png"
+        },
+        {
+          "name": "assets/architecture/08_interest_curve.png",
+          "sha256": "cddfba9968c485f86c3a6922f2443716fb31c9a991bfb712a554bf17492c1431",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/assets/architecture/08_interest_curve.png"
+        },
+        {
+          "name": "assets/architecture/08_upp.png",
+          "sha256": "38057f2a57087213a74742c0d605ff7b171ba5c8c1e00b5e3409ff6ad3b95b2f",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/assets/architecture/08_upp.png"
+        },
+        {
+          "name": "assets/architecture/08_user_profile.png",
+          "sha256": "a6b370f9a28e545e53472eb3d8183bdf58beab7b798d2555211334ff5f97f5bd",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/assets/architecture/08_user_profile.png"
+        },
+        {
+          "name": "assets/architecture/09_model_process.png",
+          "sha256": "46fb8e849ad25a10600cf82852ab8a0b47b86accf4a7dc39c1d585fa1d884e74",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/assets/architecture/09_model_process.png"
+        },
+        {
+          "name": "assets/architecture/09_offline_asset.png",
+          "sha256": "4cb6661820374d6db9063adf1ca0af12743375e7c6cb60db886c0d5e30892587",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/assets/architecture/09_offline_asset.png"
+        },
+        {
+          "name": "assets/architecture/09_sample_process.png",
+          "sha256": "68035e03cc51703bef2ec496fde5963d027fef521ad302b072a73b62c62d0176",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/assets/architecture/09_sample_process.png"
+        },
+        {
+          "name": "assets/architecture/10_engine_flow.png",
+          "sha256": "9c2c7c420119a143c8c6c3e1d01fb3f16627e7758d0acabe219273fe4eec997a",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/assets/architecture/10_engine_flow.png"
+        },
+        {
+          "name": "assets/architecture/10_online_arch.png",
+          "sha256": "a99f9abdcb38a791ca485b3e500eb752f20581017b3db5dd24d073372c9872b8",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/assets/architecture/10_online_arch.png"
+        },
+        {
+          "name": "assets/architecture/11_arch.png",
+          "sha256": "269a9fe926be9f5c7f4358e12c632c044ba4f632999fe63cb6abf062b4f78bb8",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/assets/architecture/11_arch.png"
+        },
+        {
+          "name": "assets/architecture/11_mirror_1.png",
+          "sha256": "df26aa8d62d3c1835b9460a3c1bcd3054e6a6449a2d50cafbc458faf096e98f6",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/assets/architecture/11_mirror_1.png"
+        },
+        {
+          "name": "assets/architecture/11_mirror_2.png",
+          "sha256": "77b0c49cdd4ff45ba221696788cb864e58124e31ce89d8442d8ab706b4c80d2c",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/assets/architecture/11_mirror_2.png"
+        },
+        {
+          "name": "assets/architecture/11_traffic_flow.png",
+          "sha256": "27f3b47233bfc1480110f3dfc77b7ce0c50b675b8a43bc95c0d78e1e749f9f44",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/assets/architecture/11_traffic_flow.png"
+        },
+        {
+          "name": "assets/architecture/12_chain_example.png",
+          "sha256": "2d44e7742661a129b35f0b4ac8ba9f8150fbb7c964001bfe151cd81e9d6f0665",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/assets/architecture/12_chain_example.png"
+        },
+        {
+          "name": "assets/architecture/12_process_chain.png",
+          "sha256": "f4379e033f19b239d9be603358734d0c9e5b86a3c72c57191a4f4592a6d713c1",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/assets/architecture/12_process_chain.png"
+        },
+        {
+          "name": "assets/architecture/13_iteration_cycle.png",
+          "sha256": "4cf399c76e44154f3f133dad055e4c27557b52ed7b5f3d8f6f151f4513a8fc1b",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/assets/architecture/13_iteration_cycle.png"
+        },
+        {
+          "name": "assets/architecture/13_recall_manager.png",
+          "sha256": "f172eb7985eef938bee7d2abdfe5da8c1e8a200a4d72fd22a8b32b208747138f",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/assets/architecture/13_recall_manager.png"
+        },
+        {
+          "name": "assets/architecture/13_recomm_funnel.png",
+          "sha256": "dfa98b035c1c0bd1a0ddd9f01c483456b9b55ebd7a9f22e8f8ff65e7ed770585",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/assets/architecture/13_recomm_funnel.png"
+        },
+        {
+          "name": "assets/architecture/14_batch.png",
+          "sha256": "8fa5a2efee412ea46c47f3f918a419d793739652269424637cacc9fe725dce17",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/assets/architecture/14_batch.png"
+        },
+        {
+          "name": "assets/architecture/14_model_process.png",
+          "sha256": "810edd4d23675ca57c2aff8c68d50abb082cdecf94044dbe5464ed7d408ed06f",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/assets/architecture/14_model_process.png"
+        },
+        {
+          "name": "assets/architecture/14_ps_arch.png",
+          "sha256": "eb5a6fe64c130d12409f62ff2cdbf5ecb1e5d5b8b67578a78ebd174d53e445a3",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/assets/architecture/14_ps_arch.png"
+        },
+        {
+          "name": "assets/architecture/15_rerank_pipeline.png",
+          "sha256": "d9689c2a496948e99629a07ebe0f675b3bcbbb64c3af30d4295af1af97e0459f",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/assets/architecture/15_rerank_pipeline.png"
+        },
+        {
+          "name": "assets/architecture/16_exp_model.png",
+          "sha256": "30bbc4f037ca1502c9f39db773e6f6b668dd2cb5cb5f3415e528beb50752e21e",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/assets/architecture/16_exp_model.png"
+        },
+        {
+          "name": "assets/engineering/02_process_chain.png",
+          "sha256": "6f6f2b9fae8759b43a9332343b217149a01eb2a3c35d6e6063b69a54f064d19b",
+          "snapshot": "来源/SRC-RECSYSCRAFT/推荐系统架构与工程实践/assets/engineering/02_process_chain.png"
         }
       ],
-      "fingerprint": "3c71c241498e2d1c7058f336a96252aca3df29a07a131f353a52efae0031afb3",
+      "fingerprint": "2012d16585e573be1622d59539ed9630192850abab457fa5c344448414622a6c",
       "retrieved_on": "2026-12-06",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "7afa2eca05490751a9e7a16063ba90d6b01df17609fdd487a1c196e4f150ecc7",
+        "notes_sha256": "c10c01867fb116ac7b98ffe7c8f17352a5352e1efe3f9c79ec6b66244b3bf434",
         "pages": [
           "data-labels",
           "learning-resources",
@@ -36,7 +326,7 @@
         ],
         "reviewed_on": "2026-12-06",
         "review_method": "agent-self-review",
-        "review_note": "核对固定提交树与解包字节，20 篇中文原文及 38 张正文引用图片可在原目录解析。逐篇确认机制定位，定向复核回填小节，浏览对照现有主题。知识页保留上游实践的适用条件。未运行服务或复测作者指标。将本地原文入口提前，并核对原目录的逐篇相对引用。"
+        "review_note": "核对上游固定提交和搬迁前快照的 20 篇正文与 38 张配图，逐篇归目录并检查跨篇与图片引用。核对公开收录许可与文件哈希，现有知识沿用同一上游版本。正文修改限引用路径和行末空白。"
       }
     }
   ]
