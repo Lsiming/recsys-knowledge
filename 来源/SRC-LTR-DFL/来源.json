@@ -27,11 +27,12 @@
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
         "notes_sha256": "7faac48b03c7532f6118d462b2d33308ed02c8d15044f67252bfe9509822dc47",
         "pages": [
-          "decision-focused-budget-learning"
+          "decision-focused-budget-learning",
+          "marketing-subsidy"
         ],
-        "reviewed_on": "2026-11-26",
+        "reviewed_on": "2026-12-07",
         "review_method": "agent-self-review",
-        "review_note": "复核完整成本对候选池定序、并列处理、缓存扩展和后悔评价。 当前 Agent 核对固定原文与读者路径，译文逐页渲染，未运行模型。"
+        "review_note": "复核完整成本对候选池定序、并列处理、缓存扩展和后悔评价。 当前 Agent 核对固定原文与读者路径，译文逐页渲染，未运行模型。 核对采用版原件，将对应方法纳入营销补贴总图的比较。"
       }
     }
   ]

@@ -32,11 +32,12 @@
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
         "notes_sha256": "13da22ecf21c65abdf381c905f414f95d194e623e9a4488ef3c9eb8bab714de7",
         "pages": [
-          "continuous-coupon-dose-response"
+          "continuous-coupon-dose-response",
+          "marketing-subsidy"
         ],
-        "reviewed_on": "2026-11-26",
+        "reviewed_on": "2026-12-07",
         "review_method": "agent-self-review",
-        "review_note": "核对固定 v3 的分段路由、事实监督、个体 MISE、DPE／PE 和三组半合成条件，静态复核固定实现的 Romberg 网格并保留正文与代码差异。完成技术证据及读者路径自查，未运行模型。"
+        "review_note": "核对固定 v3 的分段路由、事实监督、个体 MISE、DPE／PE 和三组半合成条件，静态复核固定实现的 Romberg 网格并保留正文与代码差异。完成技术证据及读者路径自查，未运行模型。 核对采用版原件，将对应方法纳入营销补贴总图的比较。"
       }
     }
   ]

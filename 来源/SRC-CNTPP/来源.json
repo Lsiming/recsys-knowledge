@@ -32,11 +32,12 @@
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
         "notes_sha256": "33eac812d5edbe4d75d46a198944afc74c7b9134075a053d7a7f7b1d0939b016",
         "pages": [
-          "continuous-time-coupon-uplift"
+          "continuous-time-coupon-uplift",
+          "marketing-subsidy"
         ],
-        "reviewed_on": "2026-11-28",
+        "reviewed_on": "2026-12-07",
         "review_method": "agent-self-review",
-        "review_note": "核对正式版三图、三表、式(1)–(20)及作者版附录A和B.2–B.7，复算积分窗口和特征比值，核对GMM归一化、GRL的两个梯度方向、表2例外及真实数据边界。技术证据与读者路径由当前 Agent 自查。"
+        "review_note": "核对正式版三图、三表、式(1)–(20)及作者版附录A和B.2–B.7，复算积分窗口和特征比值，核对GMM归一化、GRL的两个梯度方向、表2例外及真实数据边界。技术证据与读者路径由当前 Agent 自查。 核对采用版原件，将对应方法纳入营销补贴总图的比较。"
       }
     }
   ]

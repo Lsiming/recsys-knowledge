@@ -29,11 +29,12 @@
         "pages": [
           "continuous-coupon-dose-response",
           "coupon-uplift-evaluation",
+          "marketing-subsidy",
           "multitreatment-multioutcome-uplift"
         ],
         "reviewed_on": "2026-12-07",
         "review_method": "agent-self-review",
-        "review_note": "复核固定 v3 式 (4)–(20)、图 1–7、表 1–4；保留同一向量前缀与跨剂量前向的区别。补齐与 HMUM 请求权重的对照。15 页既有译本及原文登录下载复验，未运行模型。 2026-12-07：将补贴与推荐论文笔记的 PDF 导航定位到公开目录，以来源 ID 检索该文记录。"
+        "review_note": "复核固定 v3 式 (4)–(20)、图 1–7、表 1–4；保留同一向量前缀与跨剂量前向的区别。补齐与 HMUM 请求权重的对照。15 页既有译本及原文登录下载复验，未运行模型。 2026-12-07：将补贴与推荐论文笔记的 PDF 导航定位到公开目录，以来源 ID 检索该文记录。 核对采用版原件，将对应方法纳入营销补贴总图的比较。"
       }
     }
   ]

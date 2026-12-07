@@ -91,6 +91,8 @@ solutions: [{"name": "方案名称", "idea": "一句话核心机制", "papers": 
 
 已有稳定方法页时，solution 可加 `method: "方法页ID"`；没有就省略，具体解法先写在论文笔记和问题页。问题正文保留问题定义、方法机制与异同、条件/代价、证据限制。自动首页汇总“问题 / 方案 / 核心思路 / 对应论文”；它是导航，深入比较以问题正文为准。模板见 [问题页](文档/模板/问题模块模板.md) 与 [论文笔记](文档/模板/论文笔记模板.md)。
 
+营销补贴总图与 Uplift 模块各保留一对整行的索引标记，分别为 `marketing-topics` 与 `marketing-module` 的 `start`、`end`。运行 `python3 scripts/wiki.py index` 将所有含营销场景的问题（含跨场景复用）及总图直接关联且位于问题目录的概念按模块列入两处。问题正文的二至六级章节提供直达入口，解法与依据由 `solutions[].papers` 生成。新增方法时维护所属问题页；两处标记外的技术说明仍由作者按论文修订。`index --check` 同时验证这两处与全库索引。
+
 ## 来源版本与证据
 
 `register` 登记本地文件并保存不可变快照；外网下载/论文解析由 Agent 完成。`来源.json` 保存 title、kind、state、current、versions；每个版本含 locator、revision、read_scope、retrieved_on、artifacts、fingerprint、integration。fingerprint 覆盖身份、版本、阅读范围与原件路径/哈希；检索日期不参与，以免相同资料每天重复摄入。

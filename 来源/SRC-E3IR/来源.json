@@ -28,11 +28,12 @@
         "notes_sha256": "60b8a695bf30d8fbd4af3be998e8c3f6a3b139a8bf287c2dfb5acf4543a4fca2",
         "pages": [
           "combinatorial-policy-uplift",
-          "continuous-coupon-dose-response"
+          "continuous-coupon-dose-response",
+          "marketing-subsidy"
         ],
-        "reviewed_on": "2026-11-29",
+        "reviewed_on": "2026-12-07",
         "review_method": "agent-self-review",
-        "review_note": "比较 v1/v2 同字节主文件、CombOptNet 与 Zhao 等 EOM。验证响应最大化、零档可选及最小化代理符号，穷举预算算例并核对均匀随机时动作交叉熵与策略价值的差异。求解器实际动作编码、分配训练损失和 Lipschitz 项仍待实现。保留原译本，未运行模型。 补连连续券额的相邻嵌入边界，并核对 §3.2、§4.1 的动作匹配与 EOM。"
+        "review_note": "比较 v1/v2 同字节主文件、CombOptNet 与 Zhao 等 EOM。验证响应最大化、零档可选及最小化代理符号，穷举预算算例并核对均匀随机时动作交叉熵与策略价值的差异。求解器实际动作编码、分配训练损失和 Lipschitz 项仍待实现。保留原译本，未运行模型。 补连连续券额的相邻嵌入边界，并核对 §3.2、§4.1 的动作匹配与 EOM。 核对采用版原件，将对应方法纳入营销补贴总图的比较。"
       }
     }
   ]

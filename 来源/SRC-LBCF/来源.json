@@ -28,11 +28,12 @@
         "notes_sha256": "3ebaa73b7c8e2a6e9e12de3c299205d94373c3eb7885d3c2f8109ce82fc555c2",
         "pages": [
           "combinatorial-policy-uplift",
-          "coupon-uplift-evaluation"
+          "coupon-uplift-evaluation",
+          "marketing-subsidy"
         ],
-        "reviewed_on": "2026-11-26",
+        "reviewed_on": "2026-12-07",
         "review_method": "agent-self-review",
-        "review_note": "复核统一森林增量、DGB 对偶价格与策略分组离线评估，保留折点整数可行性边界。 当前 Agent 核对固定原文与读者路径，译文逐页渲染，未运行模型。"
+        "review_note": "复核统一森林增量、DGB 对偶价格与策略分组离线评估，保留折点整数可行性边界。 当前 Agent 核对固定原文与读者路径，译文逐页渲染，未运行模型。 核对采用版原件，将对应方法纳入营销补贴总图的比较。"
       }
     }
   ]

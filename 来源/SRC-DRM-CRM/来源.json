@@ -27,11 +27,12 @@
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
         "notes_sha256": "a25ca0cf90edff1a02343ebf47d0c02e044b891197b058695d05bf4c7c89f0ab",
         "pages": [
-          "coupon-uplift-evaluation"
+          "coupon-uplift-evaluation",
+          "marketing-subsidy"
         ],
-        "reviewed_on": "2026-11-26",
+        "reviewed_on": "2026-12-07",
         "review_method": "agent-self-review",
-        "review_note": "复核聚合提升、倾向加权和与 2020 版的前缀口径区别，保留门控符号疑点。 当前 Agent 核对固定原文与读者路径，译文逐页渲染，未运行模型。"
+        "review_note": "复核聚合提升、倾向加权和与 2020 版的前缀口径区别，保留门控符号疑点。 当前 Agent 核对固定原文与读者路径，译文逐页渲染，未运行模型。 核对采用版原件，将对应方法纳入营销补贴总图的比较。"
       }
     }
   ]

@@ -27,12 +27,13 @@
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
         "notes_sha256": "2764ef876e6d02e0cd7c22e9f9d649d773c1d104ed7a172374be8e4f0ed4e884",
         "pages": [
+          "marketing-subsidy",
           "notification-quota-timing",
           "push-timing-reading-path"
         ],
-        "reviewed_on": "2026-11-25",
+        "reviewed_on": "2026-12-07",
         "review_method": "agent-self-review",
-        "review_note": "固定 v1 正文与附录对照，按同一个候选演算 FP 和 SP 的扣费及用户容量边界，分开核查两组线上 A/B 与离线模拟。核对第 9 页伪代码与第 14 页原图，保留门槛等号、平台预算索引及表 3 排印问题。中文译文 16 页已逐页目视。未运行官方代码。"
+        "review_note": "固定 v1 正文与附录对照，按同一个候选演算 FP 和 SP 的扣费及用户容量边界，分开核查两组线上 A/B 与离线模拟。核对第 9 页伪代码与第 14 页原图，保留门槛等号、平台预算索引及表 3 排印问题。中文译文 16 页已逐页目视。未运行官方代码。 核对采用版原件，将对应方法纳入营销补贴总图的比较。"
       }
     }
   ]

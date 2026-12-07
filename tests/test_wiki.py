@@ -312,6 +312,70 @@ class EvidenceLifecycle(unittest.TestCase):
         self.assertIn("测试方案 A", catalog)
         self.assertEqual(wiki.lint(self.root)[0], [])
 
+    def test_marketing_topics_follow_sections_solutions_and_scene_changes(self):
+        hub = self.make_module_guide("marketing-subsidy")
+        guide = self.make_module_guide("causal-uplift")
+        for path, marker in [(hub, "marketing-topics"), (guide, "marketing-module")]:
+            with path.open("a") as stream:
+                stream.write(f"<!-- {marker}:start -->\n<!-- {marker}:end -->\n手写尾段\n")
+        topic, meta = self.make_problem()
+        self.run_cli("index")
+        self.assertNotIn("mkt-test-problem", hub.read_text())
+        meta["scenes"].append("营销")
+        meta["solutions"][0]["name"] = "组合效果"
+        self.write_problem(topic, meta)
+        with topic.open("a") as stream:
+            stream.write("# 主标题\n## 主标题\n### 组合，怎么选？\n###### 组合，怎么选？\n"
+                         "~~~markdown\n## 排除代码块\n~~~\n    ## 缩进代码\n"
+                         "####NoHeading\n<!-- 注释\n## 隐藏标题\n-->\n"
+                         "<pre>\n## 原样代码\n</pre>\n")
+        self.assertTrue(wiki.index(self.root, check=True))
+        self.run_cli("index")
+        full, compact = hub.read_text(), guide.read_text()
+        for doc in (full, compact):
+            for anchor in ("#主标题-1", "#组合怎么选", "#组合怎么选-1"):
+                self.assertIn("test-problem.md" + anchor, doc)
+            for hidden in ("排除代码块", "缩进代码", "NoHeading", "隐藏标题", "原样代码"):
+                self.assertNotIn(hidden, doc)
+            self.assertTrue(doc.endswith("手写尾段\n"))
+        self.assertIn('<a id="mkt-test-problem"></a>', full)
+        self.assertIn("组合效果 · [Test source]", full)
+        self.assertIn("marketing-subsidy.md#mkt-test-problem", compact)
+        self.assertNotIn("组合效果", wiki.read_page(hub)[1])
+        self.assertEqual(wiki.index(self.root, check=True), [])
+        self.run_cli("index")
+        self.assertEqual(hub.read_text(), full)
+        topic.write_text(topic.read_text().replace("组合，怎么选？", "替换章节"))
+        self.assertTrue(wiki.index(self.root, check=True))
+        self.run_cli("index")
+        self.assertNotIn("#组合怎么选", hub.read_text())
+        self.assertIn("#替换章节-1", guide.read_text())
+        self.run_cli("register", "--id", "SRC-SECOND", "--title", "新依据", "--kind", "paper",
+                     "--locator", "https://example.org/second", "--revision", "v1", "--read-scope", "test",
+                     "--file", str(self.source))
+        meta["sources"]["SRC-SECOND"] = wiki.records(self.root)["SRC-SECOND"]["current"]
+        meta["solutions"].append({"name": "新增方法", "idea": "多份原文", "papers": ["SRC-TEST", "SRC-SECOND"]})
+        self.write_problem(topic, meta)
+        self.assertTrue(wiki.index(self.root, check=True))
+        self.run_cli("index")
+        method = next(line for line in hub.read_text().splitlines() if "新增方法" in line)
+        self.assertIn("SRC-TEST/阅读笔记.md", method)
+        self.assertIn("SRC-SECOND/阅读笔记.md", method)
+
+    def test_bad_navigation_markers_fail_before_any_write(self):
+        hub = self.make_module_guide("marketing-subsidy")
+        raw = hub.read_text()
+        start = "<!-- marketing-topics:start -->\n"
+        end = "<!-- marketing-topics:end -->\n"
+        for suffix in ("", start, end + start, start + start + end, start + "## 手写章节\n" + end,
+                       "```\n" + start + end + "```"):
+            with self.subTest(suffix=suffix):
+                hub.write_text(raw + suffix)
+                with self.assertRaisesRegex(ValueError, "索引边界"):
+                    wiki.index(self.root)
+                self.assertEqual(hub.read_text(), raw + suffix)
+                self.assertFalse((self.root / "知识库/知识地图.md").exists())
+
     def test_duplicate_module_home_is_reported(self):
         self.make_module_guide()
         self.make_module_guide("another-guide")

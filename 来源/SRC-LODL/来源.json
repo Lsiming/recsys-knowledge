@@ -27,11 +27,12 @@
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
         "notes_sha256": "eae909698c8d83d6658fb7ae804e38e85775e22160a28766ede869d4b0b95855",
         "pages": [
-          "decision-focused-budget-learning"
+          "decision-focused-budget-learning",
+          "marketing-subsidy"
         ],
-        "reviewed_on": "2026-11-26",
+        "reviewed_on": "2026-12-07",
         "review_method": "agent-self-review",
-        "review_note": "复核探针、局部损失权重和计算摊销，在同一算例比较与在线法的区别。 当前 Agent 核对固定原文与读者路径，译文逐页渲染，未运行模型。"
+        "review_note": "复核探针、局部损失权重和计算摊销，在同一算例比较与在线法的区别。 当前 Agent 核对固定原文与读者路径，译文逐页渲染，未运行模型。 核对采用版原件，将对应方法纳入营销补贴总图的比较。"
       }
     }
   ]

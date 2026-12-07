@@ -22,11 +22,12 @@
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
         "notes_sha256": "1b058f2ef52e2256465c1a5396b371e3c65e460ef8eec00e115aae93898f6583",
         "pages": [
+          "marketing-subsidy",
           "new-customer-ltv-zero-and-tail"
         ],
-        "reviewed_on": "2026-11-29",
+        "reviewed_on": "2026-12-07",
         "review_method": "agent-self-review",
-        "review_note": "对照期刊扫描逐项核对正文、编号公式和三表，重算表 1–2 并披露印刷值差异，核实式 (21) 的零点质量和首购后统计口径。自查例子的读者路径与 Markov Chain、ZILN 的比较边界。"
+        "review_note": "对照期刊扫描逐项核对正文、编号公式和三表，重算表 1–2 并披露印刷值差异，核实式 (21) 的零点质量和首购后统计口径。自查例子的读者路径与 Markov Chain、ZILN 的比较边界。 核对采用版原件，将对应方法纳入营销补贴总图的比较。"
       }
     }
   ]

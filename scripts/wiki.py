@@ -4,9 +4,12 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import html
 import json
+import os
 import re
 import sys
+import unicodedata
 from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -127,7 +130,12 @@ def read_page(path):
             names.add(name)
     elif "solutions" in meta:
         raise ValueError(f"{path}: solutions 只用于 problem 页")
-    return meta, "\n".join(lines[end + 1:])
+    body = "\n".join(lines[end + 1:])
+    marker = MARKETING_BLOCKS.get(meta["id"])
+    if marker:
+        start, finish = navigation_block(body, marker)
+        body = body[:start] + body[finish:]
+    return meta, body
 
 
 def pages(root):
@@ -274,6 +282,156 @@ def scene_navigation(root, problems, maps):
     return lines
 
 
+MARKETING_BLOCKS = {"marketing-subsidy": "marketing-topics", "causal-uplift": "marketing-module"}
+
+
+def markdown_lines(text):
+    """Yield Markdown lines, excluding fenced code, raw text blocks and comments."""
+    fence = None
+    raw_end = None
+    comment = False
+    for line in text.splitlines():
+        if raw_end:
+            if raw_end.search(line):
+                raw_end = None
+            yield ""
+            continue
+        delimiter = re.match(r"^ {0,3}(`{3,}|~{3,})(.*)$", line)
+        if fence:
+            if delimiter and not delimiter[2].strip() and delimiter[1].startswith(fence):
+                fence = None
+            yield ""
+            continue
+        if not comment and delimiter and not (delimiter[1][0] == "`" and "`" in delimiter[2]):
+            fence = delimiter[1]
+            yield ""
+            continue
+        raw = re.match(r"^ {0,3}<(pre|script|style|textarea)(?:[ >]|$)", line, re.IGNORECASE)
+        if not comment and raw:
+            closing = re.compile(rf"</{raw[1]}>", re.IGNORECASE)
+            if not closing.search(line):
+                raw_end = closing
+            yield ""
+            continue
+        if comment:
+            before, closed, line = line.partition("-->")
+            comment = not closed
+        # Keep standalone navigation delimiters visible for validation.
+        if not re.fullmatch(r"<!-- marketing-(topics|module):(start|end) -->", line):
+            line = re.sub(r"<!--.*?-->", "", line)
+            if "<!--" in line:
+                line = line.partition("<!--")[0]
+                comment = True
+        yield line
+
+
+def navigation_block(text, marker):
+    start, end = [f"<!-- {marker}:{edge} -->" for edge in ("start", "end")]
+    pattern = rf"^{re.escape(start)}\n(.*?)^{re.escape(end)}(?=\n|\Z)"
+    match = re.search(pattern, text, flags=re.MULTILINE | re.DOTALL)
+    markers = [line for line in markdown_lines(text) if line in {start, end}]
+    if text.count(f"<!-- {marker}:") != 2 or markers != [start, end] or not match:
+        raise ValueError(f"索引边界缺失、重复或顺序错误：{marker}")
+    # Generated entries never contain Markdown headings. A misplaced delimiter
+    # must not swallow a hand-written section on the next index run.
+    if re.search(r"^ {0,3}#{1,6}(?:[ \t]|$)", match[1], re.MULTILINE):
+        raise ValueError(f"索引边界跨入正文章节：{marker}")
+    return match.span(1)
+
+
+def topic_headings(body):
+    headings, occupied = [], set()
+    previous = ""
+    for line in markdown_lines(body):
+        atx = re.match(r"^ {0,3}(#{1,6})(?:[ \t]+(.*)|$)", line)
+        if atx:
+            level = len(atx[1])
+            title = re.sub(r"[ \t]+#+[ \t]*$", "", atx[2] or "").strip()
+        elif previous and re.fullmatch(r" {0,3}(=+|-+)\s*", line):
+            level = 1 if line.lstrip().startswith("=") else 2
+            title = previous
+        else:
+            previous = (line.strip() if not re.match(r"^(?: {4}|\t| {0,3}(?:[<>#|]|[-+*] |\d+[.)] ))", line)
+                        else "")
+            continue
+        previous = ""
+        # Repository headings use ordinary inline text, with occasional code,
+        # emphasis or links. GitHub generates anchors from the visible text.
+        title = re.sub(r"!?\[([^\]]*)\]\([^)]*\)", r"\1", title)
+        title = re.sub(r"<[^>]*>|`+|\*+", "", html.unescape(title))
+        title = re.sub(r"(?<!\w)(_+)(.+?)\1(?!\w)", r"\2", title)
+        base = "".join(c for c in title.lower() if c in " -_" or unicodedata.category(c)[0] in "LM"
+                       or unicodedata.category(c) in {"Nd", "Nl", "Pc"}).replace(" ", "-")
+        slug, suffix = base, 0
+        while slug in occupied:
+            suffix += 1
+            slug = f"{base}-{suffix}"
+        occupied.add(slug)
+        if level > 1 and title and slug:
+            headings.append((title, slug))
+    return headings
+
+
+def marketing_navigation(root, all_pages, registry):
+    hub = all_pages.get("marketing-subsidy")
+    if hub is None:
+        return {}
+    groups = {}
+    for pid, (path, meta, body) in all_pages.items():
+        if meta["type"] == "problem" and "营销" in meta["scenes"]:
+            module = meta["module"]
+        elif (meta["type"] == "concept" and path.parent == root / "知识库/问题"
+              and pid in hub[1]["related"]):
+            module = "相关概念"
+        else:
+            continue
+        groups.setdefault(module, []).append((path, meta, topic_headings(body)))
+
+    results = {}
+    for guide_id, marker in MARKETING_BLOCKS.items():
+        if guide_id not in all_pages:
+            continue
+        guide = all_pages[guide_id][0]
+        def link_path(target):
+            return Path(os.path.relpath(target, guide.parent)).as_posix()
+
+        compact = guide_id == "causal-uplift"
+        lines = []
+        for module, topics in sorted(groups.items()):
+            lines.extend([f"**{table_text(module)}**", ""])
+            for path, meta, headings in topics:
+                dest = link_path(path)
+                entry_id = "mkt-" + meta["id"]
+                title_link = f"[{table_text(meta['title'])}]({dest})"
+                sections = " · ".join(f"[{table_text(title)}]({dest}#{slug})" for title, slug in headings)
+                if compact:
+                    entry = link_path(hub[0]) + "#" + entry_id
+                    lines.append(f"- {title_link} · [总图条目]({entry})" + (" — " + sections if sections else ""))
+                    continue
+                lines.extend([f'<a id="{entry_id}"></a>', "", f"{title_link} — {meta['summary']}", "",
+                              "<details>", "<summary>小节与论文依据</summary>", ""])
+                if sections:
+                    lines.extend([sections, ""])
+                for solution in meta.get("solutions", []):
+                    refs = []
+                    for sid in solution["papers"]:
+                        note = link_path(root / "来源" / sid / "阅读笔记.md")
+                        paper_title = registry[sid]["title"] if sid in registry else sid
+                        refs.append(f"[{table_text(paper_title)}]({note})")
+                    lines.append(f"- {table_text(solution['name'])} · " + "、".join(refs))
+                if meta["type"] == "concept":
+                    for sid in meta["sources"]:
+                        note = link_path(root / "来源" / sid / "阅读笔记.md")
+                        lines.append(f"- [{table_text(registry[sid]['title'])}]({note})")
+                lines.extend(["", "</details>", ""])
+            if compact:
+                lines.append("")
+        raw = guide.read_text(encoding="utf-8")
+        start, end = navigation_block(raw, marker)
+        results[guide] = raw[:start] + "\n" + "\n".join(lines) + "\n" + raw[end:]
+    return results
+
+
 def generated(root):
     all_pages, registry = pages(root), records(root)
     wiki = ["# 知识地图", "", "<!-- 由 python3 scripts/wiki.py index 生成，请维护知识页元数据。 -->", "",
@@ -337,7 +495,8 @@ def generated(root):
         if backrefs:
             source.append("  相关知识：" + "、".join(backrefs))
     source.append("")
-    return {root / "知识库/知识地图.md": "\n".join(wiki), root / "来源/来源目录.md": "\n".join(source)}
+    return {root / "知识库/知识地图.md": "\n".join(wiki), root / "来源/来源目录.md": "\n".join(source),
+            **marketing_navigation(root, all_pages, registry)}
 
 
 def index(root, check=False):

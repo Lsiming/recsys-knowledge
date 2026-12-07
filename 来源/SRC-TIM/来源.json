@@ -33,14 +33,15 @@
         "notes_sha256": "50798dcf8ab3a7f0f341103441d03f958235f2606c2a0a6f572003ca24d8260d",
         "pages": [
           "exploration-longterm",
+          "marketing-subsidy",
           "notification-quota-timing",
           "paper-candidates",
           "push-offer-contact",
           "push-timing-reading-path"
         ],
-        "reviewed_on": "2026-11-24",
+        "reviewed_on": "2026-12-07",
         "review_method": "agent-self-review",
-        "review_note": "复核 TAU、固定配额正则系数与概率边界，检索分批和 Push 路线、配额问题、优惠场景和候选书目；快手表 3 仅据特定线上对照，复验既有 PDF。 当前 Agent 自查；未运行作者代码或复现实验。"
+        "review_note": "复核 TAU、固定配额正则系数与概率边界，检索分批和 Push 路线、配额问题、优惠场景和候选书目；快手表 3 仅据特定线上对照，复验既有 PDF。 当前 Agent 自查；未运行作者代码或复现实验。 核对采用版原件，将对应方法纳入营销补贴总图的比较。"
       }
     }
   ]

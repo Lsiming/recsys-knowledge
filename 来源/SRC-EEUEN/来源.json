@@ -22,11 +22,12 @@
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
         "notes_sha256": "a8e8bf98edee60e13656bd63927a41803b36abd22ecbebfceb602c1cb2dc66bc",
         "pages": [
+          "marketing-subsidy",
           "overlapping-online-experiments"
         ],
-        "reviewed_on": "2026-11-25",
+        "reviewed_on": "2026-12-07",
         "review_method": "agent-self-review",
-        "review_note": "固定匿名作者稿 §III–V 及图1–3、表I–VI与作者代码对照。阐明随机指派、单向接触与未曝光排除条件、实际分数，以及核销分解的差异。"
+        "review_note": "固定匿名作者稿 §III–V 及图1–3、表I–VI与作者代码对照。阐明随机指派、单向接触与未曝光排除条件、实际分数，以及核销分解的差异。 核对采用版原件，将对应方法纳入营销补贴总图的比较。"
       }
     }
   ]

@@ -22,12 +22,14 @@
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
         "notes_sha256": "4e8ec77c6267ee20e1de4f1359bb1527f912fd32523bd90ffde4de8f5af4a178",
         "pages": [
+          "causal-uplift",
           "combinatorial-policy-uplift",
+          "marketing-subsidy",
           "multitreatment-multioutcome-uplift"
         ],
-        "reviewed_on": "2026-11-26",
+        "reviewed_on": "2026-12-07",
         "review_method": "agent-self-review",
-        "review_note": "保留对单类训练、组合遮罩及 MCMV-AUCC 的核对；复核新问题页的联合动作解释，区分多维同发与互斥奖励类型。"
+        "review_note": "保留对单类训练、组合遮罩及 MCMV-AUCC 的核对；复核新问题页的联合动作解释，区分多维同发与互斥奖励类型。 核对采用版原件，将对应方法纳入营销补贴总图的比较。 Uplift 模块同步区分跨品类折扣、连续方案和整套策略。"
       }
     }
   ]

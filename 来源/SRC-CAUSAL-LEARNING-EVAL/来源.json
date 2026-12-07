@@ -22,11 +22,12 @@
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
         "notes_sha256": "2582d525673f0604fdb3710639dae9cfe625434324aa2e5f07850fd8a85d6196",
         "pages": [
-          "coupon-uplift-evaluation"
+          "coupon-uplift-evaluation",
+          "marketing-subsidy"
         ],
-        "reviewed_on": "2026-11-25",
+        "reviewed_on": "2026-12-07",
         "review_method": "agent-self-review",
-        "review_note": "对照固定 v1 表 I 及式 (4)–(10)，将 PEHE、ATE、Qini、分桶校准和冻结策略价值连到各自的真值与随机设计。复核评估模块与组合券入口。"
+        "review_note": "对照固定 v1 表 I 及式 (4)–(10)，将 PEHE、ATE、Qini、分桶校准和冻结策略价值连到各自的真值与随机设计。复核评估模块与组合券入口。 核对采用版原件，将对应方法纳入营销补贴总图的比较。"
       }
     }
   ]

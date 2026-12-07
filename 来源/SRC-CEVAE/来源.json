@@ -27,11 +27,12 @@
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
         "notes_sha256": "e8c8f87b615daebe8d43f6d73da526228f8cbea5dfb73167460d7c7c8025de9a",
         "pages": [
+          "marketing-subsidy",
           "observational-coupon-uplift"
         ],
-        "reviewed_on": "2026-11-27",
+        "reviewed_on": "2026-12-07",
         "review_method": "agent-self-review",
-        "review_note": "核对图 1–4、定理 1、式 (1)–(11)、表 1–2 与附录 A。区分事实辅助抽样与干预固定处理，逐页验收 LuaLaTeX 译本。"
+        "review_note": "核对图 1–4、定理 1、式 (1)–(11)、表 1–2 与附录 A。区分事实辅助抽样与干预固定处理，逐页验收 LuaLaTeX 译本。 核对采用版原件，将对应方法纳入营销补贴总图的比较。"
       }
     }
   ]

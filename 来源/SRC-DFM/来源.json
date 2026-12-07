@@ -24,11 +24,12 @@
         "pages": [
           "data-labels",
           "delayed-conversion-censoring",
+          "marketing-subsidy",
           "post-click-cvr-estimation"
         ],
-        "reviewed_on": "2026-11-22",
+        "reviewed_on": "2026-12-07",
         "review_method": "agent-self-review",
-        "review_note": "本轮知识正文与读者路径自查。复核转化标签成熟、点击样本口径与全曝光监督的区别。"
+        "review_note": "本轮知识正文与读者路径自查。复核转化标签成熟、点击样本口径与全曝光监督的区别。 核对采用版原件，将对应方法纳入营销补贴总图的比较。"
       }
     }
   ]

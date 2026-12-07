@@ -27,11 +27,12 @@
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
         "notes_sha256": "63dbadcabd62ffba38fd846871c3a6df1ae76159ba68335c8ae72aa7bd207de3",
         "pages": [
+          "marketing-subsidy",
           "observational-coupon-uplift"
         ],
-        "reviewed_on": "2026-11-25",
+        "reviewed_on": "2026-12-07",
         "review_method": "agent-self-review",
-        "review_note": "复核 v6 伪效应的方向、权重及小处理臂的速率条件，和 POUL、共享双头及券档方法比较其训练监督。中文译本逐页目视。"
+        "review_note": "复核 v6 伪效应的方向、权重及小处理臂的速率条件，和 POUL、共享双头及券档方法比较其训练监督。中文译本逐页目视。 核对采用版原件，将对应方法纳入营销补贴总图的比较。"
       }
     }
   ]
