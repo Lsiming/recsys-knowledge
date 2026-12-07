@@ -27,11 +27,12 @@
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
         "notes_sha256": "3dd31b8c82a66f80ec42da63f30cdc782b908fc314d8b5ff2daf6de83a986a71",
         "pages": [
+          "marketing-subsidy",
           "new-customer-ltv-zero-and-tail"
         ],
-        "reviewed_on": "2026-11-28",
+        "reviewed_on": "2026-12-07",
         "review_method": "agent-self-review",
-        "review_note": "核对 v1 正文与图表，复算零值、对数参数和原尺度均值，追查 A/B 曲线图注与十分位 MAPE 求和差异。将预测目标和补贴增量的适用条件合并到知识页。当前 Agent 自查，未运行模型。"
+        "review_note": "核对 v1 正文与图表，复算零值、对数参数和原尺度均值，追查 A/B 曲线图注与十分位 MAPE 求和差异。将预测目标和补贴增量的适用条件合并到知识页。当前 Agent 自查，未运行模型。 KB-026 复核，新增知识入口为「营销补贴：从因果增量到预算决策」。"
       }
     }
   ]

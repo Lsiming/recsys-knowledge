@@ -27,11 +27,12 @@
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
         "notes_sha256": "1a1a625ad1579357283b8758e9bc7ebda2db687d7541b4c773bc008914071a93",
         "pages": [
-          "longitudinal-coupon-uplift"
+          "longitudinal-coupon-uplift",
+          "marketing-subsidy"
         ],
-        "reviewed_on": "2026-11-28",
+        "reviewed_on": "2026-12-07",
         "review_method": "agent-self-review",
-        "review_note": "核对正文图1–2、表1–4、式(1)–(23)、附录A、C、E–F、I–L。复算CDC损失、核对反向KL方向及不均衡先验，按两期发券走查掩码、滞后动作、事实监督和模型回填。技术证据与读者路径由当前 Agent 自查。"
+        "review_note": "核对正文图1–2、表1–4、式(1)–(23)、附录A、C、E–F、I–L。复算CDC损失、核对反向KL方向及不均衡先验，按两期发券走查掩码、滞后动作、事实监督和模型回填。技术证据与读者路径由当前 Agent 自查。 KB-026 复核，新增知识入口为「营销补贴：从因果增量到预算决策」。"
       }
     }
   ]

@@ -25,13 +25,14 @@
       "retrieved_on": "2026-11-28",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "2267b3aa880ab7347b8aadfacd1ced605629d0183de5ee736aa65ae2cc4a9fe5",
+        "notes_sha256": "04a5385934dee778bc7ca7ad84317f7e8c4ae8437b254728ddd3cafbea3a4ead",
         "pages": [
-          "longitudinal-coupon-uplift"
+          "longitudinal-coupon-uplift",
+          "marketing-subsidy"
         ],
-        "reviewed_on": "2026-11-28",
+        "reviewed_on": "2026-12-07",
         "review_method": "agent-self-review",
-        "review_note": "核对正式版式(1)–(5)、图1–4、表1及官方附录B–C，并以CRN固定版图2、附录E核对两种解码递推的区别；保留原文报告差异。两轮由当前 Agent 自查。"
+        "review_note": "核对正式版式(1)–(5)、图1–4、表1及官方附录B–C，并以CRN固定版图2、附录E核对两种解码递推的区别；保留原文报告差异。两轮由当前 Agent 自查。 KB-026 复核，新增知识入口为「营销补贴：从因果增量到预算决策」，校正论文证据定位。"
       }
     }
   ]

@@ -25,13 +25,13 @@
       "retrieved_on": "2026-11-25",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "25b66269d84066b1d0a73f2188d243faf0c0de8fcff9740d0c2a5241f9d9e9a9",
+        "notes_sha256": "79881e7bd53a15adacbcaf1061c4b74d1272ea0dd30ca0f62515e1815be945a3",
         "pages": [
           "observational-coupon-uplift"
         ],
-        "reviewed_on": "2026-11-25",
+        "reviewed_on": "2026-12-07",
         "review_method": "agent-self-review",
-        "review_note": "复核 v2 的扰动导数暨 ATE 影响函数，核对 ACIC 的 101 个入选模拟数据集、表 2–3 统计及附录切分歧义。译注保留原文差异。"
+        "review_note": "复核 v2 的扰动导数暨 ATE 影响函数，核对 ACIC 的 101 个入选模拟数据集、表 2–3 统计及附录切分歧义。译注保留原文差异。 KB-026 复核，补充原笔记到问题比较的直接导航。"
       }
     }
   ]

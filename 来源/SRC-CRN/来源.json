@@ -27,11 +27,12 @@
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
         "notes_sha256": "97c920ee1580d77ffcf01fff4e360740569350d14fc51a65b179c79b388ac120",
         "pages": [
-          "longitudinal-coupon-uplift"
+          "longitudinal-coupon-uplift",
+          "marketing-subsidy"
         ],
-        "reviewed_on": "2026-11-28",
+        "reviewed_on": "2026-12-07",
         "review_method": "agent-self-review",
-        "review_note": "复核固定会议稿图1–5、式(1)–(7)、表1、附录B–E及L–M，区分动作头梯度、结果头输入、理论分布平衡与反事实充分性，复算算例与关键时距数字。两轮由当前 Agent 自查。"
+        "review_note": "复核固定会议稿图1–5、式(1)–(7)、表1、附录B–E及L–M，区分动作头梯度、结果头输入、理论分布平衡与反事实充分性，复算算例与关键时距数字。两轮由当前 Agent 自查。 KB-026 复核，新增知识入口为「营销补贴：从因果增量到预算决策」。"
       }
     }
   ]

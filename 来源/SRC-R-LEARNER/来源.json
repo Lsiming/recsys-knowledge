@@ -22,11 +22,12 @@
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
         "notes_sha256": "a56582021097fad6443bf7a44dc876dcdb0b2d9fe9ea090aa95793e77dddb1ec",
         "pages": [
+          "marketing-subsidy",
           "residualized-treatment-effects"
         ],
-        "reviewed_on": "2026-11-26",
+        "reviewed_on": "2026-12-07",
         "review_method": "agent-self-review",
-        "review_note": "核对 v4 式 (1)–(4)、定理 3 及预言机模拟；回填折外残差、平方权重与异质效应目标，和 DML、MT-DML 对照。未运行模型。"
+        "review_note": "核对 v4 式 (1)–(4)、定理 3 及预言机模拟；回填折外残差、平方权重与异质效应目标，和 DML、MT-DML 对照。未运行模型。 KB-026 复核，新增知识入口为「营销补贴：从因果增量到预算决策」。"
       }
     }
   ]

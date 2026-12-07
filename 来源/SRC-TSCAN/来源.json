@@ -25,15 +25,15 @@
       "retrieved_on": "2026-11-28",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "9cc4b9eccb5b79143451e881d4af1e4415b5f31f7b922f09f3a0391ef8c32ed0",
+        "notes_sha256": "56219f0dc6e33f8f75a78675dffa9cd8911d6d2df88928ef4a3dbd21f1f9923f",
         "pages": [
           "continuous-coupon-dose-response",
           "coupon-uplift-evaluation",
           "multitreatment-multioutcome-uplift"
         ],
-        "reviewed_on": "2026-12-06",
+        "reviewed_on": "2026-12-07",
         "review_method": "agent-self-review",
-        "review_note": "复核固定 v3 式 (4)–(20)、图 1–7、表 1–4；保留同一向量前缀与跨剂量前向的区别。补齐与 HMUM 请求权重的对照。15 页既有译本及原文登录下载复验，未运行模型。"
+        "review_note": "复核固定 v3 式 (4)–(20)、图 1–7、表 1–4；保留同一向量前缀与跨剂量前向的区别。补齐与 HMUM 请求权重的对照。15 页既有译本及原文登录下载复验，未运行模型。 2026-12-07：将补贴与推荐论文笔记的 PDF 导航定位到公开目录，以来源 ID 检索该文记录。"
       }
     }
   ]

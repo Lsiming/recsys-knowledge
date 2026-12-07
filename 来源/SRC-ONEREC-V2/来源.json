@@ -30,7 +30,7 @@
       "retrieved_on": "2026-10-30",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "2a9631fb56bb37d32542d9569f8acfd48ec2eb202a85c0fa62eb1b9545fe130d",
+        "notes_sha256": "b5ec54493f907402b8696bdad80fdd10e2bb586443a0b2dd2255bbd213120add",
         "pages": [
           "generative-output-evaluation",
           "generative-preference-alignment",
@@ -39,11 +39,12 @@
           "preranking-cascade",
           "serving-efficiency",
           "target-decoding-compute",
-          "training-alignment"
+          "training-alignment",
+          "user-relative-watch-time"
         ],
-        "reviewed_on": "2026-11-18",
+        "reviewed_on": "2026-12-07",
         "review_method": "agent-self-review",
-        "review_note": "固定v4原文28页回查；三SID监督、历史梯度、KV共享、GBPO和cache-off边界及全部直接引用页复核；整篇4段原图预览、两轮当前Agent自查。24页旧译文沿用既有验收和备份哈希；未运行模型或独立审查。"
+        "review_note": "固定v4原文28页回查；三SID监督、历史梯度、KV共享、GBPO和cache-off边界及全部直接引用页复核；整篇4段原图预览、两轮当前Agent自查。24页旧译文沿用既有验收和备份哈希；未运行模型或独立审查。 KB-026 复核，新增知识入口为「观看时长怎样变成用户内排序信号」，补充原笔记到问题比较的直接导航。"
       }
     }
   ]

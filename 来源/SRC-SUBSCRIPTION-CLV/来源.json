@@ -22,11 +22,13 @@
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
         "notes_sha256": "9227ddd831c981bc326f4aa302ba6ad81e008253c79c3d421f591abb11d746b1",
         "pages": [
+          "causal-uplift",
+          "marketing-subsidy",
           "new-customer-ltv-zero-and-tail"
         ],
-        "reviewed_on": "2026-11-29",
+        "reviewed_on": "2026-12-07",
         "review_method": "agent-self-review",
-        "review_note": "核对固定 ACM 版图 1、2、5、式 (2.7)–(2.9)、§2.3 与 §3.3。复核 LTV 问题、补贴策略评估、营销清单、营销总图、因果模块和 Markov CLV。对齐自然回流、活动增量与政策转移，未复现模拟或定价实验。"
+        "review_note": "核对固定 ACM 版图 1、2、5、式 (2.7)–(2.9)、§2.3 与 §3.3。复核 LTV 问题、补贴策略评估、营销清单、营销总图、因果模块和 Markov CLV。对齐自然回流、活动增量与政策转移，未复现模拟或定价实验。 KB-026 复核，新增知识入口为「营销补贴：从因果增量到预算决策」「因果推断与 Uplift 预估」。"
       }
     }
   ]

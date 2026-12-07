@@ -30,7 +30,7 @@
       "retrieved_on": "2026-11-18",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "c87e451627240904e8c97177f538a40a69608c7d5094dbec4ae98d4920a79fd8",
+        "notes_sha256": "51a433a491134fab0b73759f71c2fa82a4f99e15c80f6a4d53bda602ace48c4a",
         "pages": [
           "generative-preference-alignment",
           "hybrid-generative-dense-retrieval",
@@ -40,9 +40,9 @@
           "target-conditioned-interest-evolution",
           "user-sequence"
         ],
-        "reviewed_on": "2026-11-18",
+        "reviewed_on": "2026-12-07",
         "review_method": "agent-self-review",
-        "review_note": "固定v2正文及附录、32页原文已读；记忆/两级码/潜重建/监督梯度/RLRF/Target-Attention/成本与数值矛盾均核对；全部绑定页复核。整篇7段5张原图、技术证据与读者路径两轮自查；新27页中文PDF逐页目视、结构/像素/字体/动作及原译真实认证下载通过；未运行模型或独立审查。"
+        "review_note": "固定v2正文及附录、32页原文已读；记忆/两级码/潜重建/监督梯度/RLRF/Target-Attention/成本与数值矛盾均核对；全部绑定页复核。整篇7段5张原图、技术证据与读者路径两轮自查；新27页中文PDF逐页目视、结构/像素/字体/动作及原译真实认证下载通过；未运行模型或独立审查。 KB-026 复核，补充原笔记到问题比较的直接导航。"
       }
     }
   ]

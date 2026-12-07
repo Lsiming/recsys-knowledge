@@ -30,11 +30,12 @@
           "combinatorial-policy-uplift",
           "continuous-coupon-dose-response",
           "coupon-outcome-distribution",
+          "marketing-subsidy",
           "multitreatment-multioutcome-uplift"
         ],
-        "reviewed_on": "2026-12-01",
+        "reviewed_on": "2026-12-07",
         "review_method": "agent-self-review",
-        "review_note": "复核采用版 §2.4–2.5 与既有分档和分位正文。增补 LightGBM 4.6.0 的单标签三系数适配、勒让德归一化、稀疏档曲率、森林和单调约束比较。合成模型验证逐树累加和多档读出，数值核对正则导数和单调条件。实际用信率效果待业务数据检验。"
+        "review_note": "复核采用版 §2.4–2.5 与既有分档和分位正文。增补 LightGBM 4.6.0 的单标签三系数适配、勒让德归一化、稀疏档曲率、森林和单调约束比较。合成模型验证逐树累加和多档读出，数值核对正则导数和单调条件。实际用信率效果待业务数据检验。 KB-026 复核，新增知识入口为「营销补贴：从因果增量到预算决策」。"
       }
     }
   ]

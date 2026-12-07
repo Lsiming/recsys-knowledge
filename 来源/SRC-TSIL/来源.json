@@ -20,18 +20,19 @@
       "retrieved_on": "2026-11-24",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "5fa793d9fa4ac7c60108f508f353063ddb395129c225928e114e93c882cfd108",
+        "notes_sha256": "8d1b9ebb4a3c077d91e7c75b0aa1af980f9f7032053f908c8f94227afdaf7f10",
         "pages": [
           "causal-uplift",
           "coupon-outcome-distribution",
+          "marketing-subsidy",
           "notification-send-or-wait",
           "push-frequency-activity-uplift",
           "push-offer-contact",
           "push-timing-reading-path"
         ],
-        "reviewed_on": "2026-11-26",
+        "reviewed_on": "2026-12-07",
         "review_method": "agent-self-review",
-        "review_note": "复核两端点和中间部分的混合期望，在分臂金额问题对照零点质量与条件分位；端点定义和原评估沿用已有范围。"
+        "review_note": "复核两端点和中间部分的混合期望，在分臂金额问题对照零点质量与条件分位；端点定义和原评估沿用已有范围。 KB-026 复核，新增知识入口为「营销补贴：从因果增量到预算决策」，补充原笔记到问题比较的直接导航。"
       }
     }
   ]

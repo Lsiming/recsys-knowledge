@@ -27,6 +27,7 @@
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
         "notes_sha256": "6ae65af9d7cac8cb8e6c77347fda871bc6a997d7392e0669ac29d52510406f01",
         "pages": [
+          "classic-reading-path",
           "generation-decoding",
           "generative-recommendation",
           "interaction-vector-denoising",
@@ -36,9 +37,9 @@
           "semantic-code-retrieval",
           "slate-prefix-dependence"
         ],
-        "reviewed_on": "2026-11-18",
+        "reviewed_on": "2026-12-07",
         "review_method": "agent-self-review",
-        "review_note": "固定v3回查；内容量化/消歧、监督梯度、冷启动与搜索边界和所有直接引用页复核；整篇4段原图预览、技术证据及读者路径两轮当前Agent自查。沿用14页旧译文验收/下载哈希，本轮未逐页重验；未运行模型或独立审查。"
+        "review_note": "固定v3回查；内容量化/消歧、监督梯度、冷启动与搜索边界和所有直接引用页复核；整篇4段原图预览、技术证据及读者路径两轮当前Agent自查。沿用14页旧译文验收/下载哈希，本轮未逐页重验；未运行模型或独立审查。 KB-026 复核，新增知识入口为「从经典论文开始：模块起点与第一轮主线」。"
       }
     }
   ]

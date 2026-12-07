@@ -32,12 +32,13 @@
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
         "notes_sha256": "a56f8b79ba5d12dd1cccd49bdd559547796af08b85f4402e1cacff80d00500dc",
         "pages": [
+          "paper-candidates",
           "search-relevance",
           "search-systems"
         ],
-        "reviewed_on": "2026-11-24",
+        "reviewed_on": "2026-12-07",
         "review_method": "agent-self-review",
-        "review_note": "固定 v4 对照图 1–2、式 (6)/(9)、表 1–8、附录 A.1–A.3。复核规则教师数据、标签位置、难度筛选、CumPT、评估口径与图文联系，保留原稿阈值差异及 GMV 下降。两轮当前 Agent 自查，未运行模型。"
+        "review_note": "固定 v4 对照图 1–2、式 (6)/(9)、表 1–8、附录 A.1–A.3。复核规则教师数据、标签位置、难度筛选、CumPT、评估口径与图文联系，保留原稿阈值差异及 GMV 下降。两轮当前 Agent 自查，未运行模型。 KB-026 复核，新增知识入口为「候选论文：从问题反查阅读入口」。"
       }
     }
   ]

@@ -57,11 +57,13 @@
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
         "notes_sha256": "1cb154cadd65da6d741e7b9705dd92a75f1e7721e869b299a3020d9ca4e12bd8",
         "pages": [
+          "causal-uplift",
+          "marketing-subsidy",
           "post-click-cvr-estimation"
         ],
-        "reviewed_on": "2026-11-26",
+        "reviewed_on": "2026-12-07",
         "review_method": "agent-self-review",
-        "review_note": "对照固定 v1 式 (1)–(16)、图 2、4–6、表 3–5 和 MT-LIFT 固定 README；复核 ESMM 的概率空间、DESCN 的指派联合事件、EFIN 的处理交互及多任务入口。发券算例对齐分母与概率差，限制点击者的解释并记录 v2 公告；无复现实验。"
+        "review_note": "对照固定 v1 式 (1)–(16)、图 2、4–6、表 3–5 和 MT-LIFT 固定 README；复核 ESMM 的概率空间、DESCN 的指派联合事件、EFIN 的处理交互及多任务入口。发券算例对齐分母与概率差，限制点击者的解释并记录 v2 公告；无复现实验。 KB-026 复核，新增知识入口为「营销补贴：从因果增量到预算决策」「因果推断与 Uplift 预估」。"
       }
     }
   ]

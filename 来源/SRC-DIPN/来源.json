@@ -29,11 +29,12 @@
         "pages": [
           "combinatorial-policy-uplift",
           "continuous-coupon-dose-response",
-          "history-conditioned-pricing"
+          "history-conditioned-pricing",
+          "marketing-subsidy"
         ],
-        "reviewed_on": "2026-11-26",
+        "reviewed_on": "2026-12-07",
         "review_method": "agent-self-review",
-        "review_note": "核对 v1 的 logit 与概率相邻增量、两阶段训练、形状正则、预算影子价格和花呗 A/B 条件。保留 LP／整数约束、零分母和表格口径疑点，与 TG-DIPricingNets 的销量尺度对齐。完成技术证据及读者路径自查，未运行模型。"
+        "review_note": "核对 v1 的 logit 与概率相邻增量、两阶段训练、形状正则、预算影子价格和花呗 A/B 条件。保留 LP／整数约束、零分母和表格口径疑点，与 TG-DIPricingNets 的销量尺度对齐。完成技术证据及读者路径自查，未运行模型。 KB-026 复核，新增知识入口为「营销补贴：从因果增量到预算决策」。"
       }
     }
   ]

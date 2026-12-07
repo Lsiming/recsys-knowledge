@@ -22,11 +22,12 @@
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
         "notes_sha256": "65a732b34d7e4692e2d0d5cb0d3b25a42adfec7ccd5aa3791f8933deec8d6ab0",
         "pages": [
-          "agent-driven-rd-iteration"
+          "agent-driven-rd-iteration",
+          "reranking-slate"
         ],
-        "reviewed_on": "2026-11-30",
+        "reviewed_on": "2026-12-07",
         "review_method": "agent-self-review",
-        "review_note": "复核式 (1)–(6)、四类授权动作、上线四关、复测分母、A/B 与十轮过程口径；比较 AgentX 的代码探索范围和 SR-Agent 的策略脚本。"
+        "review_note": "复核式 (1)–(6)、四类授权动作、上线四关、复测分母、A/B 与十轮过程口径；比较 AgentX 的代码探索范围和 SR-Agent 的策略脚本。 KB-026 复核，新增知识入口为「重排、列表与约束」。"
       }
     }
   ]

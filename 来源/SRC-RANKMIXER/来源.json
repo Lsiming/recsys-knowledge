@@ -33,11 +33,12 @@
         "notes_sha256": "3d1469ff51f420b14e89bdf7208bb97a24a03bd36030738c8e502c8db8777468",
         "pages": [
           "ranking-interaction",
+          "serving-efficiency",
           "sparse-feature-interactions"
         ],
-        "reviewed_on": "2026-12-04",
+        "reviewed_on": "2026-12-07",
         "review_method": "agent-self-review",
-        "review_note": "复核 v3 §3.3.2 与 §4.4 表 3，补充同预算拼接 MLP 比较及固定总隐藏宽度推导，精排模块入口与来源证据保持一致。"
+        "review_note": "复核 v3 §3.3.2 与 §4.4 表 3，补充同预算拼接 MLP 比较及固定总隐藏宽度推导，精排模块入口与来源证据保持一致。 KB-026 复核，新增知识入口为「在线服务、更新与计算效率」。"
       }
     }
   ]

@@ -25,14 +25,15 @@
       "retrieved_on": "2026-11-26",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "56cdc015f013601f3f8583839cbf6e9687152ee3c281858ca8f57e3ef490e1d7",
+        "notes_sha256": "dc2b5487fc1e29f17f87c56a4572fbc4ae6351d5b7ec5eb38c44d456916b4025",
         "pages": [
           "coupon-outcome-distribution",
-          "coupon-uplift-evaluation"
+          "coupon-uplift-evaluation",
+          "marketing-subsidy"
         ],
-        "reviewed_on": "2026-11-26",
+        "reviewed_on": "2026-12-07",
         "review_method": "agent-self-review",
-        "review_note": "回核付费概率与正额均值、两臂排序监督和 LIFT@2，保留误差类型与对数适用边界。 当前 Agent 核对固定原文与读者路径，译文逐页渲染，未运行模型。"
+        "review_note": "回核付费概率与正额均值、两臂排序监督和 LIFT@2，保留误差类型与对数适用边界。 当前 Agent 核对固定原文与读者路径，译文逐页渲染，未运行模型。 KB-026 复核，新增知识入口为「营销补贴：从因果增量到预算决策」。 复查 v2 §4.1 与 §4.4 式 (20)，按随机指派选择事实臂，区分零额对照样本的零权重与共享分母的梯度。"
       }
     }
   ]

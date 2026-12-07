@@ -27,11 +27,12 @@
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
         "notes_sha256": "74c2f5d89c18eb36316bcbd1d2f03bbdb09bb9d910eb8939afe53d21080deecc",
         "pages": [
+          "marketing-subsidy",
           "multitreatment-multioutcome-uplift"
         ],
-        "reviewed_on": "2026-12-06",
+        "reviewed_on": "2026-12-07",
         "review_method": "agent-self-review",
-        "review_note": "复核固定 v2 式 (3)–(11)、图 1–3、表 1–4 及附录 A.2–A.3，保留数据口径未决。新增日级效应和请求权重与 TSCAN 上下文效应的对照，8 页既有译本及原文登录下载复验。未运行模型。"
+        "review_note": "复核固定 v2 式 (3)–(11)、图 1–3、表 1–4 及附录 A.2–A.3，保留数据口径未决。新增日级效应和请求权重与 TSCAN 上下文效应的对照，8 页既有译本及原文登录下载复验。未运行模型。 KB-026 复核，新增知识入口为「营销补贴：从因果增量到预算决策」。"
       }
     }
   ]

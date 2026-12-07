@@ -29,11 +29,12 @@
         "pages": [
           "combinatorial-policy-uplift",
           "coupon-uplift-evaluation",
-          "decision-focused-budget-learning"
+          "decision-focused-budget-learning",
+          "marketing-subsidy"
         ],
-        "reviewed_on": "2026-11-26",
+        "reviewed_on": "2026-12-07",
         "review_method": "agent-self-review",
-        "review_note": "复核固定价格下事实回报梯度和多档策略价值，保留价格网格与整数解的边界。 当前 Agent 核对固定原文与读者路径，译文逐页渲染，未运行模型。"
+        "review_note": "复核固定价格下事实回报梯度和多档策略价值，保留价格网格与整数解的边界。 当前 Agent 核对固定原文与读者路径，译文逐页渲染，未运行模型。 KB-026 复核，新增知识入口为「营销补贴：从因果增量到预算决策」。"
       }
     }
   ]

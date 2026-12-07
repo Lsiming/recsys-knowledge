@@ -35,13 +35,14 @@
       "retrieved_on": "2026-11-26",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "71ce07c8dd67fee01de5880032a7d1b29e65ce8ed25c24f8babfc88a824765a8",
+        "notes_sha256": "4833608e55462f979d8f205b10807b1e83528dd36f382cf69961772cff74d0dc",
         "pages": [
-          "coupon-outcome-distribution"
+          "coupon-outcome-distribution",
+          "marketing-subsidy"
         ],
-        "reviewed_on": "2026-11-26",
+        "reviewed_on": "2026-12-07",
         "review_method": "agent-self-review",
-        "review_note": "核对 LSE 正式版式 (1)–(8)、原图和实验，分清均值、边际分位和个体差值分布；保留表 2 及分位损失的印式问题，未运行模型。"
+        "review_note": "核对 LSE 正式版式 (1)–(8)、原图和实验，分清均值、边际分位和个体差值分布；保留表 2 及分位损失的印式问题，未运行模型。 KB-026 复核，新增知识入口为「营销补贴：从因果增量到预算决策」，校正作者稿 §4.2 推理式与 §5 缩放式的证据定位。"
       }
     }
   ]

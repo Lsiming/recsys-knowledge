@@ -25,13 +25,13 @@
       "retrieved_on": "2026-12-06",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "d2dc2f616b2120e62f72e526611ccc24321febf0a8ec6a36a55816dd8760234c",
+        "notes_sha256": "033e7f2fe31c51877e323e5c6248df8466bd157a3ab27bd3fd5ae037991b36e8",
         "pages": [
           "user-relative-watch-time"
         ],
-        "reviewed_on": "2026-12-06",
+        "reviewed_on": "2026-12-07",
         "review_method": "agent-self-review",
-        "review_note": "固定 v2 技术和阅读路径自查。核对式 (1)–(17)、图 1–2、表 1–4；区分严格百分位、条件期望、有限池权重与绝对值校准。两图嵌入，6 页正文译本逐页目视，原译登录下载完整校验。表 2–4 与摘要口径待作者澄清，未运行模型。"
+        "review_note": "固定 v2 技术和阅读路径自查。核对式 (1)–(17)、图 1–2、表 1–4；区分严格百分位、条件期望、有限池权重与绝对值校准。两图嵌入，6 页正文译本逐页目视，原译登录下载完整校验。表 2–4 与摘要口径待作者澄清，未运行模型。 2026-12-07：将补贴与推荐论文笔记的 PDF 导航定位到公开目录，以来源 ID 检索该文记录。"
       }
     }
   ]

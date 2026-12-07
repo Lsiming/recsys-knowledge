@@ -27,11 +27,12 @@
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
         "notes_sha256": "630f103ab63833d9f09471049a09eb2389ecb54049f7b6557b55aa8f485b436d",
         "pages": [
-          "decision-focused-budget-learning"
+          "decision-focused-budget-learning",
+          "marketing-subsidy"
         ],
-        "reviewed_on": "2026-11-26",
+        "reviewed_on": "2026-12-07",
         "review_method": "agent-self-review",
-        "review_note": "复核完整成本向量、扰动求解次梯度、Fisher 一致性与二分类指示笔误。 当前 Agent 核对固定原文与读者路径，译文逐页渲染，未运行模型。"
+        "review_note": "复核完整成本向量、扰动求解次梯度、Fisher 一致性与二分类指示笔误。 当前 Agent 核对固定原文与读者路径，译文逐页渲染，未运行模型。 KB-026 复核，新增知识入口为「营销补贴：从因果增量到预算决策」。"
       }
     }
   ]

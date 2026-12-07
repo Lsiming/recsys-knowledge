@@ -32,13 +32,14 @@
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
         "notes_sha256": "87b0bc8efa9223e94f729c42eab2313c1e30eddb4bb3fd68e8129d38de2d977e",
         "pages": [
+          "paper-candidates",
           "prefix-query-generation",
           "search-query-suggestion",
           "search-systems"
         ],
-        "reviewed_on": "2026-11-24",
+        "reviewed_on": "2026-12-07",
         "review_method": "agent-self-review",
-        "review_note": "据固定 v3 核对城市候选、式 2–3、算法 1–2、图表 1–6 与附录 C/G；技术证据与读者路径两轮当前 Agent 自查，补充 OneSug 同接口对照及指标边界；伪代码分歧留审核台，未运行模型。"
+        "review_note": "据固定 v3 核对城市候选、式 2–3、算法 1–2、图表 1–6 与附录 C/G；技术证据与读者路径两轮当前 Agent 自查，补充 OneSug 同接口对照及指标边界；伪代码分歧留审核台，未运行模型。 KB-026 复核，新增知识入口为「候选论文：从问题反查阅读入口」。"
       }
     }
   ]

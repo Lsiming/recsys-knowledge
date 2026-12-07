@@ -25,14 +25,14 @@
       "retrieved_on": "2026-11-28",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "3a8be22fc7fb9e098a36d23b6afe37b483008cf62d3211412bd9b04d4245fb2e",
+        "notes_sha256": "3638d985e8e7b20a2e685ce685f19cc271fadb4f3c9db063abc63e879e7645e9",
         "pages": [
           "coupon-uplift-evaluation",
           "observational-coupon-uplift"
         ],
-        "reviewed_on": "2026-11-28",
+        "reviewed_on": "2026-12-07",
         "review_method": "agent-self-review",
-        "review_note": "回查 v1 图 1–5、式 (1)–(18)、命题 1、表 1–4、附录 C.3–5 和公开提交 b9c91b0 的训练及评估路径，核对实际 PDF 页码。区分同臂同组聚合、跨臂事实复用、两动作教师差和排序及幅度。用低清播放记录贯穿训练聚合、注意力和预测，未运行模型。"
+        "review_note": "回查 v1 图 1–5、式 (1)–(18)、命题 1、表 1–4、附录 C.3–5 和公开提交 b9c91b0 的训练及评估路径，核对实际 PDF 页码。区分同臂同组聚合、跨臂事实复用、两动作教师差和排序及幅度。用低清播放记录贯穿训练聚合、注意力和预测，未运行模型。 2026-12-07：将补贴与推荐论文笔记的 PDF 导航定位到公开目录，以来源 ID 检索该文记录。"
       }
     }
   ]

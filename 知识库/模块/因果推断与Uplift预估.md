@@ -3,11 +3,11 @@ id: "causal-uplift"
 title: "因果推断与 Uplift 预估"
 type: "map"
 status: "reviewed"
-updated: "2026-12-06"
+updated: "2026-12-07"
 summary: "比较干预与样本、响应头、动作表示、效应监督和策略验证，定位可独立消融的 Uplift 建模模块"
 aliases: ["因果推断/uplift预估", "uplift预估", "Uplift Modeling", "CATE", "增益模型", "异质性干预效应", "营销因果模型", "Uplift 建模模块", "Uplift 小迭代", "Uplift 模块消融"]
-sources: {"SRC-DER-CFR": "410d90cbabd12b63742c81ca4d0abaf66dc6abba9c53cfc177c6a33c615dfb51", "SRC-POUL": "d139f7272f351bf9fe6e3e11e402f45c7a492d461b0d84aa607de7123635e2d6", "SRC-TAQFORMER": "4e554c9d861bf8e2cce70ff4659761f93c20fa9dbad55c2754d17829861c9794", "SRC-TG-DIPN": "195fa6867e616170135cfe7ab8ccaaef214d7a8b3b6515ef70f0274eba66b86f", "SRC-TSIL": "40312e0e4785536c1e1f37dd1c65e2db4354fcb35b9f952f7448e468938afcdc", "SRC-CANNIUPLIFT": "ca3fc4f098f34044e2234ff9c9089bc554640032326c7db0e05718dbdeb3f13e", "SRC-MIM-DRCFR": "a3669536b785f468d61aaa1f8fe813497234da17c368d65aa780be6778c4c90e", "SRC-BUOPLR": "fa6680dcf6913775fa8b223091fc72a8a468aaf1449275b00e5631c09e43393a"}
-related: ["push-frequency-activity-uplift", "observational-coupon-uplift", "marketing-subsidy", "combinatorial-policy-uplift", "orthogonal-score-cate-error", "history-conditioned-pricing", "evaluation-bias", "data-labels", "exploration-longterm", "multitask-objectives", "cross-seller-subsidy-uplift", "coupon-uplift-evaluation", "coupon-outcome-distribution", "residualized-treatment-effects", "multitreatment-multioutcome-uplift", "continuous-coupon-dose-response", "decision-focused-budget-learning", "longitudinal-coupon-uplift"]
+sources: {"SRC-DER-CFR": "410d90cbabd12b63742c81ca4d0abaf66dc6abba9c53cfc177c6a33c615dfb51", "SRC-POUL": "d139f7272f351bf9fe6e3e11e402f45c7a492d461b0d84aa607de7123635e2d6", "SRC-TAQFORMER": "4e554c9d861bf8e2cce70ff4659761f93c20fa9dbad55c2754d17829861c9794", "SRC-TG-DIPN": "195fa6867e616170135cfe7ab8ccaaef214d7a8b3b6515ef70f0274eba66b86f", "SRC-TSIL": "40312e0e4785536c1e1f37dd1c65e2db4354fcb35b9f952f7448e468938afcdc", "SRC-CANNIUPLIFT": "ca3fc4f098f34044e2234ff9c9089bc554640032326c7db0e05718dbdeb3f13e", "SRC-MIM-DRCFR": "a3669536b785f468d61aaa1f8fe813497234da17c368d65aa780be6778c4c90e", "SRC-BUOPLR": "fa6680dcf6913775fa8b223091fc72a8a468aaf1449275b00e5631c09e43393a", "SRC-ECUP": "9526f0f926b4bb9b2ea0ec26c2af475800da76a1244cffbcf3954ef9c04ac73c", "SRC-SUBSCRIPTION-CLV": "46abc9899d2a261b2f9fc42a02906b4b6a82a1b7bc8ba340b2916750e092ab29"}
+related: ["new-customer-ltv-zero-and-tail", "push-frequency-activity-uplift", "observational-coupon-uplift", "marketing-subsidy", "combinatorial-policy-uplift", "orthogonal-score-cate-error", "history-conditioned-pricing", "evaluation-bias", "data-labels", "exploration-longterm", "multitask-objectives", "cross-seller-subsidy-uplift", "coupon-uplift-evaluation", "coupon-outcome-distribution", "residualized-treatment-effects", "multitreatment-multioutcome-uplift", "continuous-coupon-dose-response", "decision-focused-budget-learning", "longitudinal-coupon-uplift"]
 module: "因果推断与 Uplift 预估"
 ---
 # 因果推断与 Uplift 预估
@@ -21,6 +21,8 @@ Uplift 预估关心同类用户接受不同干预时，结果的期望差异。�
 [历史发券日志如何估计补贴增量](../问题/历史发券日志如何估计补贴增量.md)从非随机指派切入。DeR-CFR 将处理前特征分为工具、混杂与调整表征，交替更新结果网络和逐样本权重，用两个结果头估计固定券相对不发券的增量。MIM-DRCFR 共享三路编码的底层，对结果专用表征做跨臂平衡，并用互信息约束输出因素的依赖。 [DeR-CFR](../../来源/SRC-DER-CFR/阅读笔记.md) · [MIM-DRCFR](../../来源/SRC-MIM-DRCFR/阅读笔记.md)
 
 [连续券额响应](../问题/连续券额怎样估计并约束响应曲线.md)区分逐人选档和目标人群平均曲线，比较分段剂量头、变系数和单调保证，再把响应接到预算选档。
+
+客户价值模型可以提供发券前的价值特征，也可以给续订、退订等后续状态估值。识别优惠增量时，还需要同一目标人群在不同动作下的比较。例如订阅者退订后仍可能回流，不能把保住一次续订的价值直接记成该用户全部剩余收入。[客户价值与自然回流](../问题/新客价值怎样预测零值和长尾金额.md#退订后会回流时留住一次值多少钱) · [订阅估值原文 §2–3](https://doi.org/10.1145/3485447.3512058)
 
 ## 先定义比较，再选择模型
 
@@ -46,7 +48,7 @@ $t_0$ 可以是不发券，也可以是当前策略；换了对照就换了问�
 |---|---|---|
 | 指派、触发与结果口径 | 区分随机放行、实际展示、领取、核销。两组的全量窗口结果回答指派效果，共同触发人群的规则须在两臂复算，且适用人群须独立于本次处理 | 保留未触发行和随机概率。分开统计指派率、共同触发率与实际曝光率。需要从曝光率分解指派增量时，核对 EEUEN 使用的对照无曝光和未曝光无直接指派效应等条件。 [分配与曝光](../问题/线上实验怎样复用流量并识别真实增量.md#触发与曝光应该从两组都能复算) |
 | 倾向、匹配与平衡 | 旧策略让高意向用户更容易拿券。用处理前共同原因调整，并明确哪些人或档位存在可比样本 | 分层或卡尺匹配、加入关键协变量距离、按臂采样或 Perfect Match 的批内反臂近邻。若用 CFR 的 MMD 或 Wasserstein 平衡、DeR-CFR 的混杂权重、MIM-DRCFR 的因素分解，分别看已测字段的平衡、权重尾部和保留人群。修剪后对应新的目标人群。 [历史发券与匹配](../问题/历史发券日志如何估计补贴增量.md#倾向匹配怎样把很多变量压成一项) · [表征平衡](../问题/历史发券日志如何估计补贴增量.md#应该让两组在哪些特征上可比) |
-| 跨数据源与稀疏场景 | 观察日志多、随机流量少，或场景 ID 把同一臂的标签切碎 | 固定随机测试集，比 RCT 单训与 OBS 预训练后只调输出头、LoRA 或门控融合。也可从 OBS 借入同档近邻的真实标签，再看来源占比和动作覆盖。场景标签稀疏时，可按事实响应学习分组，只在同一处理内聚合标签，查看组数变化后的两臂覆盖与分场景误差。 [TaQFormer 的数据适配](../问题/组合营销策略如何共享结构并估计因果增量.md#obs预训练和rct适配的差异) · [UMLC 与样本融合](../问题/历史发券日志如何估计补贴增量.md#业务场景很多时哪些记录可以共享标签) |
+| 跨数据源与稀疏场景 | 观察日志多、随机流量少，或场景 ID 把同一臂的标签切碎 | 在训练与验证数据上比较 RCT 单训、OBS 预训练后只调输出头，以及 TaQFormer 联合训练 LoRA、新 RCT 预测分支和融合门的方案。冻结所选方案后再用独立随机测试集评估。也可从 OBS 借入同档近邻的真实标签，再看来源占比和动作覆盖。场景标签稀疏时，可按事实响应学习分组，只在同一处理内聚合标签，查看组数变化后的两臂覆盖与分场景误差。 [TaQFormer 的数据适配](../问题/组合营销策略如何共享结构并估计因果增量.md#obs预训练和rct适配的差异) · [UMLC 与样本融合](../问题/历史发券日志如何估计补贴增量.md#业务场景很多时哪些记录可以共享标签) |
 
 ### 响应头、动作表示与结果形态
 
@@ -55,7 +57,7 @@ $t_0$ 可以是不发券，也可以是当前策略；换了对照就换了问�
 | 分臂结果头与共享对照 | S-Learner 让各臂共用模型，T-Learner 保留各臂独立形状，TARNet 共享用户编码并只监督事实臂。共享自然响应头再接各臂增量，可以让小臂借同一对照下的信息 | 固定特征和损失，比较分臂、共享底座双头和基线加增量。多动作试逐动作门，多结果试逐结果门。将处理进一步拆成发放与类型时，用固定参考动作或参考混合策略锚定可解释的分量。异质动作可保留不同塔，仅共享对照样本或对齐对照门。分别报各臂、各结果的事实误差及效应校准。 [S/T 与 TARNet](../问题/历史发券日志如何估计补贴增量.md#结果回归怎样利用不同臂的样本) · [M³TN、MTMT、HMUM](../问题/多档营销动作怎样共享并区分多个结果.md) |
 | 动作感知交互与组合表示 | 同一用户对面额、门槛、渠道或时段的响应依赖不同字段。完整组合过多时，可让相关动作共享组件 | 从动作 ID 到描述拼接，再到 EFIN 的券档查询用户字段。能联发时，比较 XTNet 的组合修正、TaQFormer 的坐标查询或 POUL 的场景—动作原子。单独测已见动作和留出的组合。线上全档打分可单独检验用户编码复用和动作批量推理的延迟。 [动作查询和组合](../问题/组合营销策略如何共享结构并估计因果增量.md) |
 | 有序档、连续剂量与形状约束 | 中间档样本稀疏时共享曲线。业务需要保留门槛跳变、连续性或单调性时，分别对读出施加合适结构 | 对比独立档头、OFA 低阶基函数、DRNet 区间头和 VCNet 样条。可只改基阶数、曲率惩罚或非负相邻累加。分别检验稀疏档误差、边界跳变、单调违例和跨档实验差。对核销概率有合理的单调先验时，仍需单独验证 GMV、利润和净增量的形状。 [连续剂量与约束](../问题/连续券额怎样估计并约束响应曲线.md) |
-| 链路、多结果与分布头 | 优惠会同时影响点击、人均消费或付费的尾部。同一个人也可能把消费从一个商家或渠道挪到另一个 | 订单用 ECUP 的全曝光点击且转化头。金额可换为非零概率乘正额均值，或用 DNet 非交叉分位输出尾部。活跃天数堆在两端时可给 0 天和满活跃单独留概率。净增量需要统一窗口的价值、成本及平台总量，跨店时可加平台总量监督，分臂校准后再验证差值。 [ECUP](../问题/点击后转化率估计.md#处理还会改变走到点击这一步的人) · [金额分布](../问题/补贴怎样改变消费金额的分布.md) · [活跃天数](../问题/活跃天数集中在两端时怎样估计推送频次增量.md) · [跨店替代](../问题/跨店替代时怎样估计补贴的平台净增量.md) |
+| 链路、多结果与分布头 | 优惠会同时影响点击、人均消费或付费的尾部。同一个人也可能把消费从一个商家或渠道挪到另一个 | 在点击后才可能下单的链路，ECUP 在各处理臂将点击概率乘以点击后转化概率，用全曝光的联合事件监督乘积。金额可换为非零概率乘正额均值，或用 DNet 非交叉分位输出尾部。活跃天数堆在两端时可给 0 天和满活跃单独留概率。净增量需要统一窗口的价值、成本及平台总量，跨店时可加平台总量监督，分臂校准后再验证差值。 [ECUP](../问题/点击后转化率估计.md#处理还会改变走到点击这一步的人) · [金额分布](../问题/补贴怎样改变消费金额的分布.md) · [活跃天数](../问题/活跃天数集中在两端时怎样估计推送频次增量.md) · [跨店替代](../问题/跨店替代时怎样估计补贴的平台净增量.md) |
 
 ### 效应学习、校准与决策
 
@@ -99,7 +101,7 @@ POUL 的基线包括 T-Learner、Causal Forest、DESCN 和 DRCFR。原文的 DRC
 
 ## 与评估、决策和序贯学习怎样衔接
 
-本模块输出的是干预相对于对照的条件效应。预算分配还需把增量价值与成本接入约束，入口见[营销补贴总图](../总览/营销补贴总图.md#从增量预估走向预算决策)。检验预测是否可信及执行后是否产生收益，复用[评估模块](评估、偏差与因果收益.md)；本文主表就展示了排序更好而幅度误差更大的情况。
+本模块输出的是干预相对于对照的条件效应。预算分配还需把增量价值与成本接入约束，入口见[营销补贴总图](../总览/营销补贴总图.md#从增量预估走向预算决策)。以 POUL 的 Global GMV、策略 1 为例，POUL 与 DRCFR 的 AUUC 分别为 0.826 和 0.660，分桶 MAPE 分别为 1.333 和 0.779。排序改善时，金额幅度仍可偏得更远。策略上线后的实际收益还须单独验证。[POUL v1 表 1，PDF 第 8 页](https://arxiv.org/pdf/2602.19851v1#page=8) · [评估、偏差与因果收益](评估、偏差与因果收益.md)
 
 全局预算与预测器联训时，可沿[决策导向损失](../问题/决策导向损失怎样训练预算分配的预测器.md)比较完整成本向量、缓存可行解和随机营销日志的监督条件。排序和给定实际预算的价值按[同一冻结策略](../问题/怎样验证补贴增量的排序幅度和策略价值.md#排序目标含成本时曲线的横轴也来自实验)验证。
 
