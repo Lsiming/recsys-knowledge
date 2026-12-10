@@ -4147,5 +4147,33 @@
     "reason": "固定 v2 标示 CC BY-NC-ND 4.0。正文中文 PDF 在本地与私有附件库保存。",
     "checked_on": "2026-12-06",
     "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  {
+    "source_id": "SRC-COLA-SUBSIDY",
+    "title": "Optimizing Marketing Subsidies via Counterfactual Learning with Asymmetric Reward Function",
+    "original_url": "https://github.com/zhouchenlin/zhouchenlin.github.io/blob/6763e43d200ba25054accfdac41b6cbfd60addf3/Publications/2026-SIGIR-Optimizing.pdf",
+    "revision": "SIGIR 2026，DOI 10.1145/3805712.3809750，作者仓库固定提交 6763e43d200ba25054accfdac41b6cbfd60addf3 的 11 页 PDF",
+    "status": "published",
+    "reason": "固定作者版 PDF 版权栏和同 DOI 的 Crossref 出版版登记均为 CC BY 4.0。",
+    "checked_on": "2026-12-10",
+    "authors": [
+      "Xiang Li",
+      "Yanghao Xiao",
+      "Chunyuan Zheng",
+      "Qian Zou",
+      "Bing Cheng",
+      "Wei Lin",
+      "Haoxuan Li",
+      "Zhouchen Lin"
+    ],
+    "translator": "recsys-knowledge 贡献者",
+    "evidence_url": "https://github.com/zhouchenlin/zhouchenlin.github.io/blob/6763e43d200ba25054accfdac41b6cbfd60addf3/Publications/2026-SIGIR-Optimizing.pdf",
+    "evidence_sha256": "eae55d7ea03e67f3da53c0c1f15fdb21db223f694762610260e1371467d10802",
+    "license_id": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "scope": "摘要、正文、算法、图表说明和致谢，图内文字与参考文献保留原文",
+    "changes": "中文翻译与单栏重排，保留公式和数据，附译注",
+    "file": "译文/SRC-COLA-SUBSIDY/中文译文.md",
+    "sha256": "ce6221d0b72884a804b03b34de565d34be53fafa6ba67c3d73ccb8386e8595fb"
   }
 ]

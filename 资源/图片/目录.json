@@ -11395,6 +11395,48 @@
       "upstream_figure_sha256": "a095164507f21498cedc8c7f9de54493ebb3227c9637b550927b781be69dbd5f",
       "page": 8,
       "created_on": "2026-12-06"
+    },
+    {
+      "path": "资源/图片/SRC-COLA-SUBSIDY/剂量收益与阈值.png",
+      "sha256": "e46467df8aed7c0ab18a434f54a8ca898a352fbca9bdfce5b9bd476e7366d73e",
+      "kind": "第三方原图",
+      "source_id": "SRC-COLA-SUBSIDY",
+      "source_version": "SIGIR 2026，DOI 10.1145/3805712.3809750，作者仓库固定提交 6763e43d200ba25054accfdac41b6cbfd60addf3 的 11 页 PDF",
+      "basis": "图 1，采用版第 2 页",
+      "credit": "Xiang Li 等",
+      "license": "CC BY 4.0",
+      "modification": "从作者固定 PDF 以 3.6 倍渲染裁剪，左上原点边界 (87, 89, 536, 184) pt，保留全部子图及原标签。",
+      "original_pdf_sha256": "eae55d7ea03e67f3da53c0c1f15fdb21db223f694762610260e1371467d10802",
+      "page": 2,
+      "created_on": "2026-12-10"
+    },
+    {
+      "path": "资源/图片/SRC-COLA-SUBSIDY/预算与总利润和补贴杠杆.png",
+      "sha256": "4b5e05411b4efca80083705d0a4fa3cfc15f9bc99c636f9bd3729cb01a5483a3",
+      "kind": "第三方原图",
+      "source_id": "SRC-COLA-SUBSIDY",
+      "source_version": "SIGIR 2026，DOI 10.1145/3805712.3809750，作者仓库固定提交 6763e43d200ba25054accfdac41b6cbfd60addf3 的 11 页 PDF",
+      "basis": "图 2，采用版第 8 页",
+      "credit": "Xiang Li 等",
+      "license": "CC BY 4.0",
+      "modification": "从作者固定 PDF 以 3.6 倍渲染裁剪，左上原点边界 (53, 90, 297, 319) pt，保留全部子图及原标签。",
+      "original_pdf_sha256": "eae55d7ea03e67f3da53c0c1f15fdb21db223f694762610260e1371467d10802",
+      "page": 8,
+      "created_on": "2026-12-10"
+    },
+    {
+      "path": "资源/图片/SRC-COLA-SUBSIDY/两阶段损失消融.png",
+      "sha256": "879900b58c38886a76a6eb68eb70a51d819574d73f5c34f0fb5c0ac5d7df4af8",
+      "kind": "第三方原图",
+      "source_id": "SRC-COLA-SUBSIDY",
+      "source_version": "SIGIR 2026，DOI 10.1145/3805712.3809750，作者仓库固定提交 6763e43d200ba25054accfdac41b6cbfd60addf3 的 11 页 PDF",
+      "basis": "图 3，采用版第 8 页",
+      "credit": "Xiang Li 等",
+      "license": "CC BY 4.0",
+      "modification": "从作者固定 PDF 以 3.6 倍渲染裁剪，左上原点边界 (317, 90, 560, 283) pt，保留全部子图及原标签。",
+      "original_pdf_sha256": "eae55d7ea03e67f3da53c0c1f15fdb21db223f694762610260e1371467d10802",
+      "page": 8,
+      "created_on": "2026-12-10"
     }
   ]
 }

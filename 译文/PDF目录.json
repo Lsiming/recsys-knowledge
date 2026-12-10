@@ -8113,6 +8113,49 @@
         "pages": 6,
         "verified_download_sha256": "9ebcf0daa38c68479912af1ef1acedc2b05484c1cbc61d5603a282e731d8ad68"
       }
+    },
+    {
+      "source_id": "SRC-COLA-SUBSIDY",
+      "title": "Optimizing Marketing Subsidies via Counterfactual Learning with Asymmetric Reward Function",
+      "original_url": "https://github.com/zhouchenlin/zhouchenlin.github.io/blob/6763e43d200ba25054accfdac41b6cbfd60addf3/Publications/2026-SIGIR-Optimizing.pdf",
+      "revision": "SIGIR 2026，DOI 10.1145/3805712.3809750，作者仓库固定提交 6763e43d200ba25054accfdac41b6cbfd60addf3 的 11 页 PDF",
+      "input_sha256": "f3441565b471c3e1c12eea0489b8989c72b9381dafcb542be2ff0675b205c354",
+      "input_pages": 13,
+      "duplicate_count": 0,
+      "scope": "摘要、正文、算法、图表说明和致谢，图内文字与参考文献保留原文。",
+      "status": "private",
+      "rights": {
+        "decision": "allowed",
+        "checked_on": "2026-12-10",
+        "authors": [
+          "Xiang Li",
+          "Yanghao Xiao",
+          "Chunyuan Zheng",
+          "Qian Zou",
+          "Bing Cheng",
+          "Wei Lin",
+          "Haoxuan Li",
+          "Zhouchen Lin"
+        ],
+        "original_pdf_sha256": "eae55d7ea03e67f3da53c0c1f15fdb21db223f694762610260e1371467d10802",
+        "evidence_url": "https://github.com/zhouchenlin/zhouchenlin.github.io/blob/6763e43d200ba25054accfdac41b6cbfd60addf3/Publications/2026-SIGIR-Optimizing.pdf",
+        "evidence_sha256": "eae55d7ea03e67f3da53c0c1f15fdb21db223f694762610260e1371467d10802",
+        "license_id": "CC-BY-4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "notes": "作者固定 PDF 权利栏与同 DOI 的 Crossref 记录均为 CC BY 4.0。PDF 按私人附件流程保存。"
+      },
+      "reason": "XeLaTeX 单栏重排，13 页逐页目视。采用原文及中文译本均已认证下载并核对完整 SHA-256。",
+      "private_copy": {
+        "repository": "Lsiming/recsys-knowledge-attachments",
+        "visibility": "private",
+        "tag": "private-zh-pdfs-20261210",
+        "translation_version": "20261210.1",
+        "asset_name": "SRC-COLA-SUBSIDY.zh-CN.private.20261210.1.pdf",
+        "sha256": "f3441565b471c3e1c12eea0489b8989c72b9381dafcb542be2ff0675b205c354",
+        "size_bytes": 637168,
+        "pages": 13,
+        "verified_download_sha256": "f3441565b471c3e1c12eea0489b8989c72b9381dafcb542be2ff0675b205c354"
+      }
     }
   ],
   "storage_policy": "private-only",

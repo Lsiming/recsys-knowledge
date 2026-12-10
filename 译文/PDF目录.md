@@ -2,7 +2,7 @@
 
 <!-- 由 python3 scripts/pdf_releases.py index 生成，请维护 PDF目录.json。 -->
 
-截至2026-12-06，盘点211篇中文PDF，211篇已私有备份，其余逐篇记录。公开仓库不再托管PDF；原有9篇公开附件已撤下，许可判断保留。
+截至2026-12-06，盘点212篇中文PDF，212篇已私有备份，其余逐篇记录。公开仓库不再托管PDF；原有9篇公开附件已撤下，许可判断保留。
 
 原文和中文PDF统一由独立私有附件仓库维护，需有权账号登录。公开克隆、Fork与PR不附带这些文件或访问权限。
 
@@ -223,3 +223,4 @@
 | [MLE Agents: Autonomous ML Engineering in Large-scale Recommendation Systems](https://arxiv.org/abs/2611.23910v2) · `SRC-MLE-AGENTS` | 私有，需登录 · 20261130.1 · 17页 | [unverified](https://arxiv.org/abs/2611.23910v2) | 摘要、正文 §1–4、图表说明及可复现性与披露声明为中文，保留图内英文、文献和 NeurIPS 自查清单。；17 页逐页目视，核对式 (1)、4 图 2 表和 12 条参考文献，保留表 1 数字连写译注。原译件均实际认证下载并核对完整 SHA-256。 |
 | [Advancing Model Research in AgentX: Long-Horizon Autonomy for Industrial Recommender Systems](https://arxiv.org/abs/2609.30001v1) · `SRC-AGENTX-MODEL` | 私有，需登录 · 20261130.1 · 32页 | [unverified](https://arxiv.org/abs/2609.30001v1) | 摘要、正文 §1–7、图表标题和表格正文为中文，保留英文图内标签、参考文献及附录 A–C 原文。；32 页逐页目视，核对 6 个正文编号公式、正文 5 图 12 表、35 条引文及 10 页附录原文。原译件均实际认证下载并核对完整 SHA-256。 |
 | [PEARL: Unbiased Percentile Estimation via Contrastive Learning for Industrial-Scale Livestream Recommendation](https://arxiv.org/pdf/2605.21752v2) · `SRC-PEARL` | 私有，需登录 · 20261206.1 · 6页 | [CC-BY-NC-ND-4.0](https://arxiv.org/abs/2605.21752v2) | 题名、摘要、正文 §1–5、图表说明和作者脚注译为中文，公式、图内文字、参考文献及原作者署名与权利栏保留。采用版无实质附录。；译本 6 页已逐页渲染目视，公式和表图与固定原文核对。原译均登录下载并核对完整 SHA-256。 |
+| [Optimizing Marketing Subsidies via Counterfactual Learning with Asymmetric Reward Function](https://github.com/zhouchenlin/zhouchenlin.github.io/blob/6763e43d200ba25054accfdac41b6cbfd60addf3/Publications/2026-SIGIR-Optimizing.pdf) · `SRC-COLA-SUBSIDY` | 私有，需登录 · 20261210.1 · 13页 | [CC-BY-4.0](https://github.com/zhouchenlin/zhouchenlin.github.io/blob/6763e43d200ba25054accfdac41b6cbfd60addf3/Publications/2026-SIGIR-Optimizing.pdf) | 摘要、正文、算法、图表说明和致谢，图内文字与参考文献保留原文。；XeLaTeX 单栏重排，13 页逐页目视。采用原文及中文译本均已认证下载并核对完整 SHA-256。 |

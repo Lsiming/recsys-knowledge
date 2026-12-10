@@ -1,0 +1,34 @@
+{
+  "id": "SRC-COLA-SUBSIDY",
+  "title": "Optimizing Marketing Subsidies via Counterfactual Learning with Asymmetric Reward Function",
+  "kind": "paper",
+  "state": "active",
+  "current": "5cedb66b6bcd48c66aa7518a39cb644e33c3197e9f7b5deb71e27a2433af0d52",
+  "versions": [
+    {
+      "locator": "https://github.com/zhouchenlin/zhouchenlin.github.io/blob/6763e43d200ba25054accfdac41b6cbfd60addf3/Publications/2026-SIGIR-Optimizing.pdf",
+      "revision": "SIGIR 2026，DOI 10.1145/3805712.3809750，作者仓库固定提交 6763e43d200ba25054accfdac41b6cbfd60addf3 的 11 页 PDF",
+      "read_scope": "通读摘要、§1–6、致谢、图1–3、表1–6与算法1，核对参考文献表、版权声明和出版标识。采用作者发布版，未运行作者代码或复现实验。",
+      "artifacts": [
+        {
+          "name": "original.pdf",
+          "sha256": "eae55d7ea03e67f3da53c0c1f15fdb21db223f694762610260e1371467d10802",
+          "snapshot": ".local/sources/SRC-COLA-SUBSIDY/eae55d7ea03e67f3da53c0c1f15fdb21db223f694762610260e1371467d10802/original.pdf"
+        }
+      ],
+      "fingerprint": "5cedb66b6bcd48c66aa7518a39cb644e33c3197e9f7b5deb71e27a2433af0d52",
+      "retrieved_on": "2026-12-10",
+      "integration": {
+        "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
+        "notes_sha256": "7e8c6e33aa11c0531e2e7dfa690c77b452cd29b59ab8bee8980114e7f060181d",
+        "pages": [
+          "continuous-coupon-dose-response",
+          "decision-focused-budget-learning"
+        ],
+        "reviewed_on": "2026-12-10",
+        "review_method": "agent-self-review",
+        "review_note": "逐式对照固定 SIGIR 2026 PDF 核对阈值上下界、带符号残差梯度、非对称损失与贪心边界。复算表 3 日均与正向日数，按表 1 和表 4 保留利润例外。复核营销总图、Uplift 模块、书目、历史发券识别、预算决策与策略评估入口。"
+      }
+    }
+  ]
+}
