@@ -20,14 +20,15 @@
       "retrieved_on": "2026-12-10",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "7e8c6e33aa11c0531e2e7dfa690c77b452cd29b59ab8bee8980114e7f060181d",
+        "notes_sha256": "5e0310d19b813f013f5c8914f9b0107faee6d9ee6777bf6042f2836205918ccc",
         "pages": [
           "continuous-coupon-dose-response",
+          "coupon-uplift-evaluation",
           "decision-focused-budget-learning"
         ],
-        "reviewed_on": "2026-12-10",
+        "reviewed_on": "2026-12-11",
         "review_method": "agent-self-review",
-        "review_note": "逐式对照固定 SIGIR 2026 PDF 核对阈值上下界、带符号残差梯度、非对称损失与贪心边界。复算表 3 日均与正向日数，按表 1 和表 4 保留利润例外。复核营销总图、Uplift 模块、书目、历史发券识别、预算决策与策略评估入口。"
+        "review_note": "延续固定 SIGIR 2026 版逐式核对。按本会话补全核心问题、与 Uplift 的预测目标和训练分配接口、式（3）–（4）的逐行残差梯度及 §5.1.4 的 OR 与 ILR。复核三页来源引用、分配边界和思考入口。保留未核实作者实现、理论证明和未复现的边界。"
       }
     }
   ]
