@@ -20,15 +20,15 @@
       "retrieved_on": "2026-11-25",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "cffaf3438b530041f6fa186574c00adcae9cd530561b06e1e0f196eaa1f1a753",
+        "notes_sha256": "0bebe5da256d0db8ffed920c1c687168d716b79de7ccd2b17cb6a02377aab2cf",
         "pages": [
           "causal-uplift",
           "cross-seller-subsidy-uplift",
           "marketing-subsidy"
         ],
-        "reviewed_on": "2026-11-25",
+        "reviewed_on": "2026-12-14",
         "review_method": "agent-self-review",
-        "review_note": "采用版图1–4、式(5)–(16)、(31)–(33)与工业消融、线上表按页复核，核对全局监督、核销后变量和联合投放边界。"
+        "review_note": "核对采用版图2、§3式(6)–(16)、附录B表4及附录C式(31)–(33)，复算B店单行与用户聚合示例，区分PGA两臂差、RDD训练、对照基线及未披露实现；复核问题页、模块与总图口径。"
       }
     }
   ]
