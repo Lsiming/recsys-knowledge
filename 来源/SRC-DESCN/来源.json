@@ -20,14 +20,14 @@
       "retrieved_on": "2026-11-26",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "e5bee11d051b98ba1bcf52f3677f2c953968f287f46c7df7ed3558580511faed",
+        "notes_sha256": "a8e1c49a200b23d4179d89bca90168b55e02656962a24707f1733ecc218d6a55",
         "pages": [
           "combinatorial-policy-uplift",
           "observational-coupon-uplift"
         ],
-        "reviewed_on": "2026-11-26",
+        "reviewed_on": "2026-12-16",
         "review_method": "agent-self-review",
-        "review_note": "核对 v3 全空间联合目标、交叉 logit、表 2–3 和固定作者实现；更新历史券问题与组合策略的 POUL 基线回链，保留表格冲突。未运行模型。"
+        "review_note": "自查 v3 图 1、式 (3)–(7)、表 2–3 与固定作者训练及评估代码；以四种发券与下单标签组合验证五项损失的反传路径和作例梯度，区分联合事件与交叉事实监督。复查组合策略页中的 POUL 基线引用。未复现训练。"
       }
     }
   ]
