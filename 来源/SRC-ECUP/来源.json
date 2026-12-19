@@ -55,7 +55,7 @@
       "retrieved_on": "2026-11-26",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "96a6cfe0f7a612fb35252e89d84824265b7e733966092a44d57501a723e37f67",
+        "notes_sha256": "2198e7b11f82d016fdc4917d3dc1fe8f6225944d8f4318f0031f00c29f2f6ec4",
         "pages": [
           "causal-uplift",
           "marketing-subsidy",
@@ -63,7 +63,7 @@
         ],
         "reviewed_on": "2026-12-19",
         "review_method": "agent-self-review",
-        "review_note": "核对 ECUP v1 §4.1 式 (5)–(7) 和 PEPNet v3 §2.2 图 3，区分域侧嵌入门、任务分段输出与任务查询。核对营销总图、Uplift 模块和点击后转化页的券档与任务分工，未复现训练。"
+        "review_note": "核对 ECUP v1 §4.1–4.2 和 PEPNet v3 §2.2，对照底层倍率与候选融合、上层任务查询与分段门控。复核营销总图、Uplift 模块和点击后转化页的券档与任务分工，算例仅限当前门控层，未复现训练。"
       }
     }
   ]

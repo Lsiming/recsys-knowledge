@@ -1072,3 +1072,7 @@ P83 中文正文 13 页逐页验收，原译件认证下载验 SHA-256。从 Jan
 ## [2026-12-19] query | ECUP 与 PEPNet 的任务门
 
 对照两篇原文，在 [ECUP 笔记](来源/SRC-ECUP/阅读笔记.md#taegate-和-pepnet-的任务门怎样区分任务)比较 PPNet 按任务拆分门向量与 TAENet 用任务向量查询券档增强表示的差异。
+
+## [2026-12-19] query | EPNet 和 TENet 的底层门控
+
+在 [ECUP 笔记](来源/SRC-ECUP/阅读笔记.md#epnet-缩放原表示tenet-融合两种表示)用同一门值和零坐标对比 EPNet 的逐维缩放与 TENet 的候选表示融合。
