@@ -55,7 +55,7 @@
       "retrieved_on": "2026-11-26",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "7ba4e214ffbe12619182d85b4b95d646403d42ae31b02a5e71ef78af1b737f92",
+        "notes_sha256": "96a6cfe0f7a612fb35252e89d84824265b7e733966092a44d57501a723e37f67",
         "pages": [
           "causal-uplift",
           "marketing-subsidy",
@@ -63,7 +63,7 @@
         ],
         "reviewed_on": "2026-12-19",
         "review_method": "agent-self-review",
-        "review_note": "复核固定 v1 §2、§4 图 4 与式 (2)、(5)–(16)、§5 表 4 及 MT-LIFT README。区分每行一个实际券档、两个任务与推理换档，按式 (8) 推导两头梯度并以中心差分核验。对照营销总图、Uplift 模块和点击后转化页的曝光分母与识别条件，未复现训练。"
+        "review_note": "核对 ECUP v1 §4.1 式 (5)–(7) 和 PEPNet v3 §2.2 图 3，区分域侧嵌入门、任务分段输出与任务查询。核对营销总图、Uplift 模块和点击后转化页的券档与任务分工，未复现训练。"
       }
     }
   ]
