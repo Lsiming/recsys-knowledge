@@ -55,15 +55,16 @@
       "retrieved_on": "2026-11-26",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "2198e7b11f82d016fdc4917d3dc1fe8f6225944d8f4318f0031f00c29f2f6ec4",
+        "notes_sha256": "b2969b575206a45437889814c67cf8998202961ae80ee3f42949fc11f5d75ce4",
         "pages": [
           "causal-uplift",
           "marketing-subsidy",
+          "multidomain-parameter-sharing",
           "post-click-cvr-estimation"
         ],
         "reviewed_on": "2026-12-19",
         "review_method": "agent-self-review",
-        "review_note": "核对 ECUP v1 §4.1–4.2 和 PEPNet v3 §2.2，对照底层倍率与候选融合、上层任务查询与分段门控。复核营销总图、Uplift 模块和点击后转化页的券档与任务分工，算例仅限当前门控层，未复现训练。"
+        "review_note": "按 ECUP v1 图 2、4–6、式 (1)–(16)、表 3–5 与 PEPNet v3 图 3、式 (2)–(9) 复核全曝光乘积监督、S-Learner 换档、双 TAU、任务查询和停梯度。对照营销总图、Uplift 模块、点击后转化与多场景共享两页，区分结构类比、因果识别与消融范围。未复现训练。"
       }
     }
   ]
