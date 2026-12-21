@@ -20,16 +20,16 @@
       "retrieved_on": "2026-10-28",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "5fc3b43a0cfbd90e86707bc053571cd95b5d46baad83725c02fc8f8649d2b8cc",
+        "notes_sha256": "a84a5eb6b81b288daafa2c5ac4f1d62a6b2019b595930d1d6a8ab5f22c02c6f3",
         "pages": [
           "causal-uplift",
           "combinatorial-policy-uplift",
           "history-conditioned-pricing",
           "marketing-subsidy"
         ],
-        "reviewed_on": "2026-12-19",
+        "reviewed_on": "2026-12-21",
         "review_method": "agent-self-review",
-        "review_note": "复核 v1 第 5–6 页图 2、式 (12)–(15) 的冻结路径、逐请求逐动作 logit 融合、辅助监督与停梯度，按表 2 校正 PCOC 比较。核对营销总图、Uplift 模块、组合营销与定价页对候选响应和随机覆盖的表述。中心差分核验示例梯度，未复现训练。"
+        "review_note": "复核 v1 第 4 页图 1(c)、式 (7)–(11) 与第 6 页部署配置，核对采用版 PDF 哈希。补充两层解码器的 QKV、残差状态和最终 LayerNorm，按公开计算图纠正品类间交互发生在联合读出。核对 Uplift 模块、营销总图、定价及组合营销问题页，细化四周自测的计算复用条件，未复现训练。"
       }
     }
   ]
