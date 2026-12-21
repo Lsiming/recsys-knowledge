@@ -20,7 +20,7 @@
       "retrieved_on": "2026-10-28",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "a84a5eb6b81b288daafa2c5ac4f1d62a6b2019b595930d1d6a8ab5f22c02c6f3",
+        "notes_sha256": "c04f38db424ddba4f37f6b808e747f6fd23dbef9f9e7623f5cd65d0722e42bab",
         "pages": [
           "causal-uplift",
           "combinatorial-policy-uplift",
@@ -29,7 +29,7 @@
         ],
         "reviewed_on": "2026-12-21",
         "review_method": "agent-self-review",
-        "review_note": "复核 v1 第 4 页图 1(c)、式 (7)–(11) 与第 6 页部署配置，核对采用版 PDF 哈希。补充两层解码器的 QKV、残差状态和最终 LayerNorm，按公开计算图纠正品类间交互发生在联合读出。核对 Uplift 模块、营销总图、定价及组合营销问题页，细化四周自测的计算复用条件，未复现训练。"
+        "review_note": "复核 v1 图 1(c)、式 (7)–(11) 与 §4.3，保留此前逐层 QKV 和跨品类交互位置纠正，补充按品类档位复用最终解码状态的推导及教学动作表计数。核对营销总图、Uplift 模块、定价和组合营销页的机制与服务边界，未执行模型或延迟测试。"
       }
     }
   ]
