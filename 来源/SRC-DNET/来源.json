@@ -35,14 +35,14 @@
       "retrieved_on": "2026-11-26",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "4833608e55462f979d8f205b10807b1e83528dd36f382cf69961772cff74d0dc",
+        "notes_sha256": "b39ca82788a9c9d35683703ae1e354e076a0358fc4901c26fdb6e9c9f2d64d9c",
         "pages": [
           "coupon-outcome-distribution",
           "marketing-subsidy"
         ],
-        "reviewed_on": "2026-12-07",
+        "reviewed_on": "2026-12-25",
         "review_method": "agent-self-review",
-        "review_note": "核对 LSE 正式版式 (1)–(8)、原图和实验，分清均值、边际分位和个体差值分布；保留表 2 及分位损失的印式问题，未运行模型。 KB-026 复核，新增知识入口为「营销补贴：从因果增量到预算决策」，校正作者稿 §4.2 推理式与 §5 缩放式的证据定位。"
+        "review_note": "核对 LSE 正式版式 (1)–(8)、原图和实验，分清均值、边际分位和个体差值分布；保留表 2 及分位损失的印式问题，未运行模型。 KB-026 复核，新增知识入口为「营销补贴：从因果增量到预算决策」，校正作者稿 §4.2 推理式与 §5 缩放式的证据定位。 复核正式稿图 3–5 与式 (2)–(6)，按 pinball 定义推导券塔位置及间距梯度，以中心差分核验位置梯度和分位平移，复查总图入口及均值校准边界。"
       }
     }
   ]
