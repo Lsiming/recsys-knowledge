@@ -1,0 +1,37 @@
+{
+  "id": "SRC-M-DLRI",
+  "title": "Scalable and Traceable Joint Uplift Modeling for Multi-Lever Online Marketing",
+  "kind": "paper",
+  "state": "active",
+  "current": "e4ffb7ceeaba3d6a222332ee6977a5c8ccb3eaccca8af240c83a171ff70ac4b8",
+  "versions": [
+    {
+      "locator": "https://doi.org/10.1145/3770855.3818477",
+      "revision": "KDD 2026 ACM 正式版 pp.8202–8213",
+      "read_scope": "12 页，摘要、正文 §1–6、图 1–5、表 1–4、附录 A–D 的评估、证明与生成机制。",
+      "artifacts": [
+        {
+          "name": "3770855.3818477.pdf",
+          "sha256": "e5d8b1e2112066c12c68a7e00edf87e82b3e95de89f05421c3aa6053ed7f5411",
+          "snapshot": ".local/sources/SRC-M-DLRI/e5d8b1e2112066c12c68a7e00edf87e82b3e95de89f05421c3aa6053ed7f5411/3770855.3818477.pdf"
+        }
+      ],
+      "fingerprint": "e4ffb7ceeaba3d6a222332ee6977a5c8ccb3eaccca8af240c83a171ff70ac4b8",
+      "retrieved_on": "2026-12-30",
+      "integration": {
+        "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
+        "notes_sha256": "8cf131dda88fcb705c35700101515ff33606be34dc8c09fd00a0df4d943e2093",
+        "pages": [
+          "combinatorial-policy-uplift",
+          "continuous-coupon-dose-response",
+          "coupon-uplift-evaluation",
+          "marketing-subsidy",
+          "observational-coupon-uplift"
+        ],
+        "reviewed_on": "2026-12-30",
+        "review_method": "agent-self-review",
+        "review_note": "复核正式版式 1–22、图 1–5、表 1–4 和附录 A–D，对照 DIPN 与 XTNet 的编码、监督与参照。全库反查及读者路径自查后修正门控边界、指标排序与归因解释，记录零箱与评估网格缺口。"
+      }
+    }
+  ]
+}

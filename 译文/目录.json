@@ -4175,5 +4175,26 @@
     "changes": "中文翻译与单栏重排，保留公式和数据，附译注",
     "file": "译文/SRC-COLA-SUBSIDY/中文译文.md",
     "sha256": "ce6221d0b72884a804b03b34de565d34be53fafa6ba67c3d73ccb8386e8595fb"
+  },
+  {
+    "source_id": "SRC-M-DLRI",
+    "title": "Scalable and Traceable Joint Uplift Modeling for Multi-Lever Online Marketing",
+    "original_url": "https://doi.org/10.1145/3770855.3818477",
+    "revision": "KDD 2026 ACM 正式版 pp.8202–8213",
+    "status": "local-only",
+    "reason": "12 页中文对照版已逐页渲染核对并完成私有认证下载，未另制正式 Markdown。",
+    "checked_on": "2026-12-30",
+    "authors": [
+      "Zhe Wang",
+      "Rui Wang",
+      "Ziyu Guan",
+      "Yaming Yang",
+      "Bin Tong",
+      "Wei Zhao",
+      "Guan Wang"
+    ],
+    "evidence_url": "https://doi.org/10.1145/3770855.3818477",
+    "evidence_sha256": "e5d8b1e2112066c12c68a7e00edf87e82b3e95de89f05421c3aa6053ed7f5411",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
   }
 ]
