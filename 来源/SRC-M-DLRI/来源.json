@@ -20,7 +20,7 @@
       "retrieved_on": "2026-12-30",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "8cf131dda88fcb705c35700101515ff33606be34dc8c09fd00a0df4d943e2093",
+        "notes_sha256": "255b9332fba470d4e660d353ee9f28dfff613c28f4810816643b55cba338ffc2",
         "pages": [
           "combinatorial-policy-uplift",
           "continuous-coupon-dose-response",
@@ -28,9 +28,9 @@
           "marketing-subsidy",
           "observational-coupon-uplift"
         ],
-        "reviewed_on": "2026-12-30",
+        "reviewed_on": "2026-12-31",
         "review_method": "agent-self-review",
-        "review_note": "复核正式版式 1–22、图 1–5、表 1–4 和附录 A–D，对照 DIPN 与 XTNet 的编码、监督与参照。全库反查及读者路径自查后修正门控边界、指标排序与归因解释，记录零箱与评估网格缺口。"
+        "review_note": "复核正文与附录 A–D，保留门控、零箱、评估网格和指标排序边界。按表 1–4、附录 A.1 核对十个基线及原作与多维处理改造区别，复查五个关联页。"
       }
     }
   ]
