@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "repository": "Lsiming/recsys-knowledge",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "inventory_note": "按来源 ID 登记中文 PDF 的范围、许可和备份状态。原文、旧构建和图表不计为独立中文 PDF。",
   "entries": [
     {
@@ -8197,6 +8197,115 @@
         "size_bytes": 1085545,
         "pages": 12,
         "verified_download_sha256": "75e119d93e026c47c79f4a37c1bf24bcac94c6a64507168530365dc72df07217"
+      }
+    },
+    {
+      "source_id": "SRC-MEMENTO",
+      "title": "MEMENTO: Neural Model for Estimating Individual Treatment Effects for Multiple Treatments",
+      "original_url": "https://doi.org/10.1145/3511808.3557125",
+      "revision": "CIKM 2022，Amazon Science 作者公开版",
+      "input_sha256": "ba09efa7e5679d358f24258f6943efe05f3705cd731ee119d53b0a396627fb94",
+      "input_pages": 10,
+      "duplicate_count": 0,
+      "scope": "摘要、正文 §1–5、图表题注和算法中译，保留原页与英文书目。",
+      "status": "private",
+      "rights": {
+        "decision": "not-permitted",
+        "checked_on": "2026-12-31",
+        "authors": [
+          "Abhirup Mondal",
+          "Anirban Majumder",
+          "Vineet Chaoji"
+        ],
+        "evidence_url": "https://doi.org/10.1145/3511808.3557125",
+        "evidence_sha256": "b76fd0c3f1000a399249a8f8b7c04e68475f26468a2f3a1b58203338fed65999",
+        "original_pdf_sha256": "b76fd0c3f1000a399249a8f8b7c04e68475f26468a2f3a1b58203338fed65999",
+        "notes": "ACM 个人学习许可未授予公开全文翻译分发权。"
+      },
+      "reason": "原译件均认证下载核验 SHA-256，译文逐页渲染检查。",
+      "private_copy": {
+        "repository": "Lsiming/recsys-knowledge-attachments",
+        "visibility": "private",
+        "tag": "private-zh-pdfs-20261231",
+        "translation_version": "20261231.1",
+        "asset_name": "SRC-MEMENTO.zh-CN.private.20261231.1.pdf",
+        "sha256": "ba09efa7e5679d358f24258f6943efe05f3705cd731ee119d53b0a396627fb94",
+        "size_bytes": 2417329,
+        "pages": 10,
+        "verified_download_sha256": "ba09efa7e5679d358f24258f6943efe05f3705cd731ee119d53b0a396627fb94"
+      }
+    },
+    {
+      "source_id": "SRC-FLEXTENET",
+      "title": "On Inductive Biases for Heterogeneous Treatment Effect Estimation",
+      "original_url": "https://arxiv.org/abs/2106.03765v2",
+      "revision": "arXiv:2106.03765v2 (2021-10-25)，NeurIPS 2021",
+      "input_sha256": "5368b47cc526ed3ed9a25d7e7ed3a543e4b1f8042a3dd6a6d88ee4710d7117ea",
+      "input_pages": 24,
+      "duplicate_count": 0,
+      "scope": "摘要、正文 §1–6、图表题注、脚注、致谢中译，书目与附录保持英文。",
+      "status": "private",
+      "rights": {
+        "decision": "not-permitted",
+        "checked_on": "2026-12-31",
+        "authors": [
+          "Alicia Curth",
+          "Mihaela van der Schaar"
+        ],
+        "evidence_url": "https://arxiv.org/abs/2106.03765v2",
+        "evidence_sha256": "66d633f0ae4d131082e4463887b22099494e661d0440472c28a8aef6e0c655a8",
+        "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+        "original_pdf_sha256": "66d633f0ae4d131082e4463887b22099494e661d0440472c28a8aef6e0c655a8",
+        "notes": "arXiv 非独占分发许可未授予公众全文翻译分发权。"
+      },
+      "reason": "原译件均认证下载核验 SHA-256，译文逐页渲染检查。",
+      "private_copy": {
+        "repository": "Lsiming/recsys-knowledge-attachments",
+        "visibility": "private",
+        "tag": "private-zh-pdfs-20261231",
+        "translation_version": "20261231.1",
+        "asset_name": "SRC-FLEXTENET.zh-CN.private.20261231.1.pdf",
+        "sha256": "5368b47cc526ed3ed9a25d7e7ed3a543e4b1f8042a3dd6a6d88ee4710d7117ea",
+        "size_bytes": 5870531,
+        "pages": 24,
+        "verified_download_sha256": "5368b47cc526ed3ed9a25d7e7ed3a543e4b1f8042a3dd6a6d88ee4710d7117ea"
+      }
+    },
+    {
+      "source_id": "SRC-HYDRANET",
+      "title": "Hydranet: A Neural Network for the Estimation of Multi-Valued Treatment Effects",
+      "original_url": "https://doi.org/10.3233/FAIA230655",
+      "revision": "CCIA 2023 · FAIA 375 · DOI 10.3233/FAIA230655（IIIA-CSIC 存档）",
+      "input_sha256": "759d37c74b3b5b89cca0bc69ddbf4783a35547769f734605c573832825d76175",
+      "input_pages": 12,
+      "duplicate_count": 0,
+      "scope": "摘要、正文 §1–6、图表题注与致谢中译，原页、书目和补充证明保持英文。",
+      "status": "private",
+      "rights": {
+        "decision": "unverified",
+        "checked_on": "2026-12-31",
+        "authors": [
+          "Borja Velasco-Regulez",
+          "Jesus Cerquides"
+        ],
+        "evidence_url": "https://doi.org/10.3233/FAIA230655",
+        "evidence_sha256": "05759e9a0694588fb5b166aee390bf88f8b356d7951eac5fd9ea5e263922c5ca",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "original_pdf_sha256": "05759e9a0694588fb5b166aee390bf88f8b356d7951eac5fd9ea5e263922c5ca",
+        "notes": "原件 CC BY-NC 4.0 允许署名非商业改编，未核准不限用途的公开分发。本译本限个人非商业学习。",
+        "license_id": "CC-BY-NC-4.0"
+      },
+      "reason": "原译件均认证下载核验 SHA-256，译文逐页渲染检查。",
+      "private_copy": {
+        "repository": "Lsiming/recsys-knowledge-attachments",
+        "visibility": "private",
+        "tag": "private-zh-pdfs-20261231",
+        "translation_version": "20261231.1",
+        "asset_name": "SRC-HYDRANET.zh-CN.private.20261231.1.pdf",
+        "sha256": "759d37c74b3b5b89cca0bc69ddbf4783a35547769f734605c573832825d76175",
+        "size_bytes": 572452,
+        "pages": 12,
+        "verified_download_sha256": "759d37c74b3b5b89cca0bc69ddbf4783a35547769f734605c573832825d76175"
       }
     }
   ],

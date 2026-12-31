@@ -25,14 +25,14 @@
       "retrieved_on": "2026-11-26",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "2c80fca38bff67faeb04daa71f0ce513757f94f085105a7716403a2afa6fb1f2",
+        "notes_sha256": "acb583431a4b2990edd266fe50d007d1150b93232c5da89782eb1163d86010b0",
         "pages": [
           "marketing-subsidy",
           "multitreatment-multioutcome-uplift"
         ],
-        "reviewed_on": "2026-12-28",
+        "reviewed_on": "2026-12-31",
         "review_method": "agent-self-review",
-        "review_note": "对照 v1 正文、式 (1)–(9)、图 1–5 与表 1–3；核对基础与二级效应的参照及事实损失，修正 M³TN 机制引用并按数值保留表文差异。采用版无所指附录；未运行模型。 核对采用版原件，将对应方法纳入营销补贴总图的比较。 核对图 3、式 (5)–(7) 的位置加权与单键退化，复查营销总图和多结果问题页，未核验作者实现。"
+        "review_note": "对照 v1 正文、式 (1)–(9)、图 1–5 与表 1–3；核对基础与二级效应的参照及事实损失，修正 M³TN 机制引用并按数值保留表文差异。采用版无所指附录；未运行模型。 核对采用版原件，将对应方法纳入营销补贴总图的比较。 核对图 3、式 (5)–(7) 的位置加权与单键退化，复查营销总图和多结果问题页，未核验作者实现。 回查表 1 二元 FlexTENet 与表 2 两奖励 HydraNet 的 QINI 和 [30] 版本。已反查营销总图、动作共享、历史识别、组合、评估、课程与来源回链，未复现实验。"
       }
     }
   ]

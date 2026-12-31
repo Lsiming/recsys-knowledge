@@ -1,0 +1,40 @@
+{
+  "id": "SRC-FLEXTENET",
+  "title": "On Inductive Biases for Heterogeneous Treatment Effect Estimation",
+  "kind": "paper",
+  "state": "active",
+  "current": "b6b2d285361101111f498592367f483cd26ccfbca6d3607939bfa48fa0afbc03",
+  "versions": [
+    {
+      "locator": "https://arxiv.org/abs/2106.03765v2",
+      "revision": "arXiv:2106.03765v2 (2021-10-25)，NeurIPS 2021",
+      "read_scope": "26 页版，正文 §1–6、图 1–6、表 1，核对附录 B–E 的架构与实验条件。",
+      "artifacts": [
+        {
+          "name": "2106.03765v2.pdf",
+          "sha256": "66d633f0ae4d131082e4463887b22099494e661d0440472c28a8aef6e0c655a8",
+          "snapshot": ".local/sources/SRC-FLEXTENET/66d633f0ae4d131082e4463887b22099494e661d0440472c28a8aef6e0c655a8/2106.03765v2.pdf"
+        },
+        {
+          "name": "2106.03765v2-source.tar.gz",
+          "sha256": "449c2b749b216a222c961c309d5bdef992a9c3294b582c255a953d6270648734",
+          "snapshot": ".local/sources/SRC-FLEXTENET/449c2b749b216a222c961c309d5bdef992a9c3294b582c255a953d6270648734/2106.03765v2-source.tar.gz"
+        }
+      ],
+      "fingerprint": "b6b2d285361101111f498592367f483cd26ccfbca6d3607939bfa48fa0afbc03",
+      "retrieved_on": "2026-12-31",
+      "integration": {
+        "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
+        "notes_sha256": "6fab9b75166a4c17412056fab14dbf0e22c43ef85645c8c58aa22783b250a333",
+        "pages": [
+          "combinatorial-policy-uplift",
+          "coupon-uplift-evaluation",
+          "multitreatment-multioutcome-uplift"
+        ],
+        "reviewed_on": "2026-12-31",
+        "review_method": "agent-self-review",
+        "review_note": "核对二元三种偏置、附录 B.3 读出、C.1.2 更正 D 自指、表 1 归一化与 MTMT 引用。已反查营销总图、动作共享、历史识别、组合、评估、课程与来源回链，未复现实验。"
+      }
+    }
+  ]
+}

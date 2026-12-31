@@ -4196,5 +4196,53 @@
     "evidence_url": "https://doi.org/10.1145/3770855.3818477",
     "evidence_sha256": "e5d8b1e2112066c12c68a7e00edf87e82b3e95de89f05421c3aa6053ed7f5411",
     "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "source_id": "SRC-MEMENTO",
+    "title": "MEMENTO: Neural Model for Estimating Individual Treatment Effects for Multiple Treatments",
+    "original_url": "https://doi.org/10.1145/3511808.3557125",
+    "revision": "CIKM 2022，Amazon Science 作者公开版",
+    "status": "local-only",
+    "reason": "10 页中文 PDF 已验收与私有备份，未另制公开 Markdown。ACM 个人学习许可未授予公开全文翻译分发权。",
+    "checked_on": "2026-12-31",
+    "authors": [
+      "Abhirup Mondal",
+      "Anirban Majumder",
+      "Vineet Chaoji"
+    ],
+    "evidence_url": "https://doi.org/10.1145/3511808.3557125",
+    "evidence_sha256": "b76fd0c3f1000a399249a8f8b7c04e68475f26468a2f3a1b58203338fed65999"
+  },
+  {
+    "source_id": "SRC-FLEXTENET",
+    "title": "On Inductive Biases for Heterogeneous Treatment Effect Estimation",
+    "original_url": "https://arxiv.org/abs/2106.03765v2",
+    "revision": "arXiv:2106.03765v2 (2021-10-25)，NeurIPS 2021",
+    "status": "local-only",
+    "reason": "24 页中文 PDF 已验收与私有备份，未另制公开 Markdown。arXiv 非独占分发许可未授予公众全文翻译分发权。",
+    "checked_on": "2026-12-31",
+    "authors": [
+      "Alicia Curth",
+      "Mihaela van der Schaar"
+    ],
+    "evidence_url": "https://arxiv.org/abs/2106.03765v2",
+    "evidence_sha256": "66d633f0ae4d131082e4463887b22099494e661d0440472c28a8aef6e0c655a8",
+    "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+  },
+  {
+    "source_id": "SRC-HYDRANET",
+    "title": "Hydranet: A Neural Network for the Estimation of Multi-Valued Treatment Effects",
+    "original_url": "https://doi.org/10.3233/FAIA230655",
+    "revision": "CCIA 2023 · FAIA 375 · DOI 10.3233/FAIA230655（IIIA-CSIC 存档）",
+    "status": "local-only",
+    "reason": "12 页中文 PDF 已验收与私有备份，未另制公开 Markdown。原件 CC BY-NC 4.0 允许署名非商业改编，未核准不限用途的公开分发。本译本限个人非商业学习。",
+    "checked_on": "2026-12-31",
+    "authors": [
+      "Borja Velasco-Regulez",
+      "Jesus Cerquides"
+    ],
+    "evidence_url": "https://doi.org/10.3233/FAIA230655",
+    "evidence_sha256": "05759e9a0694588fb5b166aee390bf88f8b356d7951eac5fd9ea5e263922c5ca",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/"
   }
 ]

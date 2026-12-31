@@ -20,7 +20,7 @@
       "retrieved_on": "2026-12-30",
       "integration": {
         "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
-        "notes_sha256": "255b9332fba470d4e660d353ee9f28dfff613c28f4810816643b55cba338ffc2",
+        "notes_sha256": "665f79e59f25f842296c8f0651305f35a89e1e6c9fcc6c004504363428cf5e4e",
         "pages": [
           "combinatorial-policy-uplift",
           "continuous-coupon-dose-response",
@@ -30,7 +30,7 @@
         ],
         "reviewed_on": "2026-12-31",
         "review_method": "agent-self-review",
-        "review_note": "复核正文与附录 A–D，保留门控、零箱、评估网格和指标排序边界。按表 1–4、附录 A.1 核对十个基线及原作与多维处理改造区别，复查五个关联页。"
+        "review_note": "复核正文与附录 A–D，保留门控、零箱、评估网格和指标排序边界。按表 1–4、附录 A.1 核对十个基线及原作与多维处理改造区别，复查五个关联页。 回查表 1–4 与附录 A.1，补齐十个基线入口和三行同协议数值，区分组合适配及原作。已反查营销总图、动作共享、历史识别、组合、评估、课程与来源回链，未复现实验。"
       }
     }
   ]

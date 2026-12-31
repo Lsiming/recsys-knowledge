@@ -1,0 +1,36 @@
+{
+  "id": "SRC-HYDRANET",
+  "title": "Hydranet: A Neural Network for the Estimation of Multi-Valued Treatment Effects",
+  "kind": "paper",
+  "state": "active",
+  "current": "3b429f1aea6267439f011f4dfa35f9eb578db4d4696da3125a6a654519833854",
+  "versions": [
+    {
+      "locator": "https://doi.org/10.3233/FAIA230655",
+      "revision": "CCIA 2023 · FAIA 375 · DOI 10.3233/FAIA230655（IIIA-CSIC 存档）",
+      "read_scope": "正文 §1–6、图1–3、表1–3、附录推导",
+      "artifacts": [
+        {
+          "name": "FAIA230655.pdf",
+          "sha256": "05759e9a0694588fb5b166aee390bf88f8b356d7951eac5fd9ea5e263922c5ca",
+          "snapshot": ".local/sources/SRC-HYDRANET/05759e9a0694588fb5b166aee390bf88f8b356d7951eac5fd9ea5e263922c5ca/FAIA230655.pdf"
+        }
+      ],
+      "fingerprint": "3b429f1aea6267439f011f4dfa35f9eb578db4d4696da3125a6a654519833854",
+      "retrieved_on": "2026-12-31",
+      "integration": {
+        "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
+        "notes_sha256": "3dbc95504b2885749d7c052137553aad3556c6e933e55544efadc882bba05a9b",
+        "pages": [
+          "combinatorial-policy-uplift",
+          "coupon-uplift-evaluation",
+          "multitreatment-multioutcome-uplift",
+          "observational-coupon-uplift"
+        ],
+        "reviewed_on": "2026-12-31",
+        "review_method": "agent-self-review",
+        "review_note": "区分工作坊与会议版，核对式 3–9、附录 A.1、作者损失代码与表 1–3；最终读出留审核台。已反查营销总图、动作共享、历史识别、组合、评估、课程与来源回链，未复现实验。"
+      }
+    }
+  ]
+}

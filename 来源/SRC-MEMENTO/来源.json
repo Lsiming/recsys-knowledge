@@ -1,0 +1,36 @@
+{
+  "id": "SRC-MEMENTO",
+  "title": "MEMENTO: Neural Model for Estimating Individual Treatment Effects for Multiple Treatments",
+  "kind": "paper",
+  "state": "active",
+  "current": "d04011a8bd2fc4216dcfebacbf07c4c69495c32c03c8241b2ddd70413aa643bd",
+  "versions": [
+    {
+      "locator": "https://doi.org/10.1145/3511808.3557125",
+      "revision": "CIKM 2022，Amazon Science 作者公开版",
+      "read_scope": "10 页，摘要、§1–5、算法 1、图 1–8、表 1。",
+      "artifacts": [
+        {
+          "name": "memento.pdf",
+          "sha256": "b76fd0c3f1000a399249a8f8b7c04e68475f26468a2f3a1b58203338fed65999",
+          "snapshot": ".local/sources/SRC-MEMENTO/b76fd0c3f1000a399249a8f8b7c04e68475f26468a2f3a1b58203338fed65999/memento.pdf"
+        }
+      ],
+      "fingerprint": "d04011a8bd2fc4216dcfebacbf07c4c69495c32c03c8241b2ddd70413aa643bd",
+      "retrieved_on": "2026-12-31",
+      "integration": {
+        "protocol": "5ccacad6cd0c77f8eeaecbc7d03e955c517e5d11cac79a0f0171e05d48b5a3c7",
+        "notes_sha256": "f474a298007f1f527e6afed03fed314256219d3663007ba5db94d0500de6565b",
+        "pages": [
+          "combinatorial-policy-uplift",
+          "coupon-uplift-evaluation",
+          "multitreatment-multioutcome-uplift",
+          "observational-coupon-uplift"
+        ],
+        "reviewed_on": "2026-12-31",
+        "review_method": "agent-self-review",
+        "review_note": "核查定理 3.1、算法 1、表 1 与 MOQ 实验，标注组对、平方 MMD、约束补全及非劣边界。已反查营销总图、动作共享、历史识别、组合、评估、课程与来源回链，未复现实验。"
+      }
+    }
+  ]
+}

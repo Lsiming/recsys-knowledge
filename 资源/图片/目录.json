@@ -11485,6 +11485,78 @@
       "credit": "Zhe Wang et al.",
       "modification": "从出版版裁出完整图，按四倍分辨率渲染为 PNG，图注另译。PyMuPDF 以左上角为原点，裁框 (312, 466, 563, 624) pt，矩阵 (4,4)。",
       "created_on": "2026-12-30"
+    },
+    {
+      "path": "资源/图片/SRC-MEMENTO/多头与分布平衡.png",
+      "sha256": "0384be54f8f5b338f448ced7b261fc1fa76f85ea8717f343cbbb7335fd5def7f",
+      "kind": "第三方原图",
+      "source_id": "SRC-MEMENTO",
+      "source_version": "CIKM 2022，Amazon Science 作者公开版",
+      "basis": "图 2，PDF 第 4 页 https://doi.org/10.1145/3511808.3557125，原件 SHA-256 b76fd0c3f1000a399249a8f8b7c04e68475f26468a2f3a1b58203338fed65999",
+      "license": "ACM © 2022",
+      "credit": "Abhirup Mondal, Anirban Majumder, Vineet Chaoji",
+      "modification": "裁出图身，图注另译。PyMuPDF 左上角原点，裁框 (52, 77, 297, 258) pt，矩阵 (4,4)，PNG。",
+      "created_on": "2026-12-31"
+    },
+    {
+      "path": "资源/图片/SRC-MEMENTO/运费决策流程.png",
+      "sha256": "f688acaa63530ab8934bc6c0dae4a11c0145288b2a319490828af2f0eea8a67d",
+      "kind": "第三方原图",
+      "source_id": "SRC-MEMENTO",
+      "source_version": "CIKM 2022，Amazon Science 作者公开版",
+      "basis": "图 6，PDF 第 8 页 https://doi.org/10.1145/3511808.3557125，原件 SHA-256 b76fd0c3f1000a399249a8f8b7c04e68475f26468a2f3a1b58203338fed65999",
+      "license": "ACM © 2022",
+      "credit": "Abhirup Mondal, Anirban Majumder, Vineet Chaoji",
+      "modification": "裁出图身，图注另译。PyMuPDF 左上角原点，裁框 (52, 257, 297, 424) pt，矩阵 (4,4)，PNG。",
+      "created_on": "2026-12-31"
+    },
+    {
+      "path": "资源/图片/SRC-FLEXTENET/三种共享方式.png",
+      "sha256": "57fe90e47017c810e3f84aecd16a01cb11ca3491a2205f1de85d90b2f572d457",
+      "kind": "第三方原图",
+      "source_id": "SRC-FLEXTENET",
+      "source_version": "arXiv:2106.03765v2 (2021-10-25)，NeurIPS 2021",
+      "basis": "图 2，PDF 第 5 页 https://arxiv.org/abs/2106.03765v2，原件 SHA-256 66d633f0ae4d131082e4463887b22099494e661d0440472c28a8aef6e0c655a8",
+      "license": "arXiv non-exclusive distribution",
+      "credit": "Alicia Curth, Mihaela van der Schaar",
+      "modification": "裁出图身，图注另译。PyMuPDF 左上角原点，裁框 (104, 63, 508, 160) pt，矩阵 (4,4)，PNG。",
+      "created_on": "2026-12-31"
+    },
+    {
+      "path": "资源/图片/SRC-FLEXTENET/异质性与样本量.png",
+      "sha256": "d13e54026c58ef5565aa9b44242afd3c916b6c0141cad250993f381cbac0166c",
+      "kind": "第三方原图",
+      "source_id": "SRC-FLEXTENET",
+      "source_version": "arXiv:2106.03765v2 (2021-10-25)，NeurIPS 2021",
+      "basis": "图 3，PDF 第 8 页 https://arxiv.org/abs/2106.03765v2，原件 SHA-256 66d633f0ae4d131082e4463887b22099494e661d0440472c28a8aef6e0c655a8",
+      "license": "arXiv non-exclusive distribution",
+      "credit": "Alicia Curth, Mihaela van der Schaar",
+      "modification": "裁出图身，图注另译。PyMuPDF 左上角原点，裁框 (104, 63, 508, 190) pt，矩阵 (4,4)，PNG。",
+      "created_on": "2026-12-31"
+    },
+    {
+      "path": "资源/图片/SRC-HYDRANET/结果与倾向头.png",
+      "sha256": "888becfd5806773f6eef41ca627cf642f03fd1c01c4b41654b4aa56a067610d9",
+      "kind": "第三方原图",
+      "source_id": "SRC-HYDRANET",
+      "source_version": "CCIA 2023 · FAIA 375 · DOI 10.3233/FAIA230655（IIIA-CSIC 存档）",
+      "basis": "图 1，PDF 第 3 页 https://doi.org/10.3233/FAIA230655，原件 SHA-256 05759e9a0694588fb5b166aee390bf88f8b356d7951eac5fd9ea5e263922c5ca",
+      "license": "CC-BY-NC-4.0",
+      "credit": "Borja Velasco-Regulez, Jesus Cerquides",
+      "modification": "裁出图身，图注另译。PyMuPDF 左上角原点，裁框 (54, 50, 411, 246) pt，矩阵 (4,4)，PNG。",
+      "created_on": "2026-12-31"
+    },
+    {
+      "path": "资源/图片/SRC-HYDRANET/误差与样本量.png",
+      "sha256": "9ce005134b9f734e6f4c69e65b101922014ad4a701d85e6eb8165f0401c05be1",
+      "kind": "第三方原图",
+      "source_id": "SRC-HYDRANET",
+      "source_version": "CCIA 2023 · FAIA 375 · DOI 10.3233/FAIA230655（IIIA-CSIC 存档）",
+      "basis": "图 3，PDF 第 9 页 https://doi.org/10.3233/FAIA230655，原件 SHA-256 05759e9a0694588fb5b166aee390bf88f8b356d7951eac5fd9ea5e263922c5ca",
+      "license": "CC-BY-NC-4.0",
+      "credit": "Borja Velasco-Regulez, Jesus Cerquides",
+      "modification": "裁出图身，图注另译。PyMuPDF 左上角原点，裁框 (54, 50, 411, 210) pt，矩阵 (4,4)，PNG。",
+      "created_on": "2026-12-31"
     }
   ]
 }
